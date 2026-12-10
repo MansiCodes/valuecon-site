@@ -1,0 +1,3908 @@
+{
+  ".oxlintrc.json": {
+    "mtime": 1795775258.5167358,
+    "seen": 1795775647.7154312,
+    "ast_hash": "029f4905006c1fffd96bc863e2d98d3e",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1796716636.5785341,
+    "seen": 1796716685.2327135,
+    "ast_hash": "6b0ea3f21df1109d385778ce0e00a7b2",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/manifest.json": {
+    "mtime": 1795775292.3651993,
+    "seen": 1795775647.7154536,
+    "ast_hash": "96f27b203b8ba8e0e5b00dfb24303a4f",
+    "semantic_hash": ""
+  },
+  "src/App.tsx": {
+    "mtime": 1796734257.3362522,
+    "seen": 1796734728.3246639,
+    "ast_hash": "d523840c13fc6491d69b515383ab2c0c",
+    "semantic_hash": ""
+  },
+  "src/data/content.ts": {
+    "mtime": 1795847762.880985,
+    "seen": 1795847861.4721103,
+    "ast_hash": "67c3950d2f34bd7963e63f1e973ab729",
+    "semantic_hash": ""
+  },
+  "src/hooks/useReveal.ts": {
+    "mtime": 1796122587.0995402,
+    "seen": 1796123506.03073,
+    "ast_hash": "3951d413c524c8b157681ad54a68ce96",
+    "semantic_hash": ""
+  },
+  "src/main.tsx": {
+    "mtime": 1796127410.5098464,
+    "seen": 1796128271.8370416,
+    "ast_hash": "27f6aad1aa7db15a3e92dac29fd345c2",
+    "semantic_hash": ""
+  },
+  "tsconfig.app.json": {
+    "mtime": 1795775258.6812558,
+    "seen": 1795775647.7155108,
+    "ast_hash": "5f2dafd737dea8a4ddcbb10f5113ac5a",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1795775258.6976695,
+    "seen": 1795775647.7155137,
+    "ast_hash": "a3d39fa780ebff65444de257f291ce6c",
+    "semantic_hash": ""
+  },
+  "tsconfig.node.json": {
+    "mtime": 1795775258.7142959,
+    "seen": 1795775647.7155159,
+    "ast_hash": "f9cb81ddcea69ffdab672fc8c48dca66",
+    "semantic_hash": ""
+  },
+  "vite.config.ts": {
+    "mtime": 1796127411.2752852,
+    "seen": 1796128271.837116,
+    "ast_hash": "c4c42919fa547e97ff60aaa03b2b058e",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1795847870.5737476,
+    "seen": 1795854463.7072,
+    "ast_hash": "57198abcc7a6d18c84719baee3974f49",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1795775570.5298853,
+    "seen": 1795775647.7155254,
+    "ast_hash": "da0d769f45a8c39d16f56ed02fc1d330",
+    "semantic_hash": ""
+  },
+  "public/assets/brand/valuecon.png": {
+    "mtime": 1795774957.128437,
+    "seen": 1795775647.7155287,
+    "ast_hash": "53b3db9ca1920f44e24c2073985e11b8",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_01.png": {
+    "mtime": 1795775256.7975073,
+    "seen": 1795775647.715531,
+    "ast_hash": "e562d1fcde503a5cb7655a34c7a1c8b0",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_02.png": {
+    "mtime": 1795775257.584604,
+    "seen": 1795775647.7155337,
+    "ast_hash": "8eac1f3fa97b931630296b99c0a9fce4",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_03.png": {
+    "mtime": 1795775257.9206154,
+    "seen": 1795775647.715537,
+    "ast_hash": "1315503c29a62d0bbcb481989c2f088a",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_04.png": {
+    "mtime": 1795775258.8812518,
+    "seen": 1795775647.71554,
+    "ast_hash": "087df03b02ac1db33c6656827247d4f6",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_05.png": {
+    "mtime": 1795775259.9645567,
+    "seen": 1795775647.7155426,
+    "ast_hash": "4896385f873b38db0caffc1c0e752a09",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_06.png": {
+    "mtime": 1795775260.8639634,
+    "seen": 1795775647.7155452,
+    "ast_hash": "50e8965e61f100ff868bb419f37e4658",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_07.png": {
+    "mtime": 1795775261.4864964,
+    "seen": 1795775647.715547,
+    "ast_hash": "fb60ed550a758c073e1f777a2a97e5fc",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_08.png": {
+    "mtime": 1795775261.8980186,
+    "seen": 1795775647.7155492,
+    "ast_hash": "173c062b23609e478ecfc8f0e28c5cde",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_09.png": {
+    "mtime": 1795775262.299447,
+    "seen": 1795775647.7155514,
+    "ast_hash": "4b02be948ccb1c67f3aa29c4de5fdbfe",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_10.jpg": {
+    "mtime": 1795775262.7748842,
+    "seen": 1795775647.7155535,
+    "ast_hash": "d3ff8108fe3bb837645f4b49dd29f172",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_11.png": {
+    "mtime": 1795775264.2805655,
+    "seen": 1795775647.7155557,
+    "ast_hash": "bab3cf8bac8dd26eff9b7f9f1284f85e",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_12.png": {
+    "mtime": 1795775264.764112,
+    "seen": 1795775647.7155573,
+    "ast_hash": "6c63bccdb64be9c0b2eb6b8e8a62c811",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_13.png": {
+    "mtime": 1795775266.4833186,
+    "seen": 1795775647.7155595,
+    "ast_hash": "9ce48d23112bace19861931b86b5435a",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_14.png": {
+    "mtime": 1795775267.1804996,
+    "seen": 1795775647.7155612,
+    "ast_hash": "c5c7e53d199b827ee3e54c303efb84a5",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_15.png": {
+    "mtime": 1795775268.3313572,
+    "seen": 1795775647.7155638,
+    "ast_hash": "30aa63d6a04e33b22c478c2e01eaf288",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_16.png": {
+    "mtime": 1795775269.8328247,
+    "seen": 1795775647.715566,
+    "ast_hash": "d82f801c1e24fb2e5c47de46a0d231f7",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_17.png": {
+    "mtime": 1795775271.069897,
+    "seen": 1795775647.715568,
+    "ast_hash": "075194d6f7fcee6ccd07201c81bbc153",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_18.png": {
+    "mtime": 1795775271.5666568,
+    "seen": 1795775647.7155726,
+    "ast_hash": "5d2adb88c937970cc3b2fb2749c45642",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_19.png": {
+    "mtime": 1795775272.5189116,
+    "seen": 1795775647.7155747,
+    "ast_hash": "2dfe83cfa1baf4eefdf6783cdae59f03",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_20.png": {
+    "mtime": 1795775273.303223,
+    "seen": 1795775647.7155766,
+    "ast_hash": "aad07c78bd67b5b2cfcfb6634893ee94",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_21.png": {
+    "mtime": 1795775273.8512485,
+    "seen": 1795775647.7155786,
+    "ast_hash": "0847cbf9bece2371dfb4b477589332b8",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_22.png": {
+    "mtime": 1795775274.3668816,
+    "seen": 1795775647.7155812,
+    "ast_hash": "a0befc5f460dca5deabed9e3c5d6dbd9",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_23.png": {
+    "mtime": 1795775274.803017,
+    "seen": 1795775647.7155836,
+    "ast_hash": "86585af1575370f0f0af44ce1f302505",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_24.png": {
+    "mtime": 1795775275.269643,
+    "seen": 1795775647.7155852,
+    "ast_hash": "12b030fa690e9a79ac4c69506c2378e9",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_25.png": {
+    "mtime": 1795775276.331077,
+    "seen": 1795775647.7155871,
+    "ast_hash": "a26f3e51797d7499452e502463ed1dc0",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_26.png": {
+    "mtime": 1795775276.8838353,
+    "seen": 1795775647.71559,
+    "ast_hash": "ccc413041e78bd68b5163efbb3440758",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_27.png": {
+    "mtime": 1795775277.4083712,
+    "seen": 1795775647.715592,
+    "ast_hash": "c524890f8be10fad3930c49d10920818",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_28.png": {
+    "mtime": 1795775277.91444,
+    "seen": 1795775647.7155943,
+    "ast_hash": "0cb94470560d8bb940ab231419f5f2e5",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_29.png": {
+    "mtime": 1795775278.5859456,
+    "seen": 1795775647.715596,
+    "ast_hash": "834a8bc785b80525fcc870d9633c15ca",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_30.png": {
+    "mtime": 1795775279.7151754,
+    "seen": 1795775647.715598,
+    "ast_hash": "6719d68331ac54c87bcd0738c29deba4",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_31.png": {
+    "mtime": 1795775280.584461,
+    "seen": 1795775647.7156,
+    "ast_hash": "52f7f9f037da9b3b0a527c552598fa90",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_32.png": {
+    "mtime": 1795775282.082299,
+    "seen": 1795775647.7156022,
+    "ast_hash": "1ff4e11185f0a3708948de8708d6b23b",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_33.png": {
+    "mtime": 1795775282.9814756,
+    "seen": 1795775647.7156043,
+    "ast_hash": "166a40569446a32b3c22131c146db50a",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_34.png": {
+    "mtime": 1795775283.8327749,
+    "seen": 1795775647.7156067,
+    "ast_hash": "c703965240deb85cafde3f2040116751",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_35.png": {
+    "mtime": 1795775284.3646188,
+    "seen": 1795775647.715609,
+    "ast_hash": "3ebf8b8d9a0a8f2099a21e649b674398",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_36.png": {
+    "mtime": 1795775285.0648303,
+    "seen": 1795775647.7156112,
+    "ast_hash": "caff4c5d629eaa97d970c1e24ce25b63",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_37.jpg": {
+    "mtime": 1795775285.6315575,
+    "seen": 1795775647.715613,
+    "ast_hash": "503c7b06f4758d50224856a78ba398e2",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_38.png": {
+    "mtime": 1795775287.4814305,
+    "seen": 1795775647.715615,
+    "ast_hash": "feb3749ad70b11df8699ca1a1de35ac3",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_39.png": {
+    "mtime": 1795775289.5182092,
+    "seen": 1795775647.715617,
+    "ast_hash": "a84b133a0eadface27cae9819e12e25e",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_40.png": {
+    "mtime": 1795775290.815034,
+    "seen": 1795775647.7156196,
+    "ast_hash": "625041e66671d10f96ad311e7e73c7b4",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_41.png": {
+    "mtime": 1795775292.3651993,
+    "seen": 1795775647.7156222,
+    "ast_hash": "d6ac75e71a66402cb152ff5974e07f99",
+    "semantic_hash": ""
+  },
+  "public/favicon.svg": {
+    "mtime": 1795775258.929942,
+    "seen": 1795775647.715625,
+    "ast_hash": "7e840862161341271697daa99a40d76b",
+    "semantic_hash": ""
+  },
+  "public/icons.svg": {
+    "mtime": 1795775258.981728,
+    "seen": 1795775647.7156286,
+    "ast_hash": "3b4fcfcf393eca4d264dca4a4663bc37",
+    "semantic_hash": ""
+  },
+  "src/assets/hero.png": {
+    "mtime": 1795775258.814736,
+    "seen": 1795775647.715631,
+    "ast_hash": "aead493361b27e7510691c5d7072dfc1",
+    "semantic_hash": ""
+  },
+  "src/assets/react.svg": {
+    "mtime": 1795775259.0376205,
+    "seen": 1795775647.7156332,
+    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": ""
+  },
+  "src/assets/vite.svg": {
+    "mtime": 1795775259.082621,
+    "seen": 1795775647.7156358,
+    "ast_hash": "9960a24288958394ac50e57ff638b036",
+    "semantic_hash": ""
+  },
+  "src/data/lpcb.ts": {
+    "mtime": 1795847830.9226003,
+    "seen": 1795847861.472116,
+    "ast_hash": "ac7f7bc70d7e1c57683fea5fd04a0338",
+    "semantic_hash": ""
+  },
+  "src/data/pages.ts": {
+    "mtime": 1796816556.3845184,
+    "seen": 1796816585.9741945,
+    "ast_hash": "1ced837850f7a307e29fa1a6f9766790",
+    "semantic_hash": ""
+  },
+  "src/pages/BlogPage.tsx": {
+    "mtime": 1795847799.220973,
+    "seen": 1795847861.4721434,
+    "ast_hash": "1c0e549f2a2527d7310ac408409e83aa",
+    "semantic_hash": ""
+  },
+  "src/pages/CareerPage.tsx": {
+    "mtime": 1796131188.6450257,
+    "seen": 1796131209.8380132,
+    "ast_hash": "c3854ebd16530f207886aba4a5b0cded",
+    "semantic_hash": ""
+  },
+  "src/pages/HomePage.tsx": {
+    "mtime": 1796034611.7695222,
+    "seen": 1796115408.7759519,
+    "ast_hash": "64f551f5218caadb01de6069c50529a2",
+    "semantic_hash": ""
+  },
+  "src/pages/LpcbPage.tsx": {
+    "mtime": 1796131192.6414964,
+    "seen": 1796131209.8380296,
+    "ast_hash": "70943b090645c032586af61c817de334",
+    "semantic_hash": ""
+  },
+  "src/pages/PrivacyPage.tsx": {
+    "mtime": 1795847799.202613,
+    "seen": 1795847861.4721513,
+    "ast_hash": "63a27c69aff99d936c7cd19fb13759f0",
+    "semantic_hash": ""
+  },
+  "src/pages/ProductsPage.tsx": {
+    "mtime": 1796907241.2183332,
+    "seen": 1796907257.2255678,
+    "ast_hash": "4ea39e77f01b011bd9464c47ed30cb28",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/hero1.mp4": {
+    "mtime": 1795852667.3441799,
+    "seen": 1795854463.7075503,
+    "ast_hash": "c06c45693bd0eb73af2a94cf9c27de3d",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/hero2.mp4": {
+    "mtime": 1795852676.0147636,
+    "seen": 1795854463.707555,
+    "ast_hash": "5e4ed7692d72c15404e996facc1239f3",
+    "semantic_hash": ""
+  },
+  "src/hooks/useCylinderDrag.ts": {
+    "mtime": 1796121352.2110925,
+    "seen": 1796121397.574173,
+    "ast_hash": "4653d2d5cbdf56cb1ba8501269d113c5",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_01.png": {
+    "mtime": 1795844890.519181,
+    "seen": 1795845046.8414533,
+    "ast_hash": "92e30d3c6e9f8d303161d3d4cee4d13d",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_02.png": {
+    "mtime": 1795844900.2527173,
+    "seen": 1795845046.841457,
+    "ast_hash": "cf94d3103e770b5852387cf2d1a91638",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_03.png": {
+    "mtime": 1795844905.7696145,
+    "seen": 1795845046.8414605,
+    "ast_hash": "16ac71d9c011a392c9fdc2136c319392",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_04.png": {
+    "mtime": 1795844913.487447,
+    "seen": 1795845046.8414638,
+    "ast_hash": "87e2f91983efd732e09123a17d435446",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_05.png": {
+    "mtime": 1795863928.4357116,
+    "seen": 1795864110.7625518,
+    "ast_hash": "8bd991fc75bb157f10a8ec12fb5fdd23",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_06.jpg": {
+    "mtime": 1795844915.003127,
+    "seen": 1795845046.84147,
+    "ast_hash": "81925937535d6933691abfe394d00165",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_07.jpg": {
+    "mtime": 1795844916.3364885,
+    "seen": 1795845046.8414733,
+    "ast_hash": "d40daaf3678c4e715cd80f1bf267cf49",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_08.jpg": {
+    "mtime": 1795844917.236513,
+    "seen": 1795845046.8414767,
+    "ast_hash": "5f1440039675e010fb2e464c9a5696d5",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_09.jpg": {
+    "mtime": 1795844918.3198688,
+    "seen": 1795845046.84148,
+    "ast_hash": "e5567d26e1bc630c4449254d50a7cb69",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_10.jpg": {
+    "mtime": 1795844919.7199576,
+    "seen": 1795845046.8414834,
+    "ast_hash": "80bea354d869e0bc132132bb35d0a378",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_11.jpg": {
+    "mtime": 1795844920.436605,
+    "seen": 1795845046.8414865,
+    "ast_hash": "09ddfdfc12b3a2a4cf451da945b5ae89",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_12.png": {
+    "mtime": 1795863996.1150172,
+    "seen": 1795864110.7625806,
+    "ast_hash": "deec73fe0485b05c10d5e42bcff84cd4",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_13.png": {
+    "mtime": 1795864002.2637894,
+    "seen": 1795864110.7625828,
+    "ast_hash": "2f14d6a4d3fb837586dffa8ff0d5c7b5",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_14.png": {
+    "mtime": 1795864010.9033267,
+    "seen": 1795864110.762585,
+    "ast_hash": "36740217241e7b159d0d5feccf7b87b9",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_15.png": {
+    "mtime": 1795864017.9069464,
+    "seen": 1795864110.7625866,
+    "ast_hash": "f0912921d64a8cdebea2b2884d6cfe74",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_16.jpg": {
+    "mtime": 1795844936.8371384,
+    "seen": 1795845046.8415024,
+    "ast_hash": "053a1a2c99885d1a57839b043dfcf9df",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_17.jpg": {
+    "mtime": 1795844938.204851,
+    "seen": 1795845046.8415058,
+    "ast_hash": "5fb46b75b63679d1eae6a7286ff267a2",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_18.jpg": {
+    "mtime": 1795844939.620521,
+    "seen": 1795845046.841509,
+    "ast_hash": "c786cccd14386fc49f95f40dbdbc0a3e",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_19.jpg": {
+    "mtime": 1795844940.6371965,
+    "seen": 1795845046.8415124,
+    "ast_hash": "caa1ce081fa36717fbf33496c3827433",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_20.jpg": {
+    "mtime": 1795844942.0222943,
+    "seen": 1795845046.841516,
+    "ast_hash": "c793ff3ed1177fe922fd97e20628d62c",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_21.jpg": {
+    "mtime": 1795844942.7539527,
+    "seen": 1795845046.841519,
+    "ast_hash": "c786cccd14386fc49f95f40dbdbc0a3e",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_22.jpg": {
+    "mtime": 1795844944.3878891,
+    "seen": 1795845046.8415225,
+    "ast_hash": "504436de935b81f86bd1dd0f7baac0ea",
+    "semantic_hash": ""
+  },
+  "src/app/ScrollManager.tsx": {
+    "mtime": 1796022676.6918285,
+    "seen": 1796024302.8883395,
+    "ast_hash": "6eff49d809af89877441aac8fd3db006",
+    "semantic_hash": ""
+  },
+  "src/data/about.ts": {
+    "mtime": 1796209783.839214,
+    "seen": 1796209823.1514187,
+    "ast_hash": "817738b737e094081240bf036cc53064",
+    "semantic_hash": ""
+  },
+  "src/data/assets.ts": {
+    "mtime": 1795847734.9750662,
+    "seen": 1795847861.472102,
+    "ast_hash": "7507ce2ad90990fdbbcf533b3d748fb0",
+    "semantic_hash": ""
+  },
+  "src/data/brand.ts": {
+    "mtime": 1796020910.2115624,
+    "seen": 1796022367.4884498,
+    "ast_hash": "e9c1e70d126c6bc91722a4acd804221f",
+    "semantic_hash": ""
+  },
+  "src/data/certifications.ts": {
+    "mtime": 1796196028.44042,
+    "seen": 1796196098.2667391,
+    "ast_hash": "96fdab021f34903968e1167eae4fd002",
+    "semantic_hash": ""
+  },
+  "src/data/contact.ts": {
+    "mtime": 1795847737.0870433,
+    "seen": 1795847861.472108,
+    "ast_hash": "01e439ea735346c2c13192020958a959",
+    "semantic_hash": ""
+  },
+  "src/data/exhibitions.ts": {
+    "mtime": 1795864063.8491387,
+    "seen": 1795864110.7623248,
+    "ast_hash": "7b9333be803163f64f9ddaea3b9f1742",
+    "semantic_hash": ""
+  },
+  "src/data/footer.ts": {
+    "mtime": 1796720265.375423,
+    "seen": 1796734728.3247406,
+    "ast_hash": "840ad1fc3835561365746fe9c3448409",
+    "semantic_hash": ""
+  },
+  "src/data/nav.ts": {
+    "mtime": 1796720265.09366,
+    "seen": 1796734728.324754,
+    "ast_hash": "0e857e9b23f6d207207cd7f53fda8c2a",
+    "semantic_hash": ""
+  },
+  "src/data/products.ts": {
+    "mtime": 1796195942.9013474,
+    "seen": 1796195975.647014,
+    "ast_hash": "878061595e2f6320dd37ac0a0ac93013",
+    "semantic_hash": ""
+  },
+  "src/data/social.ts": {
+    "mtime": 1795847739.5022614,
+    "seen": 1795847861.472123,
+    "ast_hash": "9d1055aa4253c828b078208f32e2a71f",
+    "semantic_hash": ""
+  },
+  "src/data/videos.ts": {
+    "mtime": 1796119616.9166007,
+    "seen": 1796121397.5741687,
+    "ast_hash": "63e9cd75053f7ee3fe1c0f4338903188",
+    "semantic_hash": ""
+  },
+  "src/layout/FloatingActions/FloatingActions.tsx": {
+    "mtime": 1796196372.3619661,
+    "seen": 1796196385.0803015,
+    "ast_hash": "e090cd3c87e8c72cb47d451128589eb8",
+    "semantic_hash": ""
+  },
+  "src/layout/Footer/Footer.tsx": {
+    "mtime": 1796021564.8562653,
+    "seen": 1796022367.4891694,
+    "ast_hash": "ee9caeb9eaa778497c6a9802ee71bf7c",
+    "semantic_hash": ""
+  },
+  "src/layout/Navbar/Navbar.tsx": {
+    "mtime": 1796907228.0026488,
+    "seen": 1796907257.2255318,
+    "ast_hash": "8f8c74baaf1fe191fce3808f3a430239",
+    "semantic_hash": ""
+  },
+  "src/layout/Navbar/TopMarquee.tsx": {
+    "mtime": 1796021314.5552852,
+    "seen": 1796022367.4892063,
+    "ast_hash": "1ef0c8922e8149d2ee50013b918c589d",
+    "semantic_hash": ""
+  },
+  "src/sections/About/About.tsx": {
+    "mtime": 1796022822.8174653,
+    "seen": 1796024302.8884246,
+    "ast_hash": "fa72a98705cd65aa03c6f8e79db2974f",
+    "semantic_hash": ""
+  },
+  "src/sections/Certifications/Certifications.tsx": {
+    "mtime": 1796019777.7134085,
+    "seen": 1796022367.489344,
+    "ast_hash": "cbc4aacb2d4283ef6e6820689bce9bfa",
+    "semantic_hash": ""
+  },
+  "src/sections/Contact/ContactForm.tsx": {
+    "mtime": 1795866441.3746731,
+    "seen": 1795866478.517341,
+    "ast_hash": "ba185add28bfb830b3c93e2a5c8a020e",
+    "semantic_hash": ""
+  },
+  "src/sections/Exhibitions/CurvedGallery.tsx": {
+    "mtime": 1795863227.3927474,
+    "seen": 1795863244.4574409,
+    "ast_hash": "2fe0f93786439fe00583bf5b7e5c3d04",
+    "semantic_hash": ""
+  },
+  "src/sections/Exhibitions/Exhibitions.tsx": {
+    "mtime": 1796019950.7433915,
+    "seen": 1796022367.4893868,
+    "ast_hash": "f3df7883bfdc9d6a15cf0f57fcd77bb2",
+    "semantic_hash": ""
+  },
+  "src/sections/Hero/Hero.tsx": {
+    "mtime": 1796131188.5196066,
+    "seen": 1796131209.8380604,
+    "ast_hash": "e3d724d70bb21d650abe8514c4e14c55",
+    "semantic_hash": ""
+  },
+  "src/sections/ProductCards/ProductCards.tsx": {
+    "mtime": 1796645433.5478451,
+    "seen": 1796708149.900289,
+    "ast_hash": "6b07a85e903a63ccdb0cc95a2166cf15",
+    "semantic_hash": ""
+  },
+  "src/sections/Trending/TrendingCarousel.tsx": {
+    "mtime": 1796121357.6973426,
+    "seen": 1796121397.574256,
+    "ast_hash": "259baf206db04e331436f086de06c98e",
+    "semantic_hash": ""
+  },
+  "src/sections/Videos/Videos.tsx": {
+    "mtime": 1796120423.0258741,
+    "seen": 1796121397.5742593,
+    "ast_hash": "b24a293fb4a9ac4c8cec7730e49abc0f",
+    "semantic_hash": ""
+  },
+  "src/sections/WhyChoose/WhyChoose.tsx": {
+    "mtime": 1796019942.317652,
+    "seen": 1796022367.489462,
+    "ast_hash": "b3e398bb65c8f30fa4523a12a5e52c29",
+    "semantic_hash": ""
+  },
+  "src/shared/CableBackground/CableBackground.tsx": {
+    "mtime": 1795776399.1418207,
+    "seen": 1795847861.472172,
+    "ast_hash": "76a0b10ffb065a693dc35c0ebba59222",
+    "semantic_hash": ""
+  },
+  "public/assets/footer/footer-bg.jpg": {
+    "mtime": 1795862699.5272052,
+    "seen": 1795862760.5269675,
+    "ast_hash": "b7cc19332257271636ef0ed426e1107d",
+    "semantic_hash": ""
+  },
+  "public/assets/footer/footer-bg.mp4": {
+    "mtime": 1795862709.4531791,
+    "seen": 1795862760.527251,
+    "ast_hash": "2389dba8bf7cc0cb720c78eb4143c066",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/_old_exhibit_05.png": {
+    "mtime": 1795844913.7364697,
+    "seen": 1795864110.7624302,
+    "ast_hash": "aedcff7cef4b9ec8d630f4fa0b074e6b",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/_old_exhibit_12.png": {
+    "mtime": 1795844925.5367832,
+    "seen": 1795864110.7624328,
+    "ast_hash": "2e0f27d3e6168771959c96465340fac8",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/_old_exhibit_13.png": {
+    "mtime": 1795844929.8035266,
+    "seen": 1795864110.762435,
+    "ast_hash": "e6b70ea12e8543b23ac7d8023f11092a",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/_old_exhibit_14.png": {
+    "mtime": 1795844932.8203013,
+    "seen": 1795864110.762437,
+    "ast_hash": "393dd4c93763f286aea5a9895c9a8690",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/_old_exhibit_15.png": {
+    "mtime": 1795844935.6370728,
+    "seen": 1795864110.7624395,
+    "ast_hash": "39ca9b0d24bd765f112d20096c3fb77f",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_06.png": {
+    "mtime": 1795863938.1703415,
+    "seen": 1795864110.762556,
+    "ast_hash": "bee7ab86620ce0f1486ea9252ee2fc16",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_07.png": {
+    "mtime": 1795863946.0935316,
+    "seen": 1795864110.7625608,
+    "ast_hash": "241c42f30ea7bae155e42b0df0356b73",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_08.png": {
+    "mtime": 1795863959.9399998,
+    "seen": 1795864110.7625651,
+    "ast_hash": "476fa9155a69371995b54b60d7b09e15",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_09.png": {
+    "mtime": 1795863970.2671113,
+    "seen": 1795864110.7625697,
+    "ast_hash": "2f05691078dc866d70f90b2852babb77",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_10.png": {
+    "mtime": 1795863978.9266775,
+    "seen": 1795864110.7625742,
+    "ast_hash": "36313f38cb6002e215b3f8ac4e04b598",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_11.png": {
+    "mtime": 1795863988.1181276,
+    "seen": 1795864110.7625787,
+    "ast_hash": "e6453c446ec327eabc1c64c2c07e19ce",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_16.png": {
+    "mtime": 1795864027.1395893,
+    "seen": 1795864110.762591,
+    "ast_hash": "18e1688ca00a694a49a63035d198468d",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_17.png": {
+    "mtime": 1795864033.791603,
+    "seen": 1795864110.7625954,
+    "ast_hash": "e2ed84b39456484d6a3049a47b59c1fa",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_18.png": {
+    "mtime": 1795864043.2369819,
+    "seen": 1795864110.7626,
+    "ast_hash": "c16d67b689ef45cc3fa0731e78b531db",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_19.png": {
+    "mtime": 1795864049.577164,
+    "seen": 1795864110.762604,
+    "ast_hash": "4f3f36b8a5322eb3f21d331d406c203a",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/exhibit_20.png": {
+    "mtime": 1795864058.5263891,
+    "seen": 1795864110.762609,
+    "ast_hash": "36811ff7e6f263ce76dfb32facddfa57",
+    "semantic_hash": ""
+  },
+  "src/layout/ChatWidget/ChatWidget.tsx": {
+    "mtime": 1796734559.4523904,
+    "seen": 1796734728.324811,
+    "ast_hash": "b604491c1d6c4dc19dca9e432477303d",
+    "semantic_hash": ""
+  },
+  "src/layout/ChatWidget/chatReplies.ts": {
+    "mtime": 1796734828.2785158,
+    "seen": 1796734853.3114383,
+    "ast_hash": "23ea6588f6834111153fdcd28c371c2d",
+    "semantic_hash": ""
+  },
+  "public/assets/brand/no2fire.png": {
+    "mtime": 1796021300.2926903,
+    "seen": 1796022367.4895833,
+    "ast_hash": "3fd4287f1a08d296fbe40ae319413125",
+    "semantic_hash": ""
+  },
+  "public/assets/brand/valuecon-marquee.png": {
+    "mtime": 1796021068.0332484,
+    "seen": 1796022367.4895952,
+    "ast_hash": "794f53439f0d6743726b4f12916ea3c5",
+    "semantic_hash": ""
+  },
+  "src/shared/highlightImportant.tsx": {
+    "mtime": 1796023532.3676078,
+    "seen": 1796024302.8884554,
+    "ast_hash": "c375758613b5175f73213ace194e786f",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/Product Vids/Cat6Cable2.mp4": {
+    "mtime": 1796112412.0,
+    "seen": 1796117136.301809,
+    "ast_hash": "ad2e952155daefa534bd46e3b83206bc",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/Product Vids/FireResistanceCable2Core6.mp4": {
+    "mtime": 1796112498.0,
+    "seen": 1796117136.3018496,
+    "ast_hash": "fcc113b362411bafc190c90ad0ee04e4",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/Product Vids/FireResistanceCable3Core7.mp4": {
+    "mtime": 1796112511.0,
+    "seen": 1796117136.301862,
+    "ast_hash": "022a3c83f6537dc194aa5c80d36e5290",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/Product Vids/Housewire1.mp4": {
+    "mtime": 1796112301.0,
+    "seen": 1796117136.301872,
+    "ast_hash": "ab6a07e99ec765e97c06f1d08da713bd",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/Product Vids/IndependentSmokeDetector9.mp4": {
+    "mtime": 1796112529.0,
+    "seen": 1796117136.301878,
+    "ast_hash": "578cb49b13e329f86f73faa076a4e829",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/Product Vids/LHSCable3.mp4": {
+    "mtime": 1796112344.0,
+    "seen": 1796117136.3018842,
+    "ast_hash": "521dd3f9f0726a3cead50ea028d5db10",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/Product Vids/MCP5.mp4": {
+    "mtime": 1796112381.0,
+    "seen": 1796117136.3018904,
+    "ast_hash": "3513d363f16f81e0017718d8926dc099",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/Product Vids/NF1SingleLoopFirePanel10.mp4": {
+    "mtime": 1796112545.0,
+    "seen": 1796117136.3018973,
+    "ast_hash": "92357edffa46fed9f06b7f506451c054",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/Product Vids/NF5000_16LoopsPanel_withPA_System11.mp4": {
+    "mtime": 1796112548.0,
+    "seen": 1796117136.3019037,
+    "ast_hash": "af7d7e633f77150905078807cd9aac40",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/Product Vids/SoundersStrobe4.mp4": {
+    "mtime": 1796112345.0,
+    "seen": 1796117136.301919,
+    "ast_hash": "db00873fc01dfdaaea5194924c06df55",
+    "semantic_hash": ""
+  },
+  "src/pages/AboutPage.tsx": {
+    "mtime": 1796210160.1520276,
+    "seen": 1796277765.6262846,
+    "ast_hash": "60df0a4dd840aa14558ddff9598d03c2",
+    "semantic_hash": ""
+  },
+  "src/pages/CertificationsPage.tsx": {
+    "mtime": 1796196220.6128218,
+    "seen": 1796196228.8140619,
+    "ast_hash": "002dbcd6fe44a2c97eec795d6ae32426",
+    "semantic_hash": ""
+  },
+  "src/pages/ContactPage.tsx": {
+    "mtime": 1796121367.249963,
+    "seen": 1796121397.574215,
+    "ast_hash": "60821c01c8fa5c19b59b34d5f5316808",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/Product Vids/FireAlarmCableArmouredUnarmoured8.mp4": {
+    "mtime": 1796112522.0,
+    "seen": 1796121397.5746634,
+    "ast_hash": "e62750834e2a78118d65896e341111c7",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/Product Vids/NF5109_1-4Loops_AddressableFireAlarmControlPanel12.mp4": {
+    "mtime": 1796112555.0,
+    "seen": 1796121397.5747,
+    "ast_hash": "719ad7632267199c6ba591b38f4447c1",
+    "semantic_hash": ""
+  },
+  "public/assets/certs/card-photo-1.jpg": {
+    "mtime": 1796122802.909994,
+    "seen": 1796123506.030847,
+    "ast_hash": "887eb143f53a2c41014676a94fd40656",
+    "semantic_hash": ""
+  },
+  "public/assets/certs/card-photo-2.jpg": {
+    "mtime": 1796122802.9286702,
+    "seen": 1796123506.0308495,
+    "ast_hash": "427809a9bf43ee2c932f3e1a2c341e5e",
+    "semantic_hash": ""
+  },
+  "public/assets/certs/card-photo-3.jpg": {
+    "mtime": 1796126289.9884837,
+    "seen": 1796128271.8371358,
+    "ast_hash": "ceafaaf7269c0395ec02c2776af65954",
+    "semantic_hash": ""
+  },
+  "public/assets/certs/cards-strip.jpg": {
+    "mtime": 1796122307.6933272,
+    "seen": 1796122389.1535034,
+    "ast_hash": "9dc001d1f35fb438874d62618c8fee3c",
+    "semantic_hash": ""
+  },
+  "public/assets/certs/ce.jpg": {
+    "mtime": 1796128232.7061439,
+    "seen": 1796128271.8371403,
+    "ast_hash": "a21015be80636e0c45b1b0cd71cf8e33",
+    "semantic_hash": ""
+  },
+  "public/assets/certs/iso.jpg": {
+    "mtime": 1796128235.9396546,
+    "seen": 1796128271.837142,
+    "ast_hash": "fa6e4884b946b8cb4b3bcdee49e70ded",
+    "semantic_hash": ""
+  },
+  "public/assets/certs/lpcb-loop-isolator.jpg": {
+    "mtime": 1796122231.8031373,
+    "seen": 1796122389.1535106,
+    "ast_hash": "f93a931f38e559bd72982fac2111bbc3",
+    "semantic_hash": ""
+  },
+  "public/assets/certs/overview-cards.jpg": {
+    "mtime": 1796122238.8345723,
+    "seen": 1796122389.1535125,
+    "ast_hash": "917504cd8368aa0cfd043f22bef64797",
+    "semantic_hash": ""
+  },
+  "public/assets/certs/stqc.png": {
+    "mtime": 1796128239.0408485,
+    "seen": 1796128271.8371487,
+    "ast_hash": "cd3090b4ce47d3c7d43184fa29c13049",
+    "semantic_hash": ""
+  },
+  "public/assets/certs/trademark.jpeg": {
+    "mtime": 1796122238.0755105,
+    "seen": 1796122389.1535263,
+    "ast_hash": "28a6f2757d4f3dc234e54aabe634e9f3",
+    "semantic_hash": ""
+  },
+  "src/pages/CartPage.tsx": {
+    "mtime": 1796906550.5506914,
+    "seen": 1796906572.3546443,
+    "ast_hash": "8d9c558c5e1bb1e7a1e765ffd04267b6",
+    "semantic_hash": ""
+  },
+  "src/pages/OrdersPage.tsx": {
+    "mtime": 1796904911.815164,
+    "seen": 1796904932.3947954,
+    "ast_hash": "84b600384f8ec79a3d0c28e7c26886e5",
+    "semantic_hash": ""
+  },
+  "src/pages/ProductDetailPage.tsx": {
+    "mtime": 1796907924.4600446,
+    "seen": 1796907948.237702,
+    "ast_hash": "c970e1b9682fde242958254ebb8462eb",
+    "semantic_hash": ""
+  },
+  "src/pages/WishlistPage.tsx": {
+    "mtime": 1796906194.7013834,
+    "seen": 1796906572.3546672,
+    "ast_hash": "6f3cf1b2dc8757672e11750e0ca75f2e",
+    "semantic_hash": ""
+  },
+  "src/shop/shopStore.ts": {
+    "mtime": 1796127389.941372,
+    "seen": 1796128271.8371072,
+    "ast_hash": "8f403c63d74b2a22d43d452ce0c4f48a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/aspirating.jpg": {
+    "mtime": 1796123963.1084647,
+    "seen": 1796124052.960212,
+    "ast_hash": "c67ad66f45b9530176ac50b04c77c1c2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/cable.jpeg": {
+    "mtime": 1796123970.181177,
+    "seen": 1796124052.9602144,
+    "ast_hash": "d1a86cbbeec622bd18eb66a53f42b39a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/detector.jpg": {
+    "mtime": 1796123975.3549306,
+    "seen": 1796124052.960216,
+    "ast_hash": "87f2819b0dcf8f60ef920eb8f774d97c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/gas.png": {
+    "mtime": 1796123968.7585192,
+    "seen": 1796124052.960218,
+    "ast_hash": "4c0155ab4b04522ccb229326c729307b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/module.png": {
+    "mtime": 1796123972.1559074,
+    "seen": 1796124052.9602196,
+    "ast_hash": "ea900186b4fa7218b9d8d85d7fc69cda",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/panel.png": {
+    "mtime": 1796123965.3354778,
+    "seen": 1796124052.9602215,
+    "ast_hash": "d240b3dcf8daff8c9d4bd0b755737e19",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/repeater.png": {
+    "mtime": 1796128256.3745055,
+    "seen": 1796128271.8373368,
+    "ast_hash": "dbe7c9672ff7dcf05c8a64ef3813a6ae",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/sounder.png": {
+    "mtime": 1796123960.418271,
+    "seen": 1796124052.9602249,
+    "ast_hash": "ce71b90101a2b06ea097de37edc453e3",
+    "semantic_hash": ""
+  },
+  "server/package.json": {
+    "mtime": 1796903831.965907,
+    "seen": 1796904932.3946795,
+    "ast_hash": "9867829d387413d030bf76a51c6546d3",
+    "semantic_hash": ""
+  },
+  "server/src/db.js": {
+    "mtime": 1796635965.2611127,
+    "seen": 1796641601.190442,
+    "ast_hash": "aafa21143ee3da9bf60cf811f1a7862a",
+    "semantic_hash": ""
+  },
+  "server/src/index.js": {
+    "mtime": 1796128251.6126213,
+    "seen": 1796128271.836952,
+    "ast_hash": "60704b9270edd302058239175d637c05",
+    "semantic_hash": ""
+  },
+  "server/src/middleware/auth.js": {
+    "mtime": 1796635966.7208822,
+    "seen": 1796641601.1904469,
+    "ast_hash": "bd2502accfca1f44903b5fe4c867ebd4",
+    "semantic_hash": ""
+  },
+  "server/src/models/Otp.js": {
+    "mtime": 1796127339.609632,
+    "seen": 1796128271.8369567,
+    "ast_hash": "15a692c8af854c69e2db71084447baf4",
+    "semantic_hash": ""
+  },
+  "server/src/models/User.js": {
+    "mtime": 1796906125.3668408,
+    "seen": 1796906572.354545,
+    "ast_hash": "8abe76eab02185e4fb41ae7dd605a4d8",
+    "semantic_hash": ""
+  },
+  "server/src/routes/auth.js": {
+    "mtime": 1796905723.8114052,
+    "seen": 1796905791.6040266,
+    "ast_hash": "03514b9da760472b89bb8d0fd5ffdc3b",
+    "semantic_hash": ""
+  },
+  "server/src/routes/chat.js": {
+    "mtime": 1796635967.4010103,
+    "seen": 1796641601.1904564,
+    "ast_hash": "070a0b25c5929d0fb615c15af6d26dd2",
+    "semantic_hash": ""
+  },
+  "server/src/routes/shop.js": {
+    "mtime": 1796906486.8089254,
+    "seen": 1796906572.3545525,
+    "ast_hash": "6043c88a4c0613990af133f5e257caf4",
+    "semantic_hash": ""
+  },
+  "server/src/services/phone.js": {
+    "mtime": 1796127342.1549828,
+    "seen": 1796128271.8369675,
+    "ast_hash": "e07e87b40264723b570f614fb3b03c59",
+    "semantic_hash": ""
+  },
+  "server/src/services/sensay.js": {
+    "mtime": 1796127346.502503,
+    "seen": 1796128271.8369694,
+    "ast_hash": "94d9259bc12bf202438b96ae6c5b3677",
+    "semantic_hash": ""
+  },
+  "server/src/services/whatsapp.js": {
+    "mtime": 1796211987.334801,
+    "seen": 1796277765.6260715,
+    "ast_hash": "8ef9ffdcc168280788af5a75329a6c4a",
+    "semantic_hash": ""
+  },
+  "src/api/client.ts": {
+    "mtime": 1796906488.8218277,
+    "seen": 1796906572.3545694,
+    "ast_hash": "44b2eea0ff94e9546aaf0af822bafa25",
+    "semantic_hash": ""
+  },
+  "src/shop/AuthModal.tsx": {
+    "mtime": 1796645577.85316,
+    "seen": 1796708149.9003196,
+    "ast_hash": "9684770fadd97f166d25c18414901033",
+    "semantic_hash": ""
+  },
+  "src/shop/ShopProvider.tsx": {
+    "mtime": 1796906628.058565,
+    "seen": 1796906657.740346,
+    "ast_hash": "525a73180b0764f02a6ed7ba83a897e2",
+    "semantic_hash": ""
+  },
+  "server/README.md": {
+    "mtime": 1796645549.9582825,
+    "seen": 1796708149.9003644,
+    "ast_hash": "5a65f0cbf4969e3dd39503effc2c1847",
+    "semantic_hash": ""
+  },
+  "public/assets/about/md-gaurav-jain.jpg": {
+    "mtime": 1796129927.0078344,
+    "seen": 1796129997.9499078,
+    "ast_hash": "fc021dfa17f4122246f5dc8739feccd4",
+    "semantic_hash": ""
+  },
+  "public/assets/about/about-company.mp4": {
+    "mtime": 1796130380.1176765,
+    "seen": 1796130391.8256407,
+    "ast_hash": "2389dba8bf7cc0cb720c78eb4143c066",
+    "semantic_hash": ""
+  },
+  "public/assets/videos/ProductVideo.mp4": {
+    "mtime": 1796189061.358987,
+    "seen": 1796195026.3644273,
+    "ast_hash": "f01d5fb7989fceb50d116acc6811be20",
+    "semantic_hash": ""
+  },
+  "server/src/services/aisensy.js": {
+    "mtime": 1796211984.9319735,
+    "seen": 1796277765.62605,
+    "ast_hash": "29ea2ad6dd6b4570228ae738e5e38b00",
+    "semantic_hash": ""
+  },
+  "src/pages/ProductsHeroStage.tsx": {
+    "mtime": 1796894510.5405312,
+    "seen": 1796904932.394802,
+    "ast_hash": "ecfeb5cdc4a7ffcb72f2db4ec247e109",
+    "semantic_hash": ""
+  },
+  "scripts/build-catalog.mjs": {
+    "mtime": 1796644439.1302688,
+    "seen": 1796644682.7737727,
+    "ast_hash": "13eb88242cc76c6b7ed64d09bdfeb8a9",
+    "semantic_hash": ""
+  },
+  "scripts/catalog-manifest.mjs": {
+    "mtime": 1796644424.2253697,
+    "seen": 1796644682.773781,
+    "ast_hash": "5b9a8eb2d22664714a0382bb188721c7",
+    "semantic_hash": ""
+  },
+  "src/data/catalogue.generated.ts": {
+    "mtime": 1796720939.8491547,
+    "seen": 1796734728.3247068,
+    "ast_hash": "49c348228538ca102154410625687a14",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/ac-ac-converter.webp": {
+    "mtime": 1796644549.573,
+    "seen": 1796644682.7746823,
+    "ast_hash": "f76052a2f1a97dd7226a512940967410",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/addressable-remote-response-indicator.webp": {
+    "mtime": 1796644529.283,
+    "seen": 1796644682.7746875,
+    "ast_hash": "5071d6977fee9c7629fa6748481d2bd3",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/analogue-linear-heat-detection-system.webp": {
+    "mtime": 1796644506.667,
+    "seen": 1796644682.7746925,
+    "ast_hash": "01045ca473986bcd50fbbab0e93f0f60",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/armoured-fire-alarm-cable-1.webp": {
+    "mtime": 1796644559.664,
+    "seen": 1796644682.7746975,
+    "ast_hash": "319226493c3a0a455d619ad8a9cdfadb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/armoured-fire-alarm-cable-2.webp": {
+    "mtime": 1796644559.8,
+    "seen": 1796644682.7747025,
+    "ast_hash": "c1b4ef41763de9547e7d544fa2506338",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/armoured-fire-alarm-cable.webp": {
+    "mtime": 1796644559.227,
+    "seen": 1796644682.7747073,
+    "ast_hash": "10d5109756f1937c61eccdebb6584404",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/asd-filter.webp": {
+    "mtime": 1796644484.045,
+    "seen": 1796644682.7747123,
+    "ast_hash": "fe83cad35793bd7c7844e4f4fd7a5b3d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/aspirating-type-automatic-smoke-fire-detection-with-alarm-system-1.webp": {
+    "mtime": 1796644462.956,
+    "seen": 1796644682.7747188,
+    "ast_hash": "41073e7d4a6da050709b29ff757df74c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/aspirating-type-automatic-smoke-fire-detection-with-alarm-system-2.webp": {
+    "mtime": 1796644463.238,
+    "seen": 1796644682.7747242,
+    "ast_hash": "bf2ab3317a0e5a351022a639a3318c11",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/aspirating-type-automatic-smoke-fire-detection-with-alarm-system-3.webp": {
+    "mtime": 1796644463.495,
+    "seen": 1796644682.7747333,
+    "ast_hash": "6592550258d5a330d95fb543696d791a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/aspirating-type-automatic-smoke-fire-detection-with-alarm-system-4.webp": {
+    "mtime": 1796644463.64,
+    "seen": 1796644682.7747405,
+    "ast_hash": "49d68935df7976f9500f226998a9fda8",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/aspirating-type-automatic-smoke-fire-detection-with-alarm-system.webp": {
+    "mtime": 1796644462.669,
+    "seen": 1796644682.7747462,
+    "ast_hash": "f6ae76a298224bde490002e05b7beddd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/attachment-rod.webp": {
+    "mtime": 1796644575.624,
+    "seen": 1796644682.774751,
+    "ast_hash": "d715b3004eacef71fc86d50402a7ca4d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/automatic-fire-extinguishing-monitor-water-cannon-system-1.webp": {
+    "mtime": 1796644555.132,
+    "seen": 1796644682.7747564,
+    "ast_hash": "f8a2350c94eb831b595a1ca2360cc0cd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/automatic-fire-extinguishing-monitor-water-cannon-system.webp": {
+    "mtime": 1796644554.323,
+    "seen": 1796644682.7747633,
+    "ast_hash": "21227ad79d3e3db43dcab8ec61e4beb5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/avr.webp": {
+    "mtime": 1796644549.825,
+    "seen": 1796644682.7747679,
+    "ast_hash": "7432ed4e047912a75288fe4b3886ef86",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/battery-charger.webp": {
+    "mtime": 1796644575.894,
+    "seen": 1796644682.7747738,
+    "ast_hash": "9b8daf54810e80c9d8c80c53748ce224",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/battery-rod.webp": {
+    "mtime": 1796644575.741,
+    "seen": 1796644682.774779,
+    "ast_hash": "4c4742fe81861b424a1b883efde82bdd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-23awg-utp-networking-cable.webp": {
+    "mtime": 1796644568.809,
+    "seen": 1796644682.774788,
+    "ast_hash": "158d975096b13a9fe800aaa831f1d0bb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-24awg-utp-networking-cable-1.webp": {
+    "mtime": 1796644569.164,
+    "seen": 1796644682.7747927,
+    "ast_hash": "fe0bb2df7e1a7093da1484dc5af8d95e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-24awg-utp-networking-cable.webp": {
+    "mtime": 1796644568.985,
+    "seen": 1796644682.7747962,
+    "ast_hash": "04f48ad38b65f3f118e045f6a3dc0652",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-patch-cable.webp": {
+    "mtime": 1796644571.641,
+    "seen": 1796644682.7747998,
+    "ast_hash": "e128646989dda6111a45ebb0a11d398f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-utp-networking-cable-box-1.webp": {
+    "mtime": 1796644571.002,
+    "seen": 1796644682.7748036,
+    "ast_hash": "1c2b8f14ee649a76eca98a50df8ecfe4",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-utp-networking-cable-box-2.webp": {
+    "mtime": 1796644571.25,
+    "seen": 1796644682.774807,
+    "ast_hash": "58fe9c0b1d9667a4ca0c564839bf10d6",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-utp-networking-cable-box.webp": {
+    "mtime": 1796644570.124,
+    "seen": 1796644682.7748106,
+    "ast_hash": "b2e0ced8efcfa9257f896e9e4d1cd48a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/ceiling-mount-speaker.webp": {
+    "mtime": 1796644546.315,
+    "seen": 1796644682.7748141,
+    "ast_hash": "59a18daedeb02bbf9e16f01f4b7cedfb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cg-04-power-supply-1.webp": {
+    "mtime": 1796644547.519,
+    "seen": 1796644682.7748177,
+    "ast_hash": "b36e522955a713cf0a669bc341a438cd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cg-04-power-supply.webp": {
+    "mtime": 1796644547.222,
+    "seen": 1796644682.774821,
+    "ast_hash": "c163ba85bf42636f02281360e9a85dad",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/crt-5017b-graphic-display-unit.webp": {
+    "mtime": 1796644458.883,
+    "seen": 1796644682.7748249,
+    "ast_hash": "6d84984f2258b7db39e70ca05849c5dc",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/dc-dc-converter.webp": {
+    "mtime": 1796644550.086,
+    "seen": 1796644682.7748282,
+    "ast_hash": "a5428355144835af5e53c561b2c5c317",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/digital-lhs-cable-small-size-1.webp": {
+    "mtime": 1796644571.908,
+    "seen": 1796644682.774832,
+    "ast_hash": "f00a86e569ee75ce943140e282209a33",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/digital-lhs-cable-small-size.webp": {
+    "mtime": 1796644571.772,
+    "seen": 1796644682.7748358,
+    "ast_hash": "193fd960e5391830ad665d3e076589e4",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/digital-linear-heat-detection-adapter-unit.webp": {
+    "mtime": 1796644507.557,
+    "seen": 1796644682.7748394,
+    "ast_hash": "67799501e0c1d5f74ed7ca8cac10b84e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/digital-linear-heat-detection-termination-unit.webp": {
+    "mtime": 1796644508.507,
+    "seen": 1796644682.774843,
+    "ast_hash": "c8bc4c1c1a70ad9ce2b942d631b0e65b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/dtu-1.webp": {
+    "mtime": 1796644537.749,
+    "seen": 1796644682.774847,
+    "ast_hash": "80915462a57c9aabb9ed4bef563cf682",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/dtu.webp": {
+    "mtime": 1796644537.463,
+    "seen": 1796644682.7748504,
+    "ast_hash": "8a8ff1cda1ee7225d51b271b1b21cec2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/earth-leakage-detection-and-earth-fault-localization-system-1.webp": {
+    "mtime": 1796644551.736,
+    "seen": 1796644682.7748542,
+    "ast_hash": "e9de355e4e2e0e9d6f2b85da6a8b8724",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/earth-leakage-detection-and-earth-fault-localization-system-2.webp": {
+    "mtime": 1796644552.308,
+    "seen": 1796644682.7748578,
+    "ast_hash": "85fc72e0fc7b19e20afcb0abb63d97b3",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/earth-leakage-detection-and-earth-fault-localization-system-3.webp": {
+    "mtime": 1796644553.45,
+    "seen": 1796644682.7748613,
+    "ast_hash": "3122f4f90a69a6f556f86f856c98bdcb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/earth-leakage-detection-and-earth-fault-localization-system.webp": {
+    "mtime": 1796644551.284,
+    "seen": 1796644682.7748652,
+    "ast_hash": "adfd1b9bc1c6a1524bb5e5500dd14d7c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-alarm-cable-1.webp": {
+    "mtime": 1796644558.427,
+    "seen": 1796644682.7748687,
+    "ast_hash": "fd772084911e2b3441eabecf0b5b8fe5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-alarm-cable.webp": {
+    "mtime": 1796644558.226,
+    "seen": 1796644682.7748723,
+    "ast_hash": "256472eb69c9f5f7824cc72c9eb9114a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-resistance-cable-2-core-1.webp": {
+    "mtime": 1796644566.959,
+    "seen": 1796644682.774876,
+    "ast_hash": "a14b4ffbd8213c05ef17081088728120",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-resistance-cable-2-core.webp": {
+    "mtime": 1796644566.126,
+    "seen": 1796644682.7748797,
+    "ast_hash": "d8df8430e41b1fc63717d99132846ef7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-resistance-cable-3-core-1.webp": {
+    "mtime": 1796644568.157,
+    "seen": 1796644682.7748833,
+    "ast_hash": "d768e096487bd009af42d87875bb7ceb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-resistance-cable-3-core.webp": {
+    "mtime": 1796644567.715,
+    "seen": 1796644682.774887,
+    "ast_hash": "576882af8c4209523059bbdea22eda56",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-armoured-cable-1.webp": {
+    "mtime": 1796644562.969,
+    "seen": 1796644682.7748904,
+    "ast_hash": "b4281920f6a9d5a7eed5c6f209dfa75d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-armoured-cable-2.webp": {
+    "mtime": 1796644563.296,
+    "seen": 1796644682.7748942,
+    "ast_hash": "225bafb652912eb261713cf83775f387",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-armoured-cable.webp": {
+    "mtime": 1796644562.401,
+    "seen": 1796644682.7748978,
+    "ast_hash": "1589db975ce350887ee74e1eed9c3aa4",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-cable-range.webp": {
+    "mtime": 1796644562.202,
+    "seen": 1796644682.7749014,
+    "ast_hash": "14632a3f8afb31ba9fe987e073ffa7f3",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-unarmoured-cable-1.webp": {
+    "mtime": 1796644564.011,
+    "seen": 1796644682.7749052,
+    "ast_hash": "b33942e2141cd7a558bb1b75c810eccd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-unarmoured-cable-2.webp": {
+    "mtime": 1796644565.356,
+    "seen": 1796644682.7749088,
+    "ast_hash": "be50a691bf2480b60f24c33ca359f642",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-unarmoured-cable.webp": {
+    "mtime": 1796644563.431,
+    "seen": 1796644682.774912,
+    "ast_hash": "ab11fd8ce828f7732156790a13933b17",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/frbc.webp": {
+    "mtime": 1796644550.322,
+    "seen": 1796644682.774916,
+    "ast_hash": "4f86ab6421f83c5b63bf5bdfca7ce1b3",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fuming-liquid-container.webp": {
+    "mtime": 1796644576.067,
+    "seen": 1796644682.7749195,
+    "ast_hash": "7af93a519846fc399a954e6c54fb9aae",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/gsm-module-smart-fire-alert-system-1.webp": {
+    "mtime": 1796644519.01,
+    "seen": 1796644682.774923,
+    "ast_hash": "f91df4672341c6b8a4dacbf926b23e5e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/gsm-module-smart-fire-alert-system.webp": {
+    "mtime": 1796644516.353,
+    "seen": 1796644682.7749264,
+    "ast_hash": "b5f142296c79666a48b38a253e58bce4",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/house-wire.webp": {
+    "mtime": 1796644572.906,
+    "seen": 1796644682.77493,
+    "ast_hash": "4d9fda5bf44847a827aff5446b2dc11e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/inim-aspiration-smoke-detector-1.webp": {
+    "mtime": 1796644481.495,
+    "seen": 1796644682.7749338,
+    "ast_hash": "c36a247166ad2b31d2c4dd5b84c02cfd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/inim-aspiration-smoke-detector-2.webp": {
+    "mtime": 1796644481.734,
+    "seen": 1796644682.7749374,
+    "ast_hash": "0ce9baa6f2c5144a06fa2c9ff2e2f0e4",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/inim-aspiration-smoke-detector-3.webp": {
+    "mtime": 1796644482.516,
+    "seen": 1796644682.774941,
+    "ast_hash": "007094a916cd66ed2810268e373a33b5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/inim-aspiration-smoke-detector.webp": {
+    "mtime": 1796644481.217,
+    "seen": 1796644682.7749445,
+    "ast_hash": "94cad9d6d8ee042d6d39d0c7fa244231",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/injector.webp": {
+    "mtime": 1796644576.162,
+    "seen": 1796644682.774948,
+    "ast_hash": "62a3b6eb585339fe2193f940e78e91e0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/input-output-panel.webp": {
+    "mtime": 1796644459.216,
+    "seen": 1796644682.7749517,
+    "ast_hash": "47fe9de4a1bfa5c6dfeba434156a67dc",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/lan-repeater-1.webp": {
+    "mtime": 1796644536.362,
+    "seen": 1796644682.7749555,
+    "ast_hash": "f2fcf6dcc614cb02b03bf455f64212f8",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/lan-repeater.webp": {
+    "mtime": 1796644535.974,
+    "seen": 1796644682.7749588,
+    "ast_hash": "06ab9d99ccc9c898e7b339106e89e7ef",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/led-rope-light-1.webp": {
+    "mtime": 1796644535.421,
+    "seen": 1796644682.7749622,
+    "ast_hash": "26eeb3a4bafac2abb02c37c2788698b2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/led-rope-light-2.webp": {
+    "mtime": 1796644535.789,
+    "seen": 1796644682.7749655,
+    "ast_hash": "8071eb2501b4e4ba819501145d4018d6",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/led-rope-light.webp": {
+    "mtime": 1796644534.984,
+    "seen": 1796644682.774969,
+    "ast_hash": "be84c9ea71913ad1ef318c6febea1632",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/lhs-cable.webp": {
+    "mtime": 1796644572.538,
+    "seen": 1796644682.7749727,
+    "ast_hash": "778297c16260e01ca84363cc17c861b2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/lightning-protection-1.webp": {
+    "mtime": 1796644555.839,
+    "seen": 1796644682.7749763,
+    "ast_hash": "802dfa98a318d95d4aaedb69083ba99a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/lightning-protection.webp": {
+    "mtime": 1796644555.329,
+    "seen": 1796644682.7749796,
+    "ast_hash": "7bffa7e0954cc44a5ee81a07d515cbb4",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/line-verification-box-1.webp": {
+    "mtime": 1796644530.528,
+    "seen": 1796644682.774984,
+    "ast_hash": "ae66eb6fb27844df0a52b72d7b65741a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/line-verification-box.webp": {
+    "mtime": 1796644530.136,
+    "seen": 1796644682.7749875,
+    "ast_hash": "5d73f0ace4f1ce6a4b861d65782137f0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/linear-heat-detection-lhs-module.webp": {
+    "mtime": 1796644520.437,
+    "seen": 1796644682.774991,
+    "ast_hash": "4470d11760ef60ea239414f2cd9ed75f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/loop-extender.webp": {
+    "mtime": 1796644537.249,
+    "seen": 1796644682.7749946,
+    "ast_hash": "f2d64f3e3762e33db5ec3fb67b1a6ccf",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/lpg-multi-gas-detector.webp": {
+    "mtime": 1796644505.492,
+    "seen": 1796644682.7749987,
+    "ast_hash": "6e07cb0273f5c3a6387e4e8c678225b6",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/manual-call-point-key.webp": {
+    "mtime": 1796644521.822,
+    "seen": 1796644682.775002,
+    "ast_hash": "de93612e6f84b1d0dc167f5fbdd5a51c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/naj2212-wall-mounted-telephone-handset.webp": {
+    "mtime": 1796644546.581,
+    "seen": 1796644682.7750056,
+    "ast_hash": "f61fb8b4e23d9ed62bf83ab0bd03b37c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf-msdac-1.webp": {
+    "mtime": 1796644477.774,
+    "seen": 1796644682.7750096,
+    "ast_hash": "ebf169fe6182d3b324f9463cabec60c1",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf-msdac-2.webp": {
+    "mtime": 1796644480.69,
+    "seen": 1796644682.7750132,
+    "ast_hash": "865b80b97e102300916f8c3063062bfe",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf-msdac-3.webp": {
+    "mtime": 1796644481.009,
+    "seen": 1796644682.7750168,
+    "ast_hash": "29ccb1318e7696c9583402eea159091d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf-msdac.webp": {
+    "mtime": 1796644472.795,
+    "seen": 1796644682.7750204,
+    "ast_hash": "62aff307091658405442c299fae3da6b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf-optilink-can-bus-to-fiber-converter-ofc-converter.webp": {
+    "mtime": 1796644539.276,
+    "seen": 1796644682.775024,
+    "ast_hash": "5025b5ae54d9886b8bb10a336366e795",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf1-single-loop-fire-panel.webp": {
+    "mtime": 1796644457.221,
+    "seen": 1796644682.7750275,
+    "ast_hash": "d525c6de5f0bfa9f13176fda4dee51f0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf1000-l-alarm-point-distance-locator-1.webp": {
+    "mtime": 1796644501.447,
+    "seen": 1796644682.775031,
+    "ast_hash": "bcda8776c73ede1b747a10b9b0f3ba23",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf1000-l-alarm-point-distance-locator.webp": {
+    "mtime": 1796644501.128,
+    "seen": 1796644682.7750347,
+    "ast_hash": "3bc08ac016283ad5c61d5cf4eaa09749",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf111-independent-photoelectric-smoke-detector.webp": {
+    "mtime": 1796644501.99,
+    "seen": 1796644682.775038,
+    "ast_hash": "c9dc22c52609aa474ded6fc6d64a2102",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf2180-public-announcement-system.webp": {
+    "mtime": 1796644540.701,
+    "seen": 1796644682.7750413,
+    "ast_hash": "6b1151e89cc8c04e8c36882cd4375d32",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf2213-telephone-jack.webp": {
+    "mtime": 1796644546.982,
+    "seen": 1796644682.7750452,
+    "ast_hash": "9e72570c717f5ed3e8ed5c390085f15c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-16-loops-addressable-fire-alarm-control-panel-with-pa-system-1.webp": {
+    "mtime": 1796644451.67,
+    "seen": 1796644682.7750487,
+    "ast_hash": "91480afa8570e43b81417959f80c8e7d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-16-loops-addressable-fire-alarm-control-panel-with-pa-system-2.webp": {
+    "mtime": 1796644451.977,
+    "seen": 1796644682.7750523,
+    "ast_hash": "e86c920634e48921990388c55c17a012",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-16-loops-addressable-fire-alarm-control-panel-with-pa-system-3.webp": {
+    "mtime": 1796644452.28,
+    "seen": 1796644682.7750556,
+    "ast_hash": "c88d6cecb7176a60a3865f4fd208a27f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-16-loops-addressable-fire-alarm-control-panel-with-pa-system-4.webp": {
+    "mtime": 1796644452.632,
+    "seen": 1796644682.7750597,
+    "ast_hash": "64859fd09dbe39756eaf83cc8303c029",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-16-loops-addressable-fire-alarm-control-panel-with-pa-system.webp": {
+    "mtime": 1796644451.377,
+    "seen": 1796644682.7750633,
+    "ast_hash": "d7631843dffd91a9c3e61734961dfa73",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-rs-protocol-transponder-modbus-1.webp": {
+    "mtime": 1796644539.962,
+    "seen": 1796644682.775067,
+    "ast_hash": "30eba08a95631e03fa377c606b760908",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-rs-protocol-transponder-modbus.webp": {
+    "mtime": 1796644539.63,
+    "seen": 1796644682.7750704,
+    "ast_hash": "72e3a172ad9ffe12e09e4443c77b43a1",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5023-handheld-encoder.webp": {
+    "mtime": 1796644529.525,
+    "seen": 1796644682.775074,
+    "ast_hash": "887f195a2327fecc69d2b548ceafdcd0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5029-handheld-encoder.webp": {
+    "mtime": 1796644529.8,
+    "seen": 1796644682.7750773,
+    "ast_hash": "7ed07cdf7cb5698408fe6f200fb246d5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5039-fire-telephone-panel-1.webp": {
+    "mtime": 1796644458.103,
+    "seen": 1796644682.7750812,
+    "ast_hash": "3adea9db35be0b44d6b7da2e9e0235b8",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5039-fire-telephone-panel.webp": {
+    "mtime": 1796644457.863,
+    "seen": 1796644682.7750847,
+    "ast_hash": "fdc14dda0a6524cc87e5603a65339aab",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109-cpu-board.webp": {
+    "mtime": 1796644459.574,
+    "seen": 1796644682.7750883,
+    "ast_hash": "b5da4d67ddfdfb475958056f44986628",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109-lcd-display.webp": {
+    "mtime": 1796644459.823,
+    "seen": 1796644682.775092,
+    "ast_hash": "439cc7ebc3ba172bb1156fe93cc6c472",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109-power-supply.webp": {
+    "mtime": 1796644549.091,
+    "seen": 1796644682.7750955,
+    "ast_hash": "288defabfcec8a841788d0df71178913",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109i-addressable-fire-alarm-control-panel-red-1.webp": {
+    "mtime": 1796644447.039,
+    "seen": 1796644682.7750988,
+    "ast_hash": "5f56b60d5b401cf6d6fcd1c4bc93739f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109i-addressable-fire-alarm-control-panel-red-2.webp": {
+    "mtime": 1796644447.313,
+    "seen": 1796644682.7751024,
+    "ast_hash": "1779d6189b461c581d9b4bb200a420ab",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109i-addressable-fire-alarm-control-panel-red-3.webp": {
+    "mtime": 1796644447.597,
+    "seen": 1796644682.775106,
+    "ast_hash": "5f79e6d1063ef49af84049e944471f18",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109i-addressable-fire-alarm-control-panel-red-4.webp": {
+    "mtime": 1796644447.876,
+    "seen": 1796644682.7751093,
+    "ast_hash": "886373ed47868497017551fe88693ecb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109i-addressable-fire-alarm-control-panel-red.webp": {
+    "mtime": 1796644446.713,
+    "seen": 1796644682.7751129,
+    "ast_hash": "4d6db03fb5a009405c2be0fa98152a01",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5120-addressable-fire-alarm-control-panel.webp": {
+    "mtime": 1796644453.712,
+    "seen": 1796644682.7751164,
+    "ast_hash": "7c883c9d86e1a7bd2bc45eaea883ef97",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5131-addressable-smoke-detector-non-lpcb.webp": {
+    "mtime": 1796644490.703,
+    "seen": 1796644682.7751205,
+    "ast_hash": "374abb95bc0b38b7a10f0c58929a6e52",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5132-addressable-heat-detector-non-lpcb.webp": {
+    "mtime": 1796644492.07,
+    "seen": 1796644682.775124,
+    "ast_hash": "6c9268dc05db6611cfc983f410b441ba",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5160-addressable-fire-alarm-control-panel.webp": {
+    "mtime": 1796644456.518,
+    "seen": 1796644682.7751276,
+    "ast_hash": "5b63e86db08799e1c4acb085960cc85b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5161-addressable-smoke-detector-1.webp": {
+    "mtime": 1796644485.781,
+    "seen": 1796644682.7751312,
+    "ast_hash": "6a98061dd9648c566c4684426f8ade70",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5161-addressable-smoke-detector.webp": {
+    "mtime": 1796644485.472,
+    "seen": 1796644682.7751348,
+    "ast_hash": "374abb95bc0b38b7a10f0c58929a6e52",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5162-addressable-heat-detector-1.webp": {
+    "mtime": 1796644487.31,
+    "seen": 1796644682.7751384,
+    "ast_hash": "f77f9dc8f31994b81b262558fa89daef",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5162-addressable-heat-detector-2.webp": {
+    "mtime": 1796644487.628,
+    "seen": 1796644682.775142,
+    "ast_hash": "754dc8c8690674434e220b2871d069a9",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5162-addressable-heat-detector.webp": {
+    "mtime": 1796644487.151,
+    "seen": 1796644682.7751455,
+    "ast_hash": "6c9268dc05db6611cfc983f410b441ba",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5163-addressable-combined-heat-and-smoke-detector-1.webp": {
+    "mtime": 1796644489.32,
+    "seen": 1796644682.7751489,
+    "ast_hash": "4e1605c228e440972160c02ad0adeac4",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5163-addressable-combined-heat-and-smoke-detector.webp": {
+    "mtime": 1796644489.031,
+    "seen": 1796644682.7751524,
+    "ast_hash": "761c75ed5b1897427a572171a311b39c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5167-addressable-combined-heat-and-smoke-detector-non-lpcb.webp": {
+    "mtime": 1796644493.473,
+    "seen": 1796644682.7751558,
+    "ast_hash": "761c75ed5b1897427a572171a311b39c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5208a-fire-telephone-handset.webp": {
+    "mtime": 1796644546.44,
+    "seen": 1796644682.7751596,
+    "ast_hash": "733d8d0836a5ea08c30b666c962044b9",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5210-addressable-loop-isolator-non-lpcb.webp": {
+    "mtime": 1796644509.905,
+    "seen": 1796644682.7751632,
+    "ast_hash": "e5b951613b62a7c4c6c3c2013ec78ec1",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5211-addressable-single-input-module-non-lpcb.webp": {
+    "mtime": 1796644508.979,
+    "seen": 1796644682.7751667,
+    "ast_hash": "7cec1acf86d2c009e6af619626c17118",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5214-addressable-manual-call-point-non-lpcb.webp": {
+    "mtime": 1796644520.891,
+    "seen": 1796644682.7751703,
+    "ast_hash": "38eb3b66c3f8ff53a448f7663af2140e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5236-addressable-sounder-strobe-hooter-non-lpcb.webp": {
+    "mtime": 1796644522.302,
+    "seen": 1796644682.775174,
+    "ast_hash": "8415f7622155783899446e0320f59384",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5260-addressable-loop-isolator.webp": {
+    "mtime": 1796644510.36,
+    "seen": 1796644682.7751775,
+    "ast_hash": "e5b951613b62a7c4c6c3c2013ec78ec1",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5261-addressable-monitor-input-module.webp": {
+    "mtime": 1796644509.426,
+    "seen": 1796644682.775182,
+    "ast_hash": "7cec1acf86d2c009e6af619626c17118",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5263-addressable-input-output-i-o-control-module.webp": {
+    "mtime": 1796644511.254,
+    "seen": 1796644682.7751884,
+    "ast_hash": "6a2e5199a3c33114e3223f6c5800f0d5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5264-addressable-manual-call-point.webp": {
+    "mtime": 1796644521.351,
+    "seen": 1796644682.7751937,
+    "ast_hash": "5f872f20873a9818375555bc0e4210f5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5265-addressable-input-output-i-o-control-module-non-lpcb.webp": {
+    "mtime": 1796644510.772,
+    "seen": 1796644682.7751975,
+    "ast_hash": "6a2e5199a3c33114e3223f6c5800f0d5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5265-loop-powered-input-output-module.webp": {
+    "mtime": 1796644511.668,
+    "seen": 1796644682.7752013,
+    "ast_hash": "6a2e5199a3c33114e3223f6c5800f0d5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5266-addressable-sounder-strobe-hooter.webp": {
+    "mtime": 1796644522.767,
+    "seen": 1796644682.7752068,
+    "ast_hash": "f078e8f2627ac1a6a5fa16689e0af14f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5269-addressable-dual-input-module.webp": {
+    "mtime": 1796644512.141,
+    "seen": 1796644682.7752104,
+    "ast_hash": "dfbfe4b772e8224cb9c84e3591b25ac5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5270-addressable-sounder-strobe-hooter.webp": {
+    "mtime": 1796644523.443,
+    "seen": 1796644682.7752151,
+    "ast_hash": "111693679aca14856a945122607d1766",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5272-addressable-zone-module.webp": {
+    "mtime": 1796644512.408,
+    "seen": 1796644682.7752202,
+    "ast_hash": "5c04a6416f1635f5af9ce79226a395b6",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5801-aspirating-smoke-detection-panel-1.webp": {
+    "mtime": 1796644461.683,
+    "seen": 1796644682.7752237,
+    "ast_hash": "c07ca63a20c5f042530b5821b86b4643",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5801-aspirating-smoke-detection-panel.webp": {
+    "mtime": 1796644461.364,
+    "seen": 1796644682.7752464,
+    "ast_hash": "65fdcd7b5993d03ce326e0aeb31363d0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5802-aspirating-smoke-detection-panel.webp": {
+    "mtime": 1796644462.167,
+    "seen": 1796644682.7752485,
+    "ast_hash": "020d7f5497222b5a9b90c7ff51835f7a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5862-repeater-panel.webp": {
+    "mtime": 1796644458.547,
+    "seen": 1796644682.7752507,
+    "ast_hash": "99a683d3c03265e3a6a12f25a5202e57",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf8000-1-8-loop-intelligent-addressable-fire-alarm-control-panel-1.webp": {
+    "mtime": 1796644449.548,
+    "seen": 1796644682.7752528,
+    "ast_hash": "d4a9a92a4ac9d5a29dfc18571cfd69fe",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf8000-1-8-loop-intelligent-addressable-fire-alarm-control-panel.webp": {
+    "mtime": 1796644449.116,
+    "seen": 1796644682.775255,
+    "ast_hash": "1997db68f3a80b5ff2bc0feab1ac047c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/power-amplifier-150w-300w-500w.webp": {
+    "mtime": 1796644541.959,
+    "seen": 1796644682.7752576,
+    "ast_hash": "ec3835f91f534c2539b8693a48b33e93",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/power-supply-distributer.webp": {
+    "mtime": 1796644549.253,
+    "seen": 1796644682.7752595,
+    "ast_hash": "583aae8eab7d2c512fddde34a27f3c37",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/probe-type-bi-metallic-heat-detector.webp": {
+    "mtime": 1796644505.177,
+    "seen": 1796644682.7752614,
+    "ast_hash": "7edce73060c05a911231d19c31186b27",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/probe-type-heat-detector.webp": {
+    "mtime": 1796644503.501,
+    "seen": 1796644682.7752635,
+    "ast_hash": "1a232c5738b03962e6012c4db5d482bd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/processor-unit-1.webp": {
+    "mtime": 1796644533.527,
+    "seen": 1796644682.7752655,
+    "ast_hash": "348cfeaf389a29cd89c1a2de80334b86",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/processor-unit-2.webp": {
+    "mtime": 1796644533.737,
+    "seen": 1796644682.7752676,
+    "ast_hash": "464243839eb28a837b9cf370b3756abd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/processor-unit.webp": {
+    "mtime": 1796644533.316,
+    "seen": 1796644682.7752702,
+    "ast_hash": "b891d9410135f662fa982b43e3aaf972",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/rail-sensor-1.webp": {
+    "mtime": 1796644532.693,
+    "seen": 1796644682.7752736,
+    "ast_hash": "cbf1b6695f7ad0c1d8777a60f1dccc48",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/rail-sensor-2.webp": {
+    "mtime": 1796644533.068,
+    "seen": 1796644682.775279,
+    "ast_hash": "0b3a4814548bf3b5cb0070c75f74cfd4",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/rail-sensor.webp": {
+    "mtime": 1796644532.061,
+    "seen": 1796644682.7752862,
+    "ast_hash": "cfa273fb21423f2ef9bc16656f9ccbb8",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/relay-rack.webp": {
+    "mtime": 1796644534.551,
+    "seen": 1796644682.7752929,
+    "ast_hash": "cf78958bc76beb41a5fcd4a288b66fd6",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/rod-extender.webp": {
+    "mtime": 1796644575.502,
+    "seen": 1796644682.775301,
+    "ast_hash": "91bc7de9ffc1c8a862d1a9cc8206b0cb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/screw-driver.webp": {
+    "mtime": 1796644576.287,
+    "seen": 1796644682.775307,
+    "ast_hash": "b2c1ca85d6cfc94bed8d6bc6e30684f1",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/securiton-asd-sec-asd-532-1.webp": {
+    "mtime": 1796644482.968,
+    "seen": 1796644682.7753131,
+    "ast_hash": "e1eafa76e49359b79b3a49376b56ac0a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/securiton-asd-sec-asd-532-2.webp": {
+    "mtime": 1796644483.204,
+    "seen": 1796644682.775319,
+    "ast_hash": "50a1b5bdb5c31c9480632ee2b530681c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/securiton-asd-sec-asd-532.webp": {
+    "mtime": 1796644482.841,
+    "seen": 1796644682.7753258,
+    "ast_hash": "617d2b80dca45d9f99e9c4bad92dff30",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/smoke-and-heat-detector-tester-1.webp": {
+    "mtime": 1796644573.536,
+    "seen": 1796644682.7753317,
+    "ast_hash": "8dc96bc4abe2862d44a2ea06560d5512",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/smoke-and-heat-detector-tester-2.webp": {
+    "mtime": 1796644575.172,
+    "seen": 1796644682.7753382,
+    "ast_hash": "95f6e6620ba8765e135392107cd3b744",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/smoke-and-heat-detector-tester.webp": {
+    "mtime": 1796644573.38,
+    "seen": 1796644682.7753444,
+    "ast_hash": "4cceed024bea2541b82f66f87dc4c5a1",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/sounder-base.webp": {
+    "mtime": 1796644528.907,
+    "seen": 1796644682.7753508,
+    "ast_hash": "ebfb0e22d8c7e8a7e5b6628faaf857f0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tcp-ip-module-1.webp": {
+    "mtime": 1796644514.463,
+    "seen": 1796644682.775357,
+    "ast_hash": "df44c52d528baeeafcfe302a06fe0b60",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tcp-ip-module.webp": {
+    "mtime": 1796644514.028,
+    "seen": 1796644682.7753613,
+    "ast_hash": "21b04c3b131640887d63424fc809239c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tester-head.webp": {
+    "mtime": 1796644575.396,
+    "seen": 1796644682.7753692,
+    "ast_hash": "51b9209062d91a5620ff5382b256cdb1",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/track-box-1.webp": {
+    "mtime": 1796644531.816,
+    "seen": 1796644682.7753735,
+    "ast_hash": "c4576a2af8efd70eee972ec74983e456",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/track-box.webp": {
+    "mtime": 1796644531.537,
+    "seen": 1796644682.7753758,
+    "ast_hash": "6c30ee08e2c76a5428ea6d154e815c2c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/transformer.webp": {
+    "mtime": 1796644550.629,
+    "seen": 1796644682.7753782,
+    "ast_hash": "92e0a43b94e10a5193d87381176f3d7b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/triple-sensor-uv-ir-flame-detector.webp": {
+    "mtime": 1796644506.273,
+    "seen": 1796644682.7753801,
+    "ast_hash": "6042097245072d544ff2e3c998a32845",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tx3703-intelligent-reflective-beam-detector-non-lpcb-1.webp": {
+    "mtime": 1796644500.785,
+    "seen": 1796644682.7753823,
+    "ast_hash": "22dd3adc30b27e171b543a8f6c5dd01a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tx3703-intelligent-reflective-beam-detector-non-lpcb.webp": {
+    "mtime": 1796644500.479,
+    "seen": 1796644682.775384,
+    "ast_hash": "9e91c7a6fac763fc924bcc09f6c15207",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tx7130-conventional-reflective-beam-detector-lpcb-1.webp": {
+    "mtime": 1796644497.166,
+    "seen": 1796644682.775386,
+    "ast_hash": "993b11da306d27266c454dab8fbe8ade",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tx7130-conventional-reflective-beam-detector-lpcb-2.webp": {
+    "mtime": 1796644498.509,
+    "seen": 1796644682.775388,
+    "ast_hash": "196be71ff4dbe15586f9d7f3392c73f7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tx7130-conventional-reflective-beam-detector-lpcb-3.webp": {
+    "mtime": 1796644498.861,
+    "seen": 1796644682.77539,
+    "ast_hash": "af7f9481bb35cf30df005e1d382771ec",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tx7130-conventional-reflective-beam-detector-lpcb.webp": {
+    "mtime": 1796644496.052,
+    "seen": 1796644682.7753918,
+    "ast_hash": "00664930c2822cfbc3a45b82e47431c6",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/ul-listed-fire-resistance-cable-2-core-1.webp": {
+    "mtime": 1796644568.424,
+    "seen": 1796644682.7753937,
+    "ast_hash": "b6178d85b011a2127c852b69af83badd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/ul-listed-fire-resistance-cable-2-core.webp": {
+    "mtime": 1796644568.302,
+    "seen": 1796644682.7753956,
+    "ast_hash": "d8df8430e41b1fc63717d99132846ef7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/unarmoured-fire-alarm-cable-1.webp": {
+    "mtime": 1796644561.576,
+    "seen": 1796644682.7753973,
+    "ast_hash": "deb4a08d319e75798a06bc1f0a620fc2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/unarmoured-fire-alarm-cable-2.webp": {
+    "mtime": 1796644561.76,
+    "seen": 1796644682.7753997,
+    "ast_hash": "6578616eba26d5f3b1efc26679cc8e2d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/unarmoured-fire-alarm-cable.webp": {
+    "mtime": 1796644561.152,
+    "seen": 1796644682.7754014,
+    "ast_hash": "49819c69f3cd7f45714a1dacec7e7749",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/uv-ir-flame-detector.webp": {
+    "mtime": 1796644506.001,
+    "seen": 1796644682.7754035,
+    "ast_hash": "6fbb4147f99c96a9bc6109b79c8d3f21",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/wall-mount-speaker-1.webp": {
+    "mtime": 1796644544.546,
+    "seen": 1796644682.7754056,
+    "ast_hash": "32227080a5e4d3398dab59470f722380",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/wall-mount-speaker.webp": {
+    "mtime": 1796644544.047,
+    "seen": 1796644682.7754078,
+    "ast_hash": "22ca2d5e2422cf564b8e5184b969365b",
+    "semantic_hash": ""
+  },
+  "server/src/models/EmailOtp.js": {
+    "mtime": 1796645529.645049,
+    "seen": 1796708149.8999918,
+    "ast_hash": "d04a4877d7184818f5a097e25aa27076",
+    "semantic_hash": ""
+  },
+  "server/src/services/mailer.js": {
+    "mtime": 1796904832.900386,
+    "seen": 1796904932.3947053,
+    "ast_hash": "4f9c3333b572856ef6a3727ee5f3f627",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/aspirating.webp": {
+    "mtime": 1796716650.695,
+    "seen": 1796716685.2335064,
+    "ast_hash": "5df8a7d4b133d4faf89c23ac515a1553",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/cable.webp": {
+    "mtime": 1796716648.825,
+    "seen": 1796716685.2335107,
+    "ast_hash": "d8b8c4e92fbbf3a0ea862926b72764d0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/detector.webp": {
+    "mtime": 1796716649.633,
+    "seen": 1796716685.2335145,
+    "ast_hash": "19ef1e06a60a6fcff622a884067fafea",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/gas.webp": {
+    "mtime": 1796716649.797,
+    "seen": 1796716685.2335184,
+    "ast_hash": "e29916c21ac8477464af22bb5d06e036",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/module.webp": {
+    "mtime": 1796716649.905,
+    "seen": 1796716685.2335222,
+    "ast_hash": "903499b43f7622692a288f998a0083cc",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/panel.webp": {
+    "mtime": 1796716649.202,
+    "seen": 1796716685.233526,
+    "ast_hash": "2973bf68e732374d924bfc92c278fa00",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/repeater.webp": {
+    "mtime": 1796716650.833,
+    "seen": 1796716685.2335298,
+    "ast_hash": "79da128a300029bfc308d1c7dda35ed1",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/sounder.webp": {
+    "mtime": 1796716650.267,
+    "seen": 1796716685.2335336,
+    "ast_hash": "6058e5926b4ee2e01fbac3bbe75f6245",
+    "semantic_hash": ""
+  },
+  "src/shop/ProductQuickView.tsx": {
+    "mtime": 1796894318.626753,
+    "seen": 1796904932.3948367,
+    "ast_hash": "0441c5cf909068586c813ffd39c97df3",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/aspirating-cut.webp": {
+    "mtime": 1796716699.725,
+    "seen": 1796720240.2159936,
+    "ast_hash": "2a0a2cc40a7e5d46208a4e2ba806828b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/aspirating-hero.webp": {
+    "mtime": 1796720900.885,
+    "seen": 1796734728.3271616,
+    "ast_hash": "2d01bcbda96243e210d902004eb6b728",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/cable-cut.webp": {
+    "mtime": 1796716699.985,
+    "seen": 1796720240.2160177,
+    "ast_hash": "7961bf2fac0765948b202c3fb7de5885",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/cable-hero.webp": {
+    "mtime": 1796720871.887,
+    "seen": 1796734728.3271847,
+    "ast_hash": "d8d2946985a15108a3bea1402712f4df",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/detector-cut.webp": {
+    "mtime": 1796716700.331,
+    "seen": 1796720240.2160385,
+    "ast_hash": "acc785d2526a5bf80c0b385205f30268",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/detector-hero.webp": {
+    "mtime": 1796719948.639,
+    "seen": 1796720240.216043,
+    "ast_hash": "0a35cd588ec3bb2dbd9581aae18d6ec3",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/gas-cut.webp": {
+    "mtime": 1796716700.602,
+    "seen": 1796720240.216059,
+    "ast_hash": "040238a3fdbd6b5b252bf7d4fb0ca021",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/gas-hero.webp": {
+    "mtime": 1796719949.656,
+    "seen": 1796720240.2160633,
+    "ast_hash": "ea44db157884bee4847e0ad7a834c772",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/module-cut.webp": {
+    "mtime": 1796716700.753,
+    "seen": 1796720240.2160788,
+    "ast_hash": "1d046aacfbbdc374ec8c463a4456105c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/module-hero.webp": {
+    "mtime": 1796719948.912,
+    "seen": 1796720240.2160833,
+    "ast_hash": "80d3b097b0fd56c83e97931fd8551a74",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/panel-cut.webp": {
+    "mtime": 1796716701.135,
+    "seen": 1796720240.2160985,
+    "ast_hash": "4a4c1f386d3c24972727890d7db0a13c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/panel-hero.webp": {
+    "mtime": 1796719948.374,
+    "seen": 1796720240.2161028,
+    "ast_hash": "61ac0ca5d0ebcd02b7045950bb0170e2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/repeater-cut.webp": {
+    "mtime": 1796716701.319,
+    "seen": 1796720240.2161188,
+    "ast_hash": "d37f4a497d213b737c076ac592c678fb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/repeater-hero.webp": {
+    "mtime": 1796719961.622,
+    "seen": 1796720240.216123,
+    "ast_hash": "84704c97a3d568199dcb075674cccfff",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/sounder-cut.webp": {
+    "mtime": 1796716701.715,
+    "seen": 1796720240.2161388,
+    "ast_hash": "8c1d7d153d32cf34720242749bd0a4ec",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/sounder-hero.webp": {
+    "mtime": 1796719949.175,
+    "seen": 1796720240.2161431,
+    "ast_hash": "f22bf6abc700e2802f5ae4f3cf832012",
+    "semantic_hash": ""
+  },
+  "scripts/point-cut-images.mjs": {
+    "mtime": 1796720932.3560758,
+    "seen": 1796734728.3245313,
+    "ast_hash": "8cd6f1f25d4b497d46a90cfae0e151d9",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_15.cut.webp": {
+    "mtime": 1796720920.539,
+    "seen": 1796734728.3253245,
+    "ast_hash": "c7daea7b1b4ad9cfee7445de7d843d44",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_18.cut.webp": {
+    "mtime": 1796720918.969,
+    "seen": 1796734728.325352,
+    "ast_hash": "978f26b3ca691c204df6318baf53ed04",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_23.cut.webp": {
+    "mtime": 1796720918.691,
+    "seen": 1796734728.3253868,
+    "ast_hash": "4e1002bf9e85eaab1c8b54a5cd002410",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_24.cut.webp": {
+    "mtime": 1796720919.808,
+    "seen": 1796734728.325398,
+    "ast_hash": "3d7b31f1f15555944dd111bc627ae5b0",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_25.cut.webp": {
+    "mtime": 1796720920.208,
+    "seen": 1796734728.3254097,
+    "ast_hash": "7a62a294073fc99993b6e3167976d807",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_31.cut.webp": {
+    "mtime": 1796720918.324,
+    "seen": 1796734728.3254533,
+    "ast_hash": "298d968c15417e3267865f04d8bc9943",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_32.cut.webp": {
+    "mtime": 1796720917.925,
+    "seen": 1796734728.3254645,
+    "ast_hash": "0af9c13aa46502b92d9dc7d511711dbc",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_33.cut.webp": {
+    "mtime": 1796720919.474,
+    "seen": 1796734728.3254726,
+    "ast_hash": "ed39851c5b1a17fe98043592a2e1e8d8",
+    "semantic_hash": ""
+  },
+  "public/assets/from-no2fire/asset_35.cut.webp": {
+    "mtime": 1796720917.558,
+    "seen": 1796734728.3254857,
+    "ast_hash": "0333546710724bb3859cdead127cf0cd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/ac-ac-converter.cut.webp": {
+    "mtime": 1796720862.117,
+    "seen": 1796734728.3256874,
+    "ast_hash": "fb57bdbd0ac4a03a3269f456f72df433",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/addressable-remote-response-indicator.cut.webp": {
+    "mtime": 1796720862.324,
+    "seen": 1796734728.3256955,
+    "ast_hash": "41bc3f2d46519308376df91cb3921db9",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/analogue-linear-heat-detection-system.cut.webp": {
+    "mtime": 1796720862.605,
+    "seen": 1796734728.3257034,
+    "ast_hash": "32aa10c890ec6afd3029797a55d44cf7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/armoured-fire-alarm-cable-1.cut.webp": {
+    "mtime": 1796720862.879,
+    "seen": 1796734728.325711,
+    "ast_hash": "4fea488fc42e66d1f7e6694c3889ef05",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/armoured-fire-alarm-cable-2.cut.webp": {
+    "mtime": 1796720862.963,
+    "seen": 1796734728.3257186,
+    "ast_hash": "a762e39760fb660fbf8797c979fb1e1f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/armoured-fire-alarm-cable.cut.webp": {
+    "mtime": 1796720863.034,
+    "seen": 1796734728.325726,
+    "ast_hash": "49c41c190c772a7d598184df4d4f4175",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/asd-filter.cut.webp": {
+    "mtime": 1796720863.299,
+    "seen": 1796734728.325734,
+    "ast_hash": "a3b9572f8e4473e7541f4a9b59a3cef1",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/aspirating-type-automatic-smoke-fire-detection-with-alarm-system-1.cut.webp": {
+    "mtime": 1796720863.456,
+    "seen": 1796734728.3257418,
+    "ast_hash": "96e050b861486d79eb60970ab450d3f2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/aspirating-type-automatic-smoke-fire-detection-with-alarm-system-2.cut.webp": {
+    "mtime": 1796720863.604,
+    "seen": 1796734728.3257499,
+    "ast_hash": "a1a6e8e91010c7a6da35e79194cfdab5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/aspirating-type-automatic-smoke-fire-detection-with-alarm-system-3.cut.webp": {
+    "mtime": 1796720863.769,
+    "seen": 1796734728.3257577,
+    "ast_hash": "0c4e29078f81f84f597c689ac992bd99",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/aspirating-type-automatic-smoke-fire-detection-with-alarm-system-4.cut.webp": {
+    "mtime": 1796720863.95,
+    "seen": 1796734728.3257651,
+    "ast_hash": "27a7b607efd2f1057fd30e32804b3c56",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/aspirating-type-automatic-smoke-fire-detection-with-alarm-system.cut.webp": {
+    "mtime": 1796720864.123,
+    "seen": 1796734728.3257725,
+    "ast_hash": "29a4b311ce6cc0c5a8e2af06b5c6dc0e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/attachment-rod.cut.webp": {
+    "mtime": 1796720864.165,
+    "seen": 1796734728.3257802,
+    "ast_hash": "770576caa532a6902f7ca41fed1663be",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/automatic-fire-extinguishing-monitor-water-cannon-system-1.cut.webp": {
+    "mtime": 1796720864.405,
+    "seen": 1796734728.3257873,
+    "ast_hash": "090ea59dfe90f4fe777d54c3c6a7a194",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/automatic-fire-extinguishing-monitor-water-cannon-system.cut.webp": {
+    "mtime": 1796720864.658,
+    "seen": 1796734728.3257957,
+    "ast_hash": "17cc51a205f60a8758286581db3dd7b1",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/avr.cut.webp": {
+    "mtime": 1796720864.913,
+    "seen": 1796734728.3258038,
+    "ast_hash": "7725f5bf66cbe93b82c8f05a28cfaf28",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/battery-charger.cut.webp": {
+    "mtime": 1796720864.999,
+    "seen": 1796734728.3258114,
+    "ast_hash": "e1637034ace46a8b43495a763c054e80",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/battery-rod.cut.webp": {
+    "mtime": 1796720865.066,
+    "seen": 1796734728.3258188,
+    "ast_hash": "c4512f45d4c22b4ea983ce31c77900e3",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-23awg-utp-networking-cable.cut.webp": {
+    "mtime": 1796720865.172,
+    "seen": 1796734728.3258264,
+    "ast_hash": "c93acad3dce160c55118a6c557661846",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-24awg-utp-networking-cable-1.cut.webp": {
+    "mtime": 1796720865.284,
+    "seen": 1796734728.3258338,
+    "ast_hash": "59dabf7ad7a7b103a1457e4a74b0cec9",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-24awg-utp-networking-cable.cut.webp": {
+    "mtime": 1796720865.411,
+    "seen": 1796734728.3258414,
+    "ast_hash": "59b32b7ef0fedc0034ad9cd43ff11877",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-patch-cable.cut.webp": {
+    "mtime": 1796720865.572,
+    "seen": 1796734728.3258486,
+    "ast_hash": "107d2ddc8f7f4955766ce9aeed20828d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-utp-networking-cable-box-1.cut.webp": {
+    "mtime": 1796720865.91,
+    "seen": 1796734728.325857,
+    "ast_hash": "e068ab9f03f7d8444a2054e6fb4aaa8d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-utp-networking-cable-box-2.cut.webp": {
+    "mtime": 1796720866.081,
+    "seen": 1796734728.325864,
+    "ast_hash": "b06344a851973947764746db812d168b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cat6-utp-networking-cable-box.cut.webp": {
+    "mtime": 1796720866.326,
+    "seen": 1796734728.325872,
+    "ast_hash": "7dbc2b4c4717fe35616f7522e66fdc1c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/ceiling-mount-speaker.cut.webp": {
+    "mtime": 1796720866.57,
+    "seen": 1796734728.3258793,
+    "ast_hash": "325255aea71244a38c59ec0da4afac5a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cg-04-power-supply-1.cut.webp": {
+    "mtime": 1796720866.82,
+    "seen": 1796734728.3258867,
+    "ast_hash": "5d39b3f8aa53d81b7291ae8a5076478a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/cg-04-power-supply.cut.webp": {
+    "mtime": 1796720867.01,
+    "seen": 1796734728.3258948,
+    "ast_hash": "3f88469953e5813e7d212db1cb187b13",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/crt-5017b-graphic-display-unit.cut.webp": {
+    "mtime": 1796720867.251,
+    "seen": 1796734728.325903,
+    "ast_hash": "78858ac653c0516a29bf0280177633e1",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/dc-dc-converter.cut.webp": {
+    "mtime": 1796720867.507,
+    "seen": 1796734728.3259106,
+    "ast_hash": "65c3dd1a778bfddef0a0d753847b38a4",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/digital-lhs-cable-small-size-1.cut.webp": {
+    "mtime": 1796720867.836,
+    "seen": 1796734728.325919,
+    "ast_hash": "3e3c5c011e1e37469460bea4b7e3b8ed",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/digital-lhs-cable-small-size.cut.webp": {
+    "mtime": 1796720868.003,
+    "seen": 1796734728.3259275,
+    "ast_hash": "55730326e4b822ef1cec3814e328b16e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/digital-linear-heat-detection-adapter-unit.cut.webp": {
+    "mtime": 1796720868.338,
+    "seen": 1796734728.3259351,
+    "ast_hash": "2030a40616c2c3b46ce2985a8b8f18d8",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/digital-linear-heat-detection-termination-unit.cut.webp": {
+    "mtime": 1796720868.567,
+    "seen": 1796734728.3259428,
+    "ast_hash": "619a6f2fb0561e4e24454ea36776e87f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/dtu-1.cut.webp": {
+    "mtime": 1796720868.72,
+    "seen": 1796734728.3259504,
+    "ast_hash": "f0ca5293f6e8ca0ed3a3712672a4f4ad",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/dtu.cut.webp": {
+    "mtime": 1796720868.946,
+    "seen": 1796734728.3259585,
+    "ast_hash": "1eeb3b04e33d3fb186ad98ba172315d5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/earth-leakage-detection-and-earth-fault-localization-system-1.cut.webp": {
+    "mtime": 1796720869.318,
+    "seen": 1796734728.325966,
+    "ast_hash": "0768fd707a055956dc25fcd997a8bfc0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/earth-leakage-detection-and-earth-fault-localization-system-2.cut.webp": {
+    "mtime": 1796720869.595,
+    "seen": 1796734728.3259735,
+    "ast_hash": "2adf4c9b164320123c476c01d8e458f8",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/earth-leakage-detection-and-earth-fault-localization-system-3.cut.webp": {
+    "mtime": 1796720869.983,
+    "seen": 1796734728.325981,
+    "ast_hash": "cffb2a72950cb7fd333508599dd3b6f4",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/earth-leakage-detection-and-earth-fault-localization-system.cut.webp": {
+    "mtime": 1796720870.249,
+    "seen": 1796734728.3259895,
+    "ast_hash": "3d767092167a3a7ad6391855b383e7cc",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-alarm-cable-1.cut.webp": {
+    "mtime": 1796720870.391,
+    "seen": 1796734728.3259969,
+    "ast_hash": "a4e47bbdd9f574539b70e031fd7b8b6e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-alarm-cable.cut.webp": {
+    "mtime": 1796720870.672,
+    "seen": 1796734728.3260045,
+    "ast_hash": "c40b3e9876b611151dcb59632ed84e36",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-resistance-cable-2-core-1.cut.webp": {
+    "mtime": 1796720870.815,
+    "seen": 1796734728.3260124,
+    "ast_hash": "7437752b736dce90690aa446a8380b95",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-resistance-cable-2-core.cut.webp": {
+    "mtime": 1796720870.901,
+    "seen": 1796734728.3260198,
+    "ast_hash": "43faf48d66b17c3f863ae4b7cb45fe14",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-resistance-cable-3-core-1.cut.webp": {
+    "mtime": 1796720870.974,
+    "seen": 1796734728.3260276,
+    "ast_hash": "81bbde36baed8818eee399e2f76539c0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-resistance-cable-3-core.cut.webp": {
+    "mtime": 1796720871.056,
+    "seen": 1796734728.326035,
+    "ast_hash": "45bf27a83a43ff543c4da7f11e6c61da",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-armoured-cable-1.cut.webp": {
+    "mtime": 1796720871.464,
+    "seen": 1796734728.3260427,
+    "ast_hash": "26f427b34cb923f338b544e335e4e70f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-armoured-cable-2.cut.webp": {
+    "mtime": 1796720871.572,
+    "seen": 1796734728.32605,
+    "ast_hash": "34e0e70ae7a5276ce5ac1631ee2b92d7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-armoured-cable.cut.webp": {
+    "mtime": 1796720871.693,
+    "seen": 1796734728.3260584,
+    "ast_hash": "6f494a69c6509636f3b4395cc8ec07f2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-cable-range.cut.webp": {
+    "mtime": 1796720871.887,
+    "seen": 1796734728.3260663,
+    "ast_hash": "d8d2946985a15108a3bea1402712f4df",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-unarmoured-cable-1.cut.webp": {
+    "mtime": 1796720872.366,
+    "seen": 1796734728.326074,
+    "ast_hash": "15a0805f4dfcb7d1dee1d664d034e545",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-unarmoured-cable-2.cut.webp": {
+    "mtime": 1796720872.499,
+    "seen": 1796734728.3260815,
+    "ast_hash": "a8e002968d7ed69717ef7f6f83884f98",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fire-survival-unarmoured-cable.cut.webp": {
+    "mtime": 1796720872.573,
+    "seen": 1796734728.3260891,
+    "ast_hash": "86a77fe982068600716ade729ac3a12d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/frbc.cut.webp": {
+    "mtime": 1796720872.707,
+    "seen": 1796734728.326097,
+    "ast_hash": "17142c8a09fb488510f69e63f61c44ff",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/fuming-liquid-container.cut.webp": {
+    "mtime": 1796720872.897,
+    "seen": 1796734728.3261044,
+    "ast_hash": "a48c198403bd17f037948138676aef6d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/gsm-module-smart-fire-alert-system-1.cut.webp": {
+    "mtime": 1796720873.284,
+    "seen": 1796734728.326112,
+    "ast_hash": "4341a5109422e3b89638c2ffe18c0588",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/gsm-module-smart-fire-alert-system.cut.webp": {
+    "mtime": 1796720873.539,
+    "seen": 1796734728.3261194,
+    "ast_hash": "bd5fb5ac79bd4812fe7ec9573035d40e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/house-wire.cut.webp": {
+    "mtime": 1796720873.902,
+    "seen": 1796734728.3261268,
+    "ast_hash": "40fcef411301d27c80bf2c04e22d3dec",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/inim-aspiration-smoke-detector-1.cut.webp": {
+    "mtime": 1796720874.235,
+    "seen": 1796734728.3261342,
+    "ast_hash": "b18aab6f8d8f0ee7a899faf12ba85d5d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/inim-aspiration-smoke-detector-2.cut.webp": {
+    "mtime": 1796720874.758,
+    "seen": 1796734728.3261425,
+    "ast_hash": "327ae1c24011cb6e972a809824366724",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/inim-aspiration-smoke-detector-3.cut.webp": {
+    "mtime": 1796720875.031,
+    "seen": 1796734728.3261502,
+    "ast_hash": "d665ccaff37340c9ec6a408c29bf50ce",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/inim-aspiration-smoke-detector.cut.webp": {
+    "mtime": 1796720875.341,
+    "seen": 1796734728.3261578,
+    "ast_hash": "314cea9a960d454f94923f96530d0f80",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/injector.cut.webp": {
+    "mtime": 1796720875.474,
+    "seen": 1796734728.3261657,
+    "ast_hash": "48c5731852ee0e4fdaa2028b62676cbc",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/input-output-panel.cut.webp": {
+    "mtime": 1796720875.894,
+    "seen": 1796734728.326173,
+    "ast_hash": "1f348d42cf13d072a923e4e3a76585f4",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/lan-repeater-1.cut.webp": {
+    "mtime": 1796720876.257,
+    "seen": 1796734728.326181,
+    "ast_hash": "76e8b552a6ad495599dde9665eee9af7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/lan-repeater.cut.webp": {
+    "mtime": 1796720876.517,
+    "seen": 1796734728.3261886,
+    "ast_hash": "945f86900fd448e8200fada475372f09",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/led-rope-light-1.cut.webp": {
+    "mtime": 1796720877.19,
+    "seen": 1796734728.326196,
+    "ast_hash": "4da5728cb057eab4f5ba32555b00a8d5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/led-rope-light-2.cut.webp": {
+    "mtime": 1796720877.796,
+    "seen": 1796734728.3262038,
+    "ast_hash": "f0ea561c815248fd2b1c5c33b83d35fc",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/led-rope-light.cut.webp": {
+    "mtime": 1796720878.475,
+    "seen": 1796734728.3262112,
+    "ast_hash": "a4f6ee6dbcd836a960da99e4b1d83efc",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/lhs-cable.cut.webp": {
+    "mtime": 1796720878.832,
+    "seen": 1796734728.326219,
+    "ast_hash": "4b3f96b2d303f4a925c9ca1aaa25de92",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/lightning-protection-1.cut.webp": {
+    "mtime": 1796720879.113,
+    "seen": 1796734728.326227,
+    "ast_hash": "51307080cc72e75f89e95d868fc0573c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/lightning-protection.cut.webp": {
+    "mtime": 1796720879.324,
+    "seen": 1796734728.3262343,
+    "ast_hash": "9d9549902e5db772745b320f95057dcc",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/line-verification-box-1.cut.webp": {
+    "mtime": 1796720879.66,
+    "seen": 1796734728.3262417,
+    "ast_hash": "ea45a3324be8d7b5168e6920464b71d5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/line-verification-box.cut.webp": {
+    "mtime": 1796720879.973,
+    "seen": 1796734728.32625,
+    "ast_hash": "151c1cdffa2c7f732a63f14e6d148f33",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/linear-heat-detection-lhs-module.cut.webp": {
+    "mtime": 1796720880.342,
+    "seen": 1796734728.3262577,
+    "ast_hash": "c6ed869226de994c39015f7275512c73",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/loop-extender.cut.webp": {
+    "mtime": 1796720880.766,
+    "seen": 1796734728.326265,
+    "ast_hash": "3297461a8634c368e58a46856c0d93eb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/lpg-multi-gas-detector.cut.webp": {
+    "mtime": 1796720881.12,
+    "seen": 1796734728.326273,
+    "ast_hash": "70c74bc068b050860764eb5e4bc10f5b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/manual-call-point-key.cut.webp": {
+    "mtime": 1796720881.273,
+    "seen": 1796734728.32628,
+    "ast_hash": "a47af2ace12894f7743f60b780a64613",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/naj2212-wall-mounted-telephone-handset.cut.webp": {
+    "mtime": 1796720881.465,
+    "seen": 1796734728.3262875,
+    "ast_hash": "4b1c7d941d64fc2c90affc85cf438301",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf-msdac-1.cut.webp": {
+    "mtime": 1796720881.643,
+    "seen": 1796734728.3262951,
+    "ast_hash": "5081ba2ff7a0c8a70f6b2542418064f5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf-msdac-2.cut.webp": {
+    "mtime": 1796720882.021,
+    "seen": 1796734728.3263025,
+    "ast_hash": "90a2046078f1f25f82b09283da0031da",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf-msdac-3.cut.webp": {
+    "mtime": 1796720882.474,
+    "seen": 1796734728.32631,
+    "ast_hash": "fa093a1d9271921ef13e4ecf01f67589",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf-msdac.cut.webp": {
+    "mtime": 1796720882.774,
+    "seen": 1796734728.3263173,
+    "ast_hash": "c718b26f3dd3c12476c5d1fb54dc344b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf-optilink-can-bus-to-fiber-converter-ofc-converter.cut.webp": {
+    "mtime": 1796720883.246,
+    "seen": 1796734728.326325,
+    "ast_hash": "b249563c9a20d27c1d03cbf77447fe26",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf1-single-loop-fire-panel.cut.webp": {
+    "mtime": 1796720883.594,
+    "seen": 1796734728.3263323,
+    "ast_hash": "b9628ed1694b29b400a00ebe6e2a11c8",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf1000-l-alarm-point-distance-locator-1.cut.webp": {
+    "mtime": 1796720883.99,
+    "seen": 1796734728.326341,
+    "ast_hash": "6d0f6c30b19fdded98761dbc8c2a51e7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf1000-l-alarm-point-distance-locator.cut.webp": {
+    "mtime": 1796720884.449,
+    "seen": 1796734728.3263488,
+    "ast_hash": "34d9b8bc266f3a5b75aa3bc09852052e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf111-independent-photoelectric-smoke-detector.cut.webp": {
+    "mtime": 1796720884.897,
+    "seen": 1796734728.3263562,
+    "ast_hash": "b6a75107b9aeb28cb75b396bd8ae87b2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf2180-public-announcement-system.cut.webp": {
+    "mtime": 1796720885.307,
+    "seen": 1796734728.3263645,
+    "ast_hash": "97088bf7347bb7eb2e23a3fb2c2818d0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf2213-telephone-jack.cut.webp": {
+    "mtime": 1796720885.83,
+    "seen": 1796734728.3263721,
+    "ast_hash": "97a1124a7b81d65be86d405ceb090ba8",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-16-loops-addressable-fire-alarm-control-panel-with-pa-system-1.cut.webp": {
+    "mtime": 1796720886.215,
+    "seen": 1796734728.3263807,
+    "ast_hash": "f419e8722860c4e7d437dc5f530c630f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-16-loops-addressable-fire-alarm-control-panel-with-pa-system-2.cut.webp": {
+    "mtime": 1796720886.575,
+    "seen": 1796734728.3263888,
+    "ast_hash": "a769324e94b5b40f7732c722122cd75f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-16-loops-addressable-fire-alarm-control-panel-with-pa-system-3.cut.webp": {
+    "mtime": 1796720886.922,
+    "seen": 1796734728.326397,
+    "ast_hash": "56910372cfb8ebc166f21c25d3aab383",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-16-loops-addressable-fire-alarm-control-panel-with-pa-system-4.cut.webp": {
+    "mtime": 1796720887.278,
+    "seen": 1796734728.3264062,
+    "ast_hash": "f23d8dbd7e85854bda32e27be13f7cb6",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-16-loops-addressable-fire-alarm-control-panel-with-pa-system.cut.webp": {
+    "mtime": 1796720887.509,
+    "seen": 1796734728.326414,
+    "ast_hash": "c6306fba62973072ee2c2d89180afd45",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-rs-protocol-transponder-modbus-1.cut.webp": {
+    "mtime": 1796720887.957,
+    "seen": 1796734728.3264217,
+    "ast_hash": "439c73030ada6722f9db329b524af7fb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5000-rs-protocol-transponder-modbus.cut.webp": {
+    "mtime": 1796720888.37,
+    "seen": 1796734728.3264296,
+    "ast_hash": "67b0575584974daefc32480d815905dc",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5023-handheld-encoder.cut.webp": {
+    "mtime": 1796720888.616,
+    "seen": 1796734728.3264375,
+    "ast_hash": "01ec26c9dda4139d3bf231d51e9ac0e7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5029-handheld-encoder.cut.webp": {
+    "mtime": 1796720888.757,
+    "seen": 1796734728.3264456,
+    "ast_hash": "0f4b14ded76030ad56e3f4525504f278",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5039-fire-telephone-panel-1.cut.webp": {
+    "mtime": 1796720888.895,
+    "seen": 1796734728.326454,
+    "ast_hash": "7f4f273d5ad5bba5ce08036a8980ceed",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5039-fire-telephone-panel.cut.webp": {
+    "mtime": 1796720889.135,
+    "seen": 1796734728.3264623,
+    "ast_hash": "02931a3bc51c88ea56471e75d1c60f24",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109-cpu-board.cut.webp": {
+    "mtime": 1796720889.573,
+    "seen": 1796734728.3264704,
+    "ast_hash": "7585981f2ae06a9097e441fc58d543e2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109-lcd-display.cut.webp": {
+    "mtime": 1796720889.766,
+    "seen": 1796734728.3264792,
+    "ast_hash": "01e70e799220fa6856cf1b6732f0a73a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109-power-supply.cut.webp": {
+    "mtime": 1796720890.129,
+    "seen": 1796734728.3264873,
+    "ast_hash": "907cdbf464e92d72cfd06083b1b6aa77",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109i-addressable-fire-alarm-control-panel-red-1.cut.webp": {
+    "mtime": 1796720890.373,
+    "seen": 1796734728.3264978,
+    "ast_hash": "e7f6ee0ba438532dbe971608e9e5ec7c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109i-addressable-fire-alarm-control-panel-red-2.cut.webp": {
+    "mtime": 1796720890.547,
+    "seen": 1796734728.3265097,
+    "ast_hash": "8f8e29bcfac1194ae0c4ca3b7b98448c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109i-addressable-fire-alarm-control-panel-red-3.cut.webp": {
+    "mtime": 1796720890.832,
+    "seen": 1796734728.32652,
+    "ast_hash": "3edea55345fc414460d7e50651651f4d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109i-addressable-fire-alarm-control-panel-red-4.cut.webp": {
+    "mtime": 1796720891.165,
+    "seen": 1796734728.3265278,
+    "ast_hash": "8884b18ad093c24816cb27337f99ed5c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5109i-addressable-fire-alarm-control-panel-red.cut.webp": {
+    "mtime": 1796720891.474,
+    "seen": 1796734728.3265357,
+    "ast_hash": "94471641364c9b3cde790e86d70307af",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5120-addressable-fire-alarm-control-panel.cut.webp": {
+    "mtime": 1796720891.815,
+    "seen": 1796734728.326545,
+    "ast_hash": "d73d73252760c6a14cf113da4f27cc84",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5131-addressable-smoke-detector-non-lpcb.cut.webp": {
+    "mtime": 1796720892.157,
+    "seen": 1796734728.326556,
+    "ast_hash": "9d1185e140c6080701c9ca52f292aaf0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5132-addressable-heat-detector-non-lpcb.cut.webp": {
+    "mtime": 1796720892.59,
+    "seen": 1796734728.3265681,
+    "ast_hash": "fa9f2f2fe3a345eb6ddc2b59ee3f2787",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5160-addressable-fire-alarm-control-panel.cut.webp": {
+    "mtime": 1796720893.144,
+    "seen": 1796734728.3265796,
+    "ast_hash": "911c10468ca54868f3c61f2b4c37769d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5161-addressable-smoke-detector-1.cut.webp": {
+    "mtime": 1796720893.474,
+    "seen": 1796734728.3265903,
+    "ast_hash": "1fa583546040ff41561fa79779ec0c13",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5161-addressable-smoke-detector.cut.webp": {
+    "mtime": 1796720893.815,
+    "seen": 1796734728.3266015,
+    "ast_hash": "9d1185e140c6080701c9ca52f292aaf0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5162-addressable-heat-detector-1.cut.webp": {
+    "mtime": 1796720894.065,
+    "seen": 1796734728.3266125,
+    "ast_hash": "dfa0c3dfb3769b978799cf15c6bb63b7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5162-addressable-heat-detector-2.cut.webp": {
+    "mtime": 1796720894.436,
+    "seen": 1796734728.326624,
+    "ast_hash": "6b1198dd6e28c4ef1311be679fa861c7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5162-addressable-heat-detector.cut.webp": {
+    "mtime": 1796720894.912,
+    "seen": 1796734728.3266344,
+    "ast_hash": "fa9f2f2fe3a345eb6ddc2b59ee3f2787",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5163-addressable-combined-heat-and-smoke-detector-1.cut.webp": {
+    "mtime": 1796720895.345,
+    "seen": 1796734728.3266428,
+    "ast_hash": "25090f7e71148309d7c3d49e7c3d577b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5163-addressable-combined-heat-and-smoke-detector.cut.webp": {
+    "mtime": 1796720895.781,
+    "seen": 1796734728.3266504,
+    "ast_hash": "6d27095a83d942ac3e4fa204faf3bfaa",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5167-addressable-combined-heat-and-smoke-detector-non-lpcb.cut.webp": {
+    "mtime": 1796720896.032,
+    "seen": 1796734728.326658,
+    "ast_hash": "6d27095a83d942ac3e4fa204faf3bfaa",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5208a-fire-telephone-handset.cut.webp": {
+    "mtime": 1796720896.15,
+    "seen": 1796734728.3266659,
+    "ast_hash": "732fbf4b625374d70b2ec70cec0462dd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5210-addressable-loop-isolator-non-lpcb.cut.webp": {
+    "mtime": 1796720896.333,
+    "seen": 1796734728.3266747,
+    "ast_hash": "2289a24108fe38e9e3245fd58b71fdf7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5211-addressable-single-input-module-non-lpcb.cut.webp": {
+    "mtime": 1796720896.65,
+    "seen": 1796734728.3266826,
+    "ast_hash": "f2b2939d416f20d4b6f1677281b237e7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5214-addressable-manual-call-point-non-lpcb.cut.webp": {
+    "mtime": 1796720896.874,
+    "seen": 1796734728.3266907,
+    "ast_hash": "f560f336e96998c8db05ebffbf6e61e3",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5236-addressable-sounder-strobe-hooter-non-lpcb.cut.webp": {
+    "mtime": 1796720897.148,
+    "seen": 1796734728.3266985,
+    "ast_hash": "f6e65730528554bfe55af3c2dffd91cf",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5260-addressable-loop-isolator.cut.webp": {
+    "mtime": 1796720897.46,
+    "seen": 1796734728.3267062,
+    "ast_hash": "2289a24108fe38e9e3245fd58b71fdf7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5261-addressable-monitor-input-module.cut.webp": {
+    "mtime": 1796720897.791,
+    "seen": 1796734728.3267136,
+    "ast_hash": "f2b2939d416f20d4b6f1677281b237e7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5263-addressable-input-output-i-o-control-module.cut.webp": {
+    "mtime": 1796720898.061,
+    "seen": 1796734728.326722,
+    "ast_hash": "e2eb0e5c4d765f45e45d22be82ff54cb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5264-addressable-manual-call-point.cut.webp": {
+    "mtime": 1796720898.325,
+    "seen": 1796734728.32673,
+    "ast_hash": "22819333c3a6a864d280953d02234709",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5265-addressable-input-output-i-o-control-module-non-lpcb.cut.webp": {
+    "mtime": 1796720898.649,
+    "seen": 1796734728.326738,
+    "ast_hash": "e2eb0e5c4d765f45e45d22be82ff54cb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5265-loop-powered-input-output-module.cut.webp": {
+    "mtime": 1796720898.974,
+    "seen": 1796734728.3267465,
+    "ast_hash": "e2eb0e5c4d765f45e45d22be82ff54cb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5266-addressable-sounder-strobe-hooter.cut.webp": {
+    "mtime": 1796720899.292,
+    "seen": 1796734728.3267543,
+    "ast_hash": "635338f0f4db9ac7d5f0e172687b43bf",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5269-addressable-dual-input-module.cut.webp": {
+    "mtime": 1796720899.672,
+    "seen": 1796734728.3267622,
+    "ast_hash": "de8fd4ba8944787cd21caea971437c75",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5270-addressable-sounder-strobe-hooter.cut.webp": {
+    "mtime": 1796720900.107,
+    "seen": 1796734728.32677,
+    "ast_hash": "31eb70710c3b58dd0466917406c40741",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5272-addressable-zone-module.cut.webp": {
+    "mtime": 1796720900.373,
+    "seen": 1796734728.3267777,
+    "ast_hash": "92067ef0bdc6ff79c17705ee062fdf1d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5801-aspirating-smoke-detection-panel-1.cut.webp": {
+    "mtime": 1796720900.6,
+    "seen": 1796734728.3267858,
+    "ast_hash": "4e5b803812e55d0933b315d2dc2ec4b8",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5801-aspirating-smoke-detection-panel.cut.webp": {
+    "mtime": 1796720900.885,
+    "seen": 1796734728.3267937,
+    "ast_hash": "2d01bcbda96243e210d902004eb6b728",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5802-aspirating-smoke-detection-panel.cut.webp": {
+    "mtime": 1796720901.019,
+    "seen": 1796734728.326802,
+    "ast_hash": "9742f12058ef9e422c5a668e2f1c3b1b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf5862-repeater-panel.cut.webp": {
+    "mtime": 1796720901.413,
+    "seen": 1796734728.3268101,
+    "ast_hash": "075b519fe426c8bac6e5bb418f753e3f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf8000-1-8-loop-intelligent-addressable-fire-alarm-control-panel-1.cut.webp": {
+    "mtime": 1796720901.877,
+    "seen": 1796734728.3268175,
+    "ast_hash": "b55f58fa1a5a381da26211a1d725d9b6",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/nf8000-1-8-loop-intelligent-addressable-fire-alarm-control-panel.cut.webp": {
+    "mtime": 1796720902.149,
+    "seen": 1796734728.326826,
+    "ast_hash": "8615d02465dfd7b0566b4897cd320c4e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/power-amplifier-150w-300w-500w.cut.webp": {
+    "mtime": 1796720902.299,
+    "seen": 1796734728.326834,
+    "ast_hash": "da898c0d41c5d4de7641bd491bec2823",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/power-supply-distributer.cut.webp": {
+    "mtime": 1796720902.492,
+    "seen": 1796734728.3268416,
+    "ast_hash": "02ac977041632f265c79dbb7c6b859ae",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/probe-type-bi-metallic-heat-detector.cut.webp": {
+    "mtime": 1796720902.91,
+    "seen": 1796734728.3268492,
+    "ast_hash": "1d2623ad69daa756642d04d02a7395a7",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/probe-type-heat-detector.cut.webp": {
+    "mtime": 1796720903.288,
+    "seen": 1796734728.3268573,
+    "ast_hash": "25223745e0f4f730e89bbf7111bc0b24",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/processor-unit-1.cut.webp": {
+    "mtime": 1796720903.541,
+    "seen": 1796734728.326865,
+    "ast_hash": "b2adbad8a3429bd5003c2a284f0de80f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/processor-unit-2.cut.webp": {
+    "mtime": 1796720903.88,
+    "seen": 1796734728.3268726,
+    "ast_hash": "dfdc22884c1c5a4a38e82d04c2205b1b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/processor-unit.cut.webp": {
+    "mtime": 1796720904.207,
+    "seen": 1796734728.3268802,
+    "ast_hash": "6683ea7b669b3859e50b7e5a956ae2cf",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/rail-sensor-1.cut.webp": {
+    "mtime": 1796720904.532,
+    "seen": 1796734728.3268876,
+    "ast_hash": "f6c2b249b79de52a502c96db1e01d87d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/rail-sensor-2.cut.webp": {
+    "mtime": 1796720904.914,
+    "seen": 1796734728.326896,
+    "ast_hash": "e3c2c3b2e50c26fe56725f3eb36e353b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/rail-sensor.cut.webp": {
+    "mtime": 1796720905.359,
+    "seen": 1796734728.3269033,
+    "ast_hash": "b354ef5e139eaa27c0d3693b7d431930",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/relay-rack.cut.webp": {
+    "mtime": 1796720905.825,
+    "seen": 1796734728.3269112,
+    "ast_hash": "ec453984f45468fa16d0998a0799dd32",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/rod-extender.cut.webp": {
+    "mtime": 1796720905.939,
+    "seen": 1796734728.3269193,
+    "ast_hash": "d1f33a646d7fc0cf555ffa38df5543bd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/screw-driver.cut.webp": {
+    "mtime": 1796720906.091,
+    "seen": 1796734728.3269272,
+    "ast_hash": "91d003e03c00533c7b114172d56b52d2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/securiton-asd-sec-asd-532-1.cut.webp": {
+    "mtime": 1796720906.341,
+    "seen": 1796734728.326935,
+    "ast_hash": "26e397187edbbadaefa2dee377fe1ec1",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/securiton-asd-sec-asd-532-2.cut.webp": {
+    "mtime": 1796720906.846,
+    "seen": 1796734728.326943,
+    "ast_hash": "e94e57e09748072f85f7592f99c3be88",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/securiton-asd-sec-asd-532.cut.webp": {
+    "mtime": 1796720907.208,
+    "seen": 1796734728.3269517,
+    "ast_hash": "7bd06cfdbd4f55792b8bfd2d7b8be42c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/smoke-and-heat-detector-tester-1.cut.webp": {
+    "mtime": 1796720907.404,
+    "seen": 1796734728.3269596,
+    "ast_hash": "c84f524a597462b84f0aaded8bb45a4d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/smoke-and-heat-detector-tester-2.cut.webp": {
+    "mtime": 1796720907.77,
+    "seen": 1796734728.326967,
+    "ast_hash": "94bddfa0b428833e4526e318465a08e8",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/smoke-and-heat-detector-tester.cut.webp": {
+    "mtime": 1796720907.997,
+    "seen": 1796734728.3269749,
+    "ast_hash": "b1e813178ed6e45b64b61efa023e9c44",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/sounder-base.cut.webp": {
+    "mtime": 1796720908.825,
+    "seen": 1796734728.326983,
+    "ast_hash": "3688dd5de652373336420dfaf1f5f6a2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tcp-ip-module-1.cut.webp": {
+    "mtime": 1796720909.291,
+    "seen": 1796734728.3269908,
+    "ast_hash": "ee19c7498e5f4677600cc1d6b2bee380",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tcp-ip-module.cut.webp": {
+    "mtime": 1796720909.779,
+    "seen": 1796734728.3269992,
+    "ast_hash": "56993fa668b59818e6df6bd5676b4d36",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tester-head.cut.webp": {
+    "mtime": 1796720910.024,
+    "seen": 1796734728.3270073,
+    "ast_hash": "587d5422f38ebcef98b1bc678646239f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/track-box-1.cut.webp": {
+    "mtime": 1796720910.431,
+    "seen": 1796734728.3270159,
+    "ast_hash": "52f60ddd72d7bbdb8d46ad83607408e2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/track-box.cut.webp": {
+    "mtime": 1796720910.881,
+    "seen": 1796734728.327024,
+    "ast_hash": "deac8b4edd2c091862f0dba6905f93b2",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/transformer.cut.webp": {
+    "mtime": 1796720911.341,
+    "seen": 1796734728.3270319,
+    "ast_hash": "1ca0ac12a705077722a8e764e151a487",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/triple-sensor-uv-ir-flame-detector.cut.webp": {
+    "mtime": 1796720911.744,
+    "seen": 1796734728.3270397,
+    "ast_hash": "03b789fe5fd786d654abf468b85ce143",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tx3703-intelligent-reflective-beam-detector-non-lpcb-1.cut.webp": {
+    "mtime": 1796720912.141,
+    "seen": 1796734728.3270473,
+    "ast_hash": "4c370b8b8ea43f8048a650f2a72d00b6",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tx3703-intelligent-reflective-beam-detector-non-lpcb.cut.webp": {
+    "mtime": 1796720912.544,
+    "seen": 1796734728.327056,
+    "ast_hash": "2a5f284b9a9840c9c0eeb0d068e14335",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tx7130-conventional-reflective-beam-detector-lpcb-1.cut.webp": {
+    "mtime": 1796720913.175,
+    "seen": 1796734728.327064,
+    "ast_hash": "850d9e589cb07e2f63c3b49abf619994",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tx7130-conventional-reflective-beam-detector-lpcb-2.cut.webp": {
+    "mtime": 1796720913.563,
+    "seen": 1796734728.3270717,
+    "ast_hash": "2cd3770cfba7406edfb1b1207721e3c0",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tx7130-conventional-reflective-beam-detector-lpcb-3.cut.webp": {
+    "mtime": 1796720913.942,
+    "seen": 1796734728.3270795,
+    "ast_hash": "5d2d361a9385197c947ec0004a891779",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/tx7130-conventional-reflective-beam-detector-lpcb.cut.webp": {
+    "mtime": 1796720914.502,
+    "seen": 1796734728.3270872,
+    "ast_hash": "a3921b80a4ab3051668ceb176909f37d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/ul-listed-fire-resistance-cable-2-core-1.cut.webp": {
+    "mtime": 1796720914.707,
+    "seen": 1796734728.3270946,
+    "ast_hash": "e3055559a8e4f8425e688b82a0e0ee9a",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/ul-listed-fire-resistance-cable-2-core.cut.webp": {
+    "mtime": 1796720914.867,
+    "seen": 1796734728.3271027,
+    "ast_hash": "43faf48d66b17c3f863ae4b7cb45fe14",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/unarmoured-fire-alarm-cable-1.cut.webp": {
+    "mtime": 1796720915.324,
+    "seen": 1796734728.3271103,
+    "ast_hash": "268c355ed0808531dd94b7bc0064e1fe",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/unarmoured-fire-alarm-cable-2.cut.webp": {
+    "mtime": 1796720915.508,
+    "seen": 1796734728.3271184,
+    "ast_hash": "19a931a563c539cb403bda838bb96860",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/unarmoured-fire-alarm-cable.cut.webp": {
+    "mtime": 1796720915.674,
+    "seen": 1796734728.327126,
+    "ast_hash": "cdaef6000fb39defc98d247d3d27926e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/uv-ir-flame-detector.cut.webp": {
+    "mtime": 1796720916.141,
+    "seen": 1796734728.327134,
+    "ast_hash": "720be3d41cfbcf5a388e643519961c71",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/wall-mount-speaker-1.cut.webp": {
+    "mtime": 1796720916.777,
+    "seen": 1796734728.3271415,
+    "ast_hash": "544f5f9079d3a70842366da1af2101ef",
+    "semantic_hash": ""
+  },
+  "public/assets/products/catalog/wall-mount-speaker.cut.webp": {
+    "mtime": 1796720917.305,
+    "seen": 1796734728.3271494,
+    "ast_hash": "18743e84b6112d1991593f7c2433557b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/hero/cable-from-cat.webp": {
+    "mtime": 1796720915.674,
+    "seen": 1796734728.3271797,
+    "ast_hash": "cdaef6000fb39defc98d247d3d27926e",
+    "semantic_hash": ""
+  },
+  "src/data/notofire2026.ts": {
+    "mtime": 1796802685.81097,
+    "seen": 1796802728.2876747,
+    "ast_hash": "18ae6add3e4bc58d05a6d073dace6ea3",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/fa100-aspirating-smoke-detector.webp": {
+    "mtime": 1796802594.872525,
+    "seen": 1796802728.2890604,
+    "ast_hash": "f51abf8de96000e299caa6bbf434ee84",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/gsm-smart-fire-alert.webp": {
+    "mtime": 1796802593.5896933,
+    "seen": 1796802728.2890627,
+    "ast_hash": "3fa691de47c02a81a9fd07db7077d723",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf-optilink-canbus-fiber.webp": {
+    "mtime": 1796802594.05671,
+    "seen": 1796802728.2890646,
+    "ast_hash": "5e956144710170423d12625ec72961cf",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf1-fire-alarm-panel.webp": {
+    "mtime": 1796802591.523325,
+    "seen": 1796802728.2890668,
+    "ast_hash": "ee873dc278407f563883d824b8ecc0c3",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf1000-l-alarm-point-distance-locator.webp": {
+    "mtime": 1796802595.073285,
+    "seen": 1796802728.2890687,
+    "ast_hash": "544ef0ac02c2a43d722e5734d7449b3d",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf1000-linear-heat-detection-module.webp": {
+    "mtime": 1796802594.941747,
+    "seen": 1796802728.2890708,
+    "ast_hash": "2a811af255613e6dace8561eed09c9ff",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf1000-linear-heat-sensing-cable.webp": {
+    "mtime": 1796802594.9244988,
+    "seen": 1796802728.289073,
+    "ast_hash": "6ea1e90dc0d64ba97a303c493567c812",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf1000-t-smoke-heat-tester.webp": {
+    "mtime": 1796802595.3748593,
+    "seen": 1796802728.2890747,
+    "ast_hash": "686be929952644318bc72a771dabd94e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf111-independent-smoke-detector.webp": {
+    "mtime": 1796802595.425384,
+    "seen": 1796802728.2890768,
+    "ast_hash": "2f56f9fcb6bd4c4a4b26bd0aca3a9253",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf2180-pa-system.webp": {
+    "mtime": 1796802594.4086587,
+    "seen": 1796802728.2890787,
+    "ast_hash": "028ef13128264126a0e6eabfb8d221f4",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5000-fire-alarm-panel.webp": {
+    "mtime": 1796802591.3398309,
+    "seen": 1796802728.2890809,
+    "ast_hash": "4833ba11fc76672292938634d7df55cd",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5039-fire-telephone-panel.webp": {
+    "mtime": 1796802594.5231946,
+    "seen": 1796802728.2890825,
+    "ast_hash": "78fd9c091980ee178c76ab25d5a52be6",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5109-fire-alarm-panel.webp": {
+    "mtime": 1796802591.2400312,
+    "seen": 1796802728.2890847,
+    "ast_hash": "99ae39277396f99e77c61389b2fb6d69",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5161-smoke-detector.webp": {
+    "mtime": 1796802591.7400334,
+    "seen": 1796802728.2890866,
+    "ast_hash": "0dd62191a4a6963049a0851407d8aa96",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5162-heat-detector.webp": {
+    "mtime": 1796802591.8564062,
+    "seen": 1796802728.2890885,
+    "ast_hash": "ccdcea05438f8facfc8f86e67479833f",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5163-combined-detector.webp": {
+    "mtime": 1796802591.9899557,
+    "seen": 1796802728.2890909,
+    "ast_hash": "463d273d9d85dceaf0b07677a8b5077e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf517s-sounder-base.webp": {
+    "mtime": 1796802593.8233643,
+    "seen": 1796802728.2890925,
+    "ast_hash": "7a9bef8e3aa9b9150062d57205704a5e",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5260-loop-isolator.webp": {
+    "mtime": 1796802592.6898363,
+    "seen": 1796802728.2890947,
+    "ast_hash": "0bef940bd1395acc7a989cebfec65389",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5261-monitor-module.webp": {
+    "mtime": 1796802592.5400603,
+    "seen": 1796802728.2890966,
+    "ast_hash": "de9e5e4c1d45768cf697c2bcbcf7670c",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5263-io-control-module.webp": {
+    "mtime": 1796802592.8398306,
+    "seen": 1796802728.2890985,
+    "ast_hash": "31b20ad89aa0fb4bb415659f85f95997",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5264-manual-call-point.webp": {
+    "mtime": 1796802592.391729,
+    "seen": 1796802728.2891006,
+    "ast_hash": "75bfc95dcd6175c504531dbd4987e865",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5265-loop-powered-io-module.webp": {
+    "mtime": 1796802593.4570346,
+    "seen": 1796802728.2891023,
+    "ast_hash": "fb59fbf6c0cdd45a392729cdf8fbdc7b",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5266-sounder-strobe.webp": {
+    "mtime": 1796802592.1066468,
+    "seen": 1796802728.2891045,
+    "ast_hash": "da4237afd5c2abc6a21607b034944cde",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5269-dual-input-module.webp": {
+    "mtime": 1796802593.0233073,
+    "seen": 1796802728.2891061,
+    "ast_hash": "139a1de0cdec37d1aa11c0a2463024ea",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5270-sounder-strobe.webp": {
+    "mtime": 1796802592.2732463,
+    "seen": 1796802728.289108,
+    "ast_hash": "a6d246914e47509beba5b359973e85b5",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5272-zone-module.webp": {
+    "mtime": 1796802593.2399428,
+    "seen": 1796802728.28911,
+    "ast_hash": "252158224d8e054d3c4368ddb44d1859",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5273-response-indicator.webp": {
+    "mtime": 1796802593.795248,
+    "seen": 1796802728.289112,
+    "ast_hash": "a599529ed8a7b39219c29a936fe17cdb",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf5862-repeater-panel.webp": {
+    "mtime": 1796802594.6231449,
+    "seen": 1796802728.289114,
+    "ast_hash": "724a6d75c8c246b86be451ae1e615e47",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/nf6020-loop-extender.webp": {
+    "mtime": 1796802593.9091437,
+    "seen": 1796802728.289116,
+    "ast_hash": "1ba19cb543c9055c06df54864d67f5de",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/notofire-cat6-networking-cable.webp": {
+    "mtime": 1796802595.6399477,
+    "seen": 1796802728.289118,
+    "ast_hash": "764b346e8c709a89fcd8cb6122587704",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/notofire-fire-alarm-cables.webp": {
+    "mtime": 1796802595.573386,
+    "seen": 1796802728.2891197,
+    "ast_hash": "e8222cc85317ed317d800566bb935f56",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/notofire-fire-survival-cables.webp": {
+    "mtime": 1796802595.540078,
+    "seen": 1796802728.2891219,
+    "ast_hash": "1da6c9aac2dd2836f0ddbd5f724762ea",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/tcp-ip-module.webp": {
+    "mtime": 1796802595.523312,
+    "seen": 1796802728.2891238,
+    "ast_hash": "6d9c6a906d40fe13ced83e9ca7b17097",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/tx3703-intelligent-beam-detector.webp": {
+    "mtime": 1796802594.2567594,
+    "seen": 1796802728.289126,
+    "ast_hash": "915498030f92664764430e610cfda9d8",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/tx7130-conventional-beam-detector.webp": {
+    "mtime": 1796802594.1898859,
+    "seen": 1796802728.2891273,
+    "ast_hash": "cca9ab84096f34209cb601ed5271c420",
+    "semantic_hash": ""
+  },
+  "public/assets/products/notofire-2026/ul-fire-resistance-cables-ph120.webp": {
+    "mtime": 1796802595.1901388,
+    "seen": 1796802728.2891295,
+    "ast_hash": "19f6594e6319830d61a925b5e843c5d2",
+    "semantic_hash": ""
+  },
+  "src/shop/flyToCart.ts": {
+    "mtime": 1796905739.2490807,
+    "seen": 1796905791.604197,
+    "ast_hash": "212315367816912c8a02126078f8f0e5",
+    "semantic_hash": ""
+  },
+  "src/shop/heartBurst.ts": {
+    "mtime": 1796906022.1646922,
+    "seen": 1796906065.5386806,
+    "ast_hash": "ba816131818d71153f678c64a8d63563",
+    "semantic_hash": ""
+  },
+  "src/layout/Navbar/AddressPicker.tsx": {
+    "mtime": 1796906630.5731149,
+    "seen": 1796906657.7402668,
+    "ast_hash": "b107288d15e7ac2b59625969d06f129f",
+    "semantic_hash": ""
+  },
+  "src/shop/currentLocation.ts": {
+    "mtime": 1796906500.297115,
+    "seen": 1796906572.3547046,
+    "ast_hash": "d9108878441a44c496c951e01d7f7585",
+    "semantic_hash": ""
+  },
+  "src/shop/toast.ts": {
+    "mtime": 1796906624.250247,
+    "seen": 1796906657.7403586,
+    "ast_hash": "f6044371107a4c020122f7b117d7bfbb",
+    "semantic_hash": ""
+  }
+}

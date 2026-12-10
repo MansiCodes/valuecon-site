@@ -1,0 +1,69 @@
+.certs {
+  background: #f8f0e7;
+  border-block: 0;
+}
+
+.certs__rows {
+  display: grid;
+  gap: 1.25rem;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.ticker {
+  overflow: hidden;
+}
+
+.ticker__track {
+  display: flex;
+  width: max-content;
+  gap: 1rem;
+  animation: tick 38s linear infinite;
+}
+
+.ticker--rtl .ticker__track {
+  animation-direction: reverse;
+  animation-duration: 42s;
+}
+
+.ticker:hover .ticker__track {
+  animation-play-state: paused;
+}
+
+.ticker__item {
+  flex: 0 0 auto;
+  width: 148px;
+  height: 96px;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.65rem 0.85rem;
+  box-shadow: var(--card-shadow);
+}
+
+.ticker__item img {
+  max-height: 72px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+@keyframes tick {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker__track {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
+}

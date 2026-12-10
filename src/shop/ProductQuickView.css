@@ -1,0 +1,311 @@
+.pqv {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.pqv__backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: rgba(9, 10, 13, 0.55);
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.pqv__panel {
+  position: relative;
+  z-index: 1;
+  width: min(680px, 100%);
+  max-height: min(86vh, 720px);
+  overflow: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 0;
+  background: rgba(255, 251, 247, 0.14);
+  border: 1px solid rgba(255, 248, 240, 0.28);
+  border-radius: var(--radius);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(22px) saturate(1.25);
+  -webkit-backdrop-filter: blur(22px) saturate(1.25);
+  color: #f7f3ef;
+}
+
+.pqv__x {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.75rem;
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+}
+
+.pqv__media {
+  display: grid;
+  place-items: center;
+  min-height: 280px;
+  padding: 1.5rem;
+  background: transparent;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.pqv__media img {
+  max-width: 100%;
+  max-height: min(420px, 50vh);
+  object-fit: contain;
+  background: transparent;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.35));
+}
+
+.pqv__body {
+  padding: 1.5rem 1.5rem 1.35rem;
+  display: grid;
+  align-content: start;
+  gap: 0.55rem;
+}
+
+.pqv__cat {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(224, 168, 120, 0.95);
+}
+
+.pqv__body h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.4vw, 1.55rem);
+  color: #fff;
+  line-height: 1.25;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.pqv__price {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #f0dcc8;
+}
+
+.pqv__desc {
+  margin: 0;
+  color: rgba(247, 243, 239, 0.88);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.pqv__features {
+  margin: 0.25rem 0 0;
+  padding-left: 1.15rem;
+  color: rgba(247, 243, 239, 0.92);
+  font-size: 0.9rem;
+}
+
+.pqv__features li {
+  margin-bottom: 0.25rem;
+}
+
+.pqv__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 0.7rem;
+}
+
+.pqv__icon-btn {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+  backdrop-filter: blur(8px);
+}
+
+.pqv__icon-btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+.pqv__icon-btn:hover {
+  background: rgba(196, 137, 90, 0.35);
+  border-color: rgba(224, 168, 120, 0.7);
+  transform: translateY(-1px);
+}
+
+.pqv__cart {
+  background: linear-gradient(135deg, rgba(196, 137, 90, 0.85), rgba(143, 92, 56, 0.9));
+  border-color: rgba(224, 168, 120, 0.55);
+}
+
+.pqv__wish.is-on {
+  color: #ff6b6b;
+  border-color: rgba(255, 107, 107, 0.55);
+  background: rgba(180, 35, 24, 0.28);
+}
+
+.pqv__details {
+  margin-left: 0.15rem;
+  padding: 0.65rem 1.15rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+}
+
+.pqv__details:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Docked fully on the right beside the frozen hero product */
+.pqv--beside {
+  position: absolute;
+  inset: auto;
+  left: auto;
+  right: max(1.5rem, 2.5vw);
+  top: calc(var(--nav-h, 72px) + 1rem);
+  bottom: 1.25rem;
+  z-index: 45;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0;
+  pointer-events: none;
+}
+
+.pqv--beside .pqv__backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(9, 10, 13, 0.28);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  pointer-events: auto;
+}
+
+.pqv--beside .pqv__panel {
+  pointer-events: auto;
+  width: min(560px, calc(100vw - 3rem));
+  max-height: 100%;
+  grid-template-columns: minmax(150px, 0.72fr) minmax(0, 1.28fr);
+  transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: pqvBesideIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.pqv--beside .pqv__panel.is-expanded {
+  width: min(860px, calc(100vw - 3rem));
+  grid-template-columns: minmax(160px, 0.45fr) minmax(0, 1.55fr);
+}
+
+.pqv--beside .pqv__panel.is-expanded .pqv__features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.25rem;
+}
+
+.pqv__desc.is-clamped {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.pqv__more {
+  justify-self: start;
+  border: 0;
+  padding: 0.15rem 0;
+  background: none;
+  color: rgba(224, 168, 120, 0.98);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pqv__more:hover {
+  color: #fff;
+}
+
+.pqv--beside .pqv__media {
+  min-height: 180px;
+  padding: 1rem;
+}
+
+.pqv--beside .pqv__media img {
+  max-height: 240px;
+}
+
+.pqv--beside .pqv__body {
+  padding: 1.15rem 1.2rem 1.1rem;
+  gap: 0.45rem;
+}
+
+@keyframes pqvBesideIn {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 760px) {
+  .pqv__panel {
+    grid-template-columns: 1fr;
+  }
+
+  .pqv__media {
+    min-height: 200px;
+    padding: 1rem;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .pqv__media img {
+    max-height: 220px;
+  }
+
+  /* On small screens, fall back to a compact sheet over the hero */
+  .pqv--beside {
+    left: 0.75rem;
+    right: 0.75rem;
+    top: auto;
+    bottom: 0.75rem;
+    align-items: flex-end;
+  }
+
+  .pqv--beside .pqv__backdrop {
+    inset: -120% -5% -5% -5%;
+  }
+
+  .pqv--beside .pqv__panel {
+    width: 100%;
+    max-height: min(52vh, 420px);
+  }
+}

@@ -1,0 +1,124 @@
+.about {
+  background:
+    radial-gradient(ellipse at 80% 20%, rgba(224, 168, 120, 0.16), transparent 50%),
+    #fffbf7;
+}
+
+.about__layout {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 1.35rem;
+  align-items: stretch;
+}
+
+.about__copy h2 {
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  margin-bottom: 1.1rem;
+}
+
+.about__copy p {
+  color: var(--mist);
+  margin-bottom: 0.95rem;
+  max-width: 62ch;
+}
+
+.about__panel {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: 22px;
+  padding: 1.75rem 1.55rem 1.5rem;
+  border: 2.5px solid transparent;
+  background:
+    linear-gradient(165deg, #ffffff 0%, #fff8f0 55%, #f8f0e7 100%) padding-box,
+    linear-gradient(
+      135deg,
+      var(--copper-1) 0%,
+      var(--copper-2) 32%,
+      var(--copper-3) 64%,
+      var(--copper-4) 100%
+    )
+    border-box;
+  box-shadow:
+    0 0 0 1px rgba(224, 168, 120, 0.22),
+    0 0 20px rgba(224, 168, 120, 0.35),
+    0 0 42px rgba(196, 137, 90, 0.22),
+    0 0 64px rgba(143, 92, 56, 0.12),
+    0 12px 28px rgba(143, 92, 56, 0.1);
+}
+
+.about__panel h3 {
+  font-family: var(--font-card-display);
+  font-size: clamp(2rem, 3.2vw, 2.65rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  margin-bottom: 1.05rem;
+  background: linear-gradient(
+    90deg,
+    var(--copper-4) 0%,
+    var(--copper-3) 40%,
+    var(--copper-2) 75%,
+    var(--copper-1) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.about__panel > p {
+  flex: 1;
+  font-family: var(--font-card);
+  color: rgba(42, 33, 28, 0.82);
+  font-size: clamp(1.05rem, 1.45vw, 1.22rem);
+  font-weight: 500;
+  line-height: 1.78;
+  letter-spacing: 0.01em;
+  margin: 0;
+}
+
+.about__badges {
+  margin-top: auto;
+  padding-top: 1.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.about__badges span {
+  font-family: var(--font-card-display);
+  border: 2px solid transparent;
+  border-radius: 999px;
+  padding: 0.48rem 0.95rem;
+  font-size: 0.92rem;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  color: var(--copper-deep);
+  background:
+    linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(
+      135deg,
+      var(--copper-1),
+      var(--copper-2),
+      var(--copper-3),
+      var(--copper-4)
+    )
+    border-box;
+  box-shadow:
+    0 0 10px rgba(224, 168, 120, 0.28),
+    0 4px 12px rgba(143, 92, 56, 0.1);
+}
+
+@media (max-width: 860px) {
+  .about__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .about__panel {
+    height: auto;
+    min-height: 0;
+  }
+}

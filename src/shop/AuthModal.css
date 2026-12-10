@@ -1,0 +1,191 @@
+.auth-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.auth-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: rgba(26, 16, 10, 0.42);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  cursor: pointer;
+}
+
+.auth-modal__panel {
+  position: relative;
+  z-index: 1;
+  width: min(420px, 100%);
+  background: linear-gradient(155deg, rgba(255, 251, 247, 0.88), rgba(255, 245, 235, 0.78));
+  backdrop-filter: blur(22px) saturate(1.45);
+  -webkit-backdrop-filter: blur(22px) saturate(1.45);
+  border-radius: 26px;
+  border: 1.5px solid rgba(196, 137, 90, 0.58);
+  box-shadow:
+    0 24px 60px rgba(80, 44, 18, 0.28),
+    0 8px 24px rgba(143, 92, 56, 0.18),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -1px 0 rgba(196, 137, 90, 0.22);
+  padding: 1.35rem 1.35rem 1.5rem;
+}
+
+.auth-modal__panel header {
+  position: relative;
+  margin-bottom: 1rem;
+  padding-right: 2rem;
+}
+
+.auth-modal__panel h2 {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-display);
+  color: var(--copper-deep);
+  font-size: 1.35rem;
+}
+
+.auth-modal__panel header p {
+  margin: 0;
+  color: var(--mist);
+  font-size: 0.92rem;
+}
+
+.auth-modal__x {
+  position: absolute;
+  top: -0.2rem;
+  right: -0.2rem;
+  border: 0;
+  background: transparent;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  color: #1a100a;
+}
+
+.auth-modal__panel label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  color: #1a100a;
+}
+
+.auth-modal__panel input {
+  width: 100%;
+  padding: 0.75rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  margin-bottom: 0.85rem;
+  font: inherit;
+  background: #fff;
+}
+
+.auth-modal__panel .btn {
+  width: 100%;
+}
+
+.auth-modal__err {
+  color: #a33;
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+}
+
+.auth-modal__dev {
+  margin: -0.35rem 0 0.75rem;
+  padding: 0.5rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(196, 137, 90, 0.15);
+  color: var(--copper-deep);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.auth-modal__tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  margin-bottom: 1rem;
+  border-radius: 999px;
+  background: rgba(143, 92, 56, 0.1);
+}
+
+.auth-modal__tabs button {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.5rem 0.4rem;
+  background: transparent;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--mist);
+  cursor: pointer;
+}
+
+.auth-modal__tabs button.is-on {
+  background: #fff;
+  color: var(--copper-deep);
+  box-shadow: 0 1px 4px rgba(42, 33, 28, 0.15);
+}
+
+.auth-modal__or {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem 0 0.85rem;
+  color: var(--mist);
+  font-size: 0.85rem;
+}
+
+.auth-modal__or::before,
+.auth-modal__or::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.auth-modal__google {
+  display: flex;
+  justify-content: center;
+  min-height: 44px;
+}
+
+.auth-modal__google-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  width: 100%;
+  min-height: 44px;
+  border-radius: 999px;
+  border: 1px solid #dadce0;
+  background: #fff;
+  color: #3c4043;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-modal__google-fallback svg {
+  width: 18px;
+  height: 18px;
+}
+
+.auth-modal__google-fallback:hover {
+  background: #f8f9fa;
+}
+
+.auth-modal__back {
+  display: block;
+  width: 100%;
+  margin-top: 0.65rem;
+  border: 0;
+  background: transparent;
+  color: var(--mist);
+  text-decoration: underline;
+  cursor: pointer;
+  font: inherit;
+}

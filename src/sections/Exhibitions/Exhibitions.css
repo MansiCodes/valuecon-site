@@ -1,0 +1,55 @@
+.exhibitions {
+  background: #fffbf7;
+  overflow: hidden;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.exhibitions .section-head {
+  padding-left: clamp(1.25rem, 4vw, 3rem);
+  padding-right: clamp(1.25rem, 4vw, 3rem);
+  margin-bottom: 0.35rem;
+}
+
+.exhibitions__curve {
+  width: 100%;
+  margin-top: 0.25rem;
+}
+
+/* Curved strip host — compact, no huge empty band */
+.curved-gallery {
+  position: relative;
+  width: 100%;
+  height: var(--min-height, 52vh);
+  min-height: 380px;
+  max-height: 520px;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  background: transparent;
+}
+
+.curved-gallery:active {
+  cursor: grabbing;
+}
+
+.curved-gallery--loading {
+  background: linear-gradient(90deg, #fff8f2, #f3e4d6, #fff8f2);
+  background-size: 200% 100%;
+  animation: exhibitShimmer 1.2s linear infinite;
+}
+
+@keyframes exhibitShimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.curved-gallery canvas {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}

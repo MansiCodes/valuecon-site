@@ -1,0 +1,101 @@
+.float-actions {
+  position: fixed;
+  right: max(0.85rem, env(safe-area-inset-right));
+  bottom: max(0.95rem, env(safe-area-inset-bottom));
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.float-actions__btn {
+  position: relative;
+  isolation: isolate;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fffaf5;
+  text-decoration: none;
+  overflow: hidden;
+  box-shadow: 0 10px 22px rgba(143, 92, 56, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Brand-colored glyphs only — copper disc stays */
+.float-actions__btn--call {
+  color: #2bb24c;
+}
+
+.float-actions__btn--wa {
+  color: #25d366;
+}
+
+.float-actions__btn--mail {
+  color: #ea4335;
+}
+
+/* no2fire-style spinning border ring */
+.float-actions__btn::before {
+  content: "";
+  position: absolute;
+  inset: -45%;
+  z-index: -2;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0%,
+    rgba(255, 250, 245, 0.95) 8%,
+    rgba(224, 168, 120, 0.9) 16%,
+    transparent 28%,
+    transparent 100%
+  );
+  animation: floatBorderSpin 2.2s linear infinite;
+}
+
+.float-actions__btn::after {
+  content: "";
+  position: absolute;
+  inset: 2.5px;
+  z-index: -1;
+  border-radius: 50%;
+  background: #fffaf5;
+}
+
+.float-actions__btn svg {
+  width: 22px;
+  height: 22px;
+  position: relative;
+  z-index: 1;
+}
+
+.float-actions__btn:hover,
+.float-actions__btn:focus-visible {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 14px 28px rgba(143, 92, 56, 0.36);
+  outline: none;
+}
+
+@keyframes floatBorderSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float-actions__btn::before {
+    animation: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .float-actions__btn {
+    width: 46px;
+    height: 46px;
+  }
+
+  .float-actions__btn svg {
+    width: 20px;
+    height: 20px;
+  }
+}

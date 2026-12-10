@@ -1,0 +1,168 @@
+.carousel-sec {
+  overflow: hidden;
+  background: #fffbf7;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.carousel-sec .section-head {
+  padding-left: clamp(1.25rem, 4vw, 3rem);
+  padding-right: clamp(1.25rem, 4vw, 3rem);
+}
+
+.curve {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  outline: none;
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
+}
+
+.curve.is-dragging {
+  cursor: grabbing;
+}
+
+.curve__viewport {
+  /* Card width + fixed gap → centers never closer than this (no merge). */
+  --card-w: min(240px, 27vw);
+  --card-gap: 22px;
+  --slide-step: calc(var(--card-w) + var(--card-gap));
+  --card-h: calc(var(--card-w) * 1.32);
+  position: relative;
+  width: 100%;
+  /* Card + small shadow room only */
+  height: calc(var(--card-h) + 24px);
+  perspective: 1400px;
+  perspective-origin: 50% 50%;
+  transform-style: preserve-3d;
+}
+
+.curve__card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--card-w);
+  height: var(--card-h);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(#f8f0e7, #f8f0e7) padding-box,
+    var(--copper-grad) border-box;
+  box-shadow: var(--card-shadow);
+  cursor: pointer;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  -webkit-tap-highlight-color: transparent;
+  will-change: transform;
+  /* No transform transition — continuous rAF drives position; CSS tween caused merge glitches */
+  transition: box-shadow 0.3s ease, opacity 0.3s ease;
+}
+
+.curve__card.is-active {
+  box-shadow: var(--card-shadow-hover);
+}
+
+.curve__card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 1rem;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 30%, rgba(224, 168, 120, 0.16), transparent 55%),
+    #f8f0e7;
+}
+
+.curve__card span {
+  display: block;
+  padding: 0.65rem 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-align: center;
+  color: #2a211c;
+  background: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.curve__meta {
+  text-align: center;
+  max-width: 640px;
+  margin: 0.45rem auto 0;
+  padding-left: clamp(1.25rem, 4vw, 3rem);
+  padding-right: clamp(1.25rem, 4vw, 3rem);
+}
+
+.curve__meta h3 {
+  font-size: clamp(1.15rem, 2.2vw, 1.55rem);
+  margin-bottom: 0.35rem;
+  color: #2a1a10;
+}
+
+.curve__meta p {
+  color: var(--snow);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.curve__controls {
+  margin-top: 0.55rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.curve__controls > button {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(#ffffff, #ffffff) padding-box,
+    var(--copper-grad) border-box;
+  color: var(--copper-deep);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.curve__controls > button:hover {
+  background:
+    linear-gradient(#fff8f0, #f0dcc8) padding-box,
+    var(--copper-grad) border-box;
+}
+
+.curve__dots {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.curve__dots button {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(143, 92, 56, 0.22);
+  cursor: pointer;
+  padding: 0;
+}
+
+.curve__dots button.is-on {
+  background: var(--copper-grad);
+  width: 22px;
+  border-radius: 999px;
+}
+
+@media (max-width: 640px) {
+  .curve__viewport {
+    --card-w: min(196px, 56vw);
+    --card-gap: 16px;
+  }
+}
