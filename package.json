@@ -10,6 +10,9 @@
     "dev:api": "npm run dev --prefix server",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
+    "test": "node --import ./tests/register-ts.mjs --test \"tests/*.test.ts\"",
+    "test:api": "npm test --prefix server",
+    "test:all": "npm test && npm run test:api",
     "preview": "vite preview"
   },
   "dependencies": {

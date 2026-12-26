@@ -1,5 +1,5 @@
 import { contact } from "../../data/contact";
-import { catalogueProducts, formatInr, type CatalogueProduct } from "../../data/pages";
+import { catalogueProducts, type CatalogueProduct } from "../../data/pages";
 
 export type ChatLink = { label: string; href: string };
 export type ChatReply = { text: string; links?: ChatLink[] };
@@ -173,7 +173,7 @@ function cableProducts() {
 
 function detailBlock(p: CatalogueProduct) {
   const features = p.features?.length ? `\n• ${p.features.join("\n• ")}` : "";
-  return [`${p.title} (${p.category})`, p.description, `Price: ${formatInr(p.price)}${features}`].join("\n");
+  return [`${p.title} (${p.category})`, p.description, `Price: on enquiry${features}`].join("\n");
 }
 
 function withGreeting(body: string) {
@@ -265,7 +265,7 @@ export function replyTo(message: string): ChatReply {
 
   if (isGreetingOnly(q) || /(hello|hi|hey|namaste|good morning|good afternoon|good evening)/i.test(q)) {
     return {
-      text: `${greeting()}! I’m VALUECON’s product assistant. Ask things like “do we have cables?”, “is CAT6 available?”, or a model name like NF5162 — I’ll answer yes/no from our catalogue and share explore links.`,
+      text: `${greeting()}! I’m VALUECON’s product assistant. Ask things like “do we have cables?”, “is NF5109 available?”, or a model name like NF5162 — I’ll answer yes/no from our catalogue and share explore links.`,
       links: [categoryLink()],
     };
   }

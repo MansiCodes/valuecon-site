@@ -1,3 +1,5 @@
+import type { ProductOverride } from "../data/pages";
+
 const TOKEN_KEY = "valuecon-auth-token";
 
 export function getToken() {
@@ -41,6 +43,8 @@ export type ApiAddress = {
   phone: string;
   email: string;
   line1: string;
+  area?: string;
+  landmark?: string;
   city: string;
   state: string;
   pincode: string;
@@ -59,8 +63,26 @@ export type ApiOrder = {
   status?: string;
   paymentId?: string;
   address?: ApiAddress;
+  history?: OrderEvent[];
+  tracking?: OrderTracking;
   at: string;
 };
+
+export type OrderEvent = { status: string; note?: string; at: string };
+
+export type OrderTracking = { courier: string; number: string; url: string; eta: string };
+
+export type Policy = {
+  slug: string;
+  title: string;
+  summary: string;
+  content: string;
+  published: boolean;
+  position: number;
+  updatedAt?: string;
+};
+
+export type Role = "user" | "superadmin";
 
 export type ApiUser = {
   id: string;
@@ -68,6 +90,9 @@ export type ApiUser = {
   phone: string;
   email: string;
   name: string;
+  role?: Role;
+  /** RBAC permissions granted by the server for this user's role. */
+  permissions?: string[];
   cart: { productId: string; qty: number }[];
   wishlist: string[];
   recentViews: { productId: string; at: string }[];
@@ -103,6 +128,21 @@ export const authApi = {
       body: JSON.stringify({ credential }),
     }),
   me: () => api<{ user: ApiUser }>("/auth/me"),
+  staffLogin: (email: string, password: string) =>
+    api<{ ok: boolean; token: string; user: ApiUser }>("/auth/staff/login", {
+      method: "POST",
+      body: JSON.stringify({ email, password }),
+    }),
+  staffChangePassword: (currentPassword: string, newPassword: string) =>
+    api<{ ok: boolean }>("/auth/staff/password", {
+      method: "PUT",
+      body: JSON.stringify({ currentPassword, newPassword }),
+    }),
+  updateProfile: (payload: { name?: string; phone?: string; email?: string }) =>
+    api<{ user: ApiUser }>("/auth/profile", {
+      method: "PUT",
+      body: JSON.stringify(payload),
+    }),
 };
 
 export const shopApi = {
@@ -163,6 +203,127 @@ export const shopApi = {
       method: "POST",
       body: JSON.stringify({ productId }),
     }),
+};
+
+export const publicApi = {
+  catalog: () => api<{ products: ProductOverride[] }>("/catalog"),
+  track: (payload: { visitorId: string; path: string; referrer?: string }) =>
+    api<{ ok: boolean }>("/track", { method: "POST", body: JSON.stringify(payload) }),
+  policies: () => api<{ policies: Policy[] }>("/policies"),
+  policy: (slug: string) => api<{ policy: Policy }>(`/policies/${encodeURIComponent(slug)}`),
+};
+
+export type AdminCustomerRef = { id: string; name: string; email: string; phone: string };
+
+export type AdminOrder = ApiOrder & { status: string; customer: AdminCustomerRef };
+
+export type AdminCustomer = AdminCustomerRef & {
+  role: Role;
+  blocked: boolean;
+  hasPassword: boolean;
+  signIn: "google" | "phone" | "email";
+  ordersCount: number;
+  totalSpent: number;
+  lastOrderAt: string | null;
+  cartCount: number;
+  wishlistCount: number;
+  lastSeenAt: string | null;
+  createdAt: string;
+};
+
+export type AdminStats = {
+  days: number;
+  totals: {
+    revenue: number;
+    orders: number;
+    paidOrders: number;
+    enquiries: number;
+    avgOrderValue: number;
+    customers: number;
+    newCustomers: number;
+    visits: number;
+    visitors: number;
+    liveVisitors: number;
+    conversionRate: number;
+    abandonedCarts: number;
+    pendingOrders: number;
+  };
+  series: { date: string; orders: number; revenue: number; visits: number }[];
+  statusBreakdown: Record<string, number>;
+  topProducts: { productId: string; qty: number; orders: number }[];
+  topWishlisted: { productId: string; count: number }[];
+  abandonedCarts: { customer: AdminCustomerRef; items: { productId: string; qty: number }[]; updatedAt: string }[];
+  recentOrders: AdminOrder[];
+};
+
+export type AdminVisit = {
+  visitorId?: string;
+  path: string;
+  device: string;
+  browser: string;
+  referrer: string;
+  at: string;
+  customer?: AdminCustomerRef | null;
+};
+
+export type AdminVisitStats = {
+  days: number;
+  totals: { visits: number; visitors: number; signedIn: number; liveVisitors: number };
+  series: { date: string; visits: number; visitors: number }[];
+  pages: { path: string; views: number; visitors: number }[];
+  products: { slug: string; views: number }[];
+  devices: { device: string; count: number }[];
+  browsers: { browser: string; count: number }[];
+  referrers: { referrer: string; count: number }[];
+  hours: number[];
+  recent: AdminVisit[];
+};
+
+export type AdminCustomerDetail = {
+  customer: AdminCustomer;
+  addresses: ApiAddress[];
+  orders: ApiOrder[];
+  cart: { productId: string; qty: number }[];
+  wishlist: string[];
+  recentViews: { productId: string; at: string }[];
+  visits: AdminVisit[];
+  visitCount: number;
+};
+
+export const adminApi = {
+  stats: (days: number) => api<AdminStats>(`/admin/stats?days=${days}`),
+  orders: () => api<{ orders: AdminOrder[]; statuses: string[] }>("/admin/orders"),
+  updateOrder: (orderId: string, patch: { status?: string; note?: string; tracking?: OrderTracking }) =>
+    api<{ ok: boolean; status: string; order: AdminOrder }>(`/admin/orders/${encodeURIComponent(orderId)}`, {
+      method: "PATCH",
+      body: JSON.stringify(patch),
+    }),
+  policies: () => api<{ policies: Policy[] }>("/admin/policies"),
+  savePolicy: (slug: string, policy: Omit<Policy, "slug" | "updatedAt"> & { newSlug?: string }) =>
+    api<{ policy: Policy }>(`/admin/policies/${encodeURIComponent(slug)}`, { method: "PUT", body: JSON.stringify(policy) }),
+  deletePolicy: (slug: string) => api<{ ok: boolean }>(`/admin/policies/${encodeURIComponent(slug)}`, { method: "DELETE" }),
+  users: () => api<{ users: AdminCustomer[] }>("/admin/users"),
+  user: (id: string) => api<AdminCustomerDetail>(`/admin/users/${id}`),
+  updateUser: (id: string, patch: { role?: Role; blocked?: boolean }) =>
+    api<{ customer: AdminCustomer }>(`/admin/users/${id}`, { method: "PATCH", body: JSON.stringify(patch) }),
+  setStaffPassword: (id: string, password: string) =>
+    api<{ ok: boolean }>(`/admin/users/${id}/password`, { method: "PUT", body: JSON.stringify({ password }) }),
+  deleteUser: (id: string) => api<{ ok: boolean }>(`/admin/users/${id}`, { method: "DELETE" }),
+  products: () => api<{ products: ProductOverride[] }>("/admin/products"),
+  saveProduct: (product: ProductOverride) =>
+    api<{ product: ProductOverride }>(`/admin/products/${encodeURIComponent(product.id)}`, {
+      method: "PUT",
+      body: JSON.stringify(product),
+    }),
+  deleteProduct: (id: string, builtin: boolean) =>
+    api<{ ok: boolean }>(`/admin/products/${encodeURIComponent(id)}${builtin ? "?builtin=1" : ""}`, {
+      method: "DELETE",
+    }),
+  resetProduct: (id: string) =>
+    api<{ ok: boolean }>(`/admin/products/${encodeURIComponent(id)}/reset`, { method: "POST" }),
+  upload: (dataUrl: string) =>
+    api<{ url: string }>("/admin/uploads", { method: "POST", body: JSON.stringify({ dataUrl }) }),
+  visits: (days: number) => api<AdminVisitStats>(`/admin/visits?days=${days}`),
 };
 
 export const chatApi = {

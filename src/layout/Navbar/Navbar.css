@@ -141,6 +141,11 @@
 
 .nav__brand {
   flex-shrink: 0;
+  order: 0;
+}
+
+.nav__inner > .addr-pick {
+  order: 4;
 }
 
 .nav__brand img {
@@ -153,6 +158,7 @@
 .nav__links {
   display: none;
   gap: 0.1rem;
+  order: 1;
 }
 
 .nav__search {
@@ -162,6 +168,7 @@
   flex: 0 1 280px;
   min-width: 170px;
   margin-left: auto;
+  order: 2;
 }
 
 .nav__search-icon {
@@ -208,8 +215,9 @@
   display: flex;
   align-items: center;
   gap: 0.3rem;
-  margin-left: auto;
+  margin-left: 0;
   flex-shrink: 0;
+  order: 5;
 }
 
 .nav__profile {
@@ -241,10 +249,6 @@
 .nav__profile-btn {
   width: 44px;
   height: 44px;
-  border: 2px solid rgba(255, 250, 245, 0.85);
-  background: var(--copper-grad, linear-gradient(135deg, #c4895a, #8f5c38));
-  color: #fffaf5;
-  box-shadow: 0 6px 16px rgba(143, 92, 56, 0.35);
 }
 
 .nav__profile-btn svg {
@@ -252,25 +256,10 @@
   height: 20px;
 }
 
-.nav__profile-initial {
-  font-family: var(--font-display, inherit);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1;
-}
-
 .nav--scrolled .nav__icon-btn {
   border-color: rgba(196, 137, 90, 0.45);
   background: rgba(255, 255, 255, 0.55);
   color: #1a100a;
-}
-
-.nav--scrolled .nav__profile-btn,
-.nav__profile-btn.is-signed-in {
-  border-color: rgba(255, 250, 245, 0.95);
-  background: var(--copper-grad, linear-gradient(135deg, #c4895a, #8f5c38));
-  color: #fffaf5;
 }
 
 .nav__profile-badge {
@@ -294,23 +283,42 @@
   position: absolute;
   top: calc(100% + 0.45rem);
   right: 0;
-  min-width: 168px;
-  padding: 0.4rem;
-  border-radius: 12px;
-  border: 1px solid rgba(143, 92, 56, 0.22);
-  background: rgba(255, 251, 247, 0.96);
-  box-shadow: 0 14px 34px rgba(42, 33, 28, 0.16);
+  min-width: 220px;
+  padding: 0.5rem;
+  border-radius: 16px;
+  border: 1px solid rgba(196, 137, 90, 0.35);
+  background: rgba(255, 251, 247, 0.97);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 18px 40px rgba(42, 33, 28, 0.18);
   display: grid;
-  gap: 0.15rem;
+  gap: 0.1rem;
   z-index: 60;
 }
 
-.nav__profile-phone {
-  margin: 0;
-  padding: 0.45rem 0.75rem 0.2rem;
+.nav__profile-head {
+  padding: 0.45rem 0.75rem 0.6rem;
+  margin-bottom: 0.25rem;
+  border-bottom: 1px solid rgba(143, 92, 56, 0.14);
+  display: grid;
+  gap: 0.15rem;
+}
+
+.nav__profile-head strong {
+  font-size: 0.95rem;
+  color: #1a100a;
+}
+
+.nav__profile-head span {
   font-size: 0.78rem;
   color: #8f5c38;
-  font-weight: 700;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.nav__profile-sep {
+  border: 0;
+  border-top: 1px solid rgba(143, 92, 56, 0.12);
+  margin: 0.3rem 0.4rem;
 }
 
 .nav__profile-menu button {
@@ -363,6 +371,62 @@
   cursor: pointer;
 }
 
+.nav__dd {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.nav__dd-menu {
+  position: absolute;
+  top: calc(100% - 0.1rem);
+  left: 0;
+  min-width: 190px;
+  padding: 0.4rem;
+  border-radius: 12px;
+  border: 1px solid rgba(143, 92, 56, 0.22);
+  background: rgba(255, 251, 247, 0.98);
+  box-shadow: 0 14px 34px rgba(42, 33, 28, 0.16);
+  display: none;
+  flex-direction: column;
+  gap: 0.1rem;
+  z-index: 70;
+}
+
+.nav__dd:hover .nav__dd-menu,
+.nav__dd:focus-within .nav__dd-menu {
+  display: flex;
+}
+
+.nav__dd-menu a {
+  padding: 0.55rem 0.75rem !important;
+  border-radius: 8px;
+  color: #1a100a !important;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav__dd-menu a::after {
+  display: none !important;
+}
+
+.nav__dd-menu a:hover,
+.nav__dd-menu a.is-active {
+  background: rgba(196, 137, 90, 0.14);
+  color: var(--copper-deep, #7a4524) !important;
+}
+
+.nav__drawer-group {
+  display: grid;
+}
+
+.nav__drawer-sub {
+  padding-left: 1.25rem !important;
+  font-size: 0.9rem;
+  color: #6b5a4e !important;
+}
+
 .nav__links a {
   position: relative;
   padding: 0.5rem 0.5rem;
@@ -407,6 +471,7 @@
 }
 
 .nav__menu {
+  order: 6;
   margin-left: 0.35rem;
   width: 44px;
   height: 44px;
@@ -487,14 +552,28 @@
 }
 
 @media (min-width: 980px) {
+  .nav__inner {
+    position: relative;
+    gap: clamp(0.4rem, 1vw, 0.85rem);
+    padding: 0 max(0.75rem, env(safe-area-inset-right)) 0 clamp(0.75rem, 2vw, 1.25rem);
+  }
+
+  /* Keep links in flex flow so they never overlap the search bar or address picker */
   .nav__links {
     display: flex;
-    margin-left: 0.6rem;
-    margin-right: 0;
+    align-items: center;
+    flex: 0 0 auto;
+    margin: 0 auto;
+    position: static;
+    transform: none;
   }
 
   .nav__search {
     display: flex;
+    flex: 1 1 180px;
+    max-width: 240px;
+    min-width: 115px;
+    margin-left: 0;
   }
 
   .nav__menu,
@@ -503,22 +582,184 @@
   }
 
   .nav__actions {
-    margin-left: 0.25rem;
+    margin-left: 0.15rem;
+    flex-shrink: 0;
+  }
+
+  .nav__inner > .addr-pick {
+    margin-left: 0;
+    margin-right: 0;
+    flex: 0 1 auto;
+    min-width: 0;
   }
 }
 
+@media (min-width: 980px) and (max-width: 1280px) {
+  .nav__brand img {
+    height: 30px;
+  }
+
+  .nav__links a {
+    padding: 0.45rem 0.34rem;
+    font-size: 0.8rem;
+  }
+
+  .nav__links a::after {
+    left: 0.34rem;
+    right: 0.34rem;
+  }
+
+  .nav__search {
+    flex: 1 1 140px;
+    max-width: 190px;
+  }
+
+  .nav__search input {
+    height: 38px;
+    padding: 0 0.75rem 0 2.2rem;
+    font-size: 0.8rem;
+  }
+
+  .nav__search-icon {
+    left: 0.72rem;
+    width: 14px;
+    height: 14px;
+  }
+
+  .nav__inner > .addr-pick .addr-pick__btn {
+    max-width: 155px;
+    height: 38px;
+    padding: 0 0.55rem 0 0.5rem;
+    gap: 0.35rem;
+  }
+
+  .nav__inner > .addr-pick .addr-pick__text strong {
+    font-size: 0.78rem;
+  }
+
+  .nav__icon-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .nav__profile-btn {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* Myntra-style mobile: row1 address + logo · row2 search + icons */
 @media (max-width: 979px) {
+  .nav__inner {
+    height: auto;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    grid-template-areas:
+      "brand addr"
+      "search actions";
+    align-items: center;
+    column-gap: 0.5rem;
+    row-gap: 0.4rem;
+    padding: 0.4rem max(0.65rem, env(safe-area-inset-right)) 0.5rem max(0.65rem, env(safe-area-inset-left));
+  }
+
+  .nav__inner > .addr-pick {
+    grid-area: addr;
+    order: unset;
+    margin: 0;
+    max-width: none;
+    min-width: 0;
+    justify-self: end;
+  }
+
+  .nav__brand {
+    grid-area: brand;
+    order: unset;
+    justify-self: start;
+    max-width: 108px;
+  }
+
+  .nav__brand img {
+    height: 22px;
+    width: auto;
+    max-width: 100%;
+  }
+
+  .nav__search {
+    grid-area: search;
+    order: unset;
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0;
+    width: 100%;
+  }
+
+  .nav__search input {
+    height: 36px;
+    font-size: 0.82rem;
+    padding-left: 2.2rem;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.92);
+    border-color: rgba(255, 255, 255, 0.55);
+    color: #1a100a;
+  }
+
+  .nav__search input::placeholder {
+    color: #8a7464;
+  }
+
+  .nav__search-icon {
+    left: 0.75rem;
+    width: 15px;
+    height: 15px;
+    color: #8f5c38;
+  }
+
+  .nav--scrolled .nav__search input {
+    background: #fff;
+  }
+
   .nav__actions {
-    margin-left: auto;
-    order: 2;
+    grid-area: actions;
+    order: unset;
+    margin: 0;
+    gap: 0.05rem;
+    justify-self: end;
   }
 
   .nav__menu {
-    order: 3;
+    order: unset;
+    width: 36px;
+    height: 36px;
+    margin-left: 0.05rem;
+    border: 0;
+    background: transparent;
+    border-radius: 10px;
   }
 
-  .nav__actions .nav__icon-btn:not(.nav__profile-btn) {
-    display: none;
+  .nav--scrolled .nav__menu {
+    border: 0;
+    background: transparent;
+  }
+
+  .nav__menu span {
+    width: 16px;
+  }
+
+  .nav__icon-btn,
+  .nav__profile-btn {
+    width: 36px;
+    height: 36px;
+    border: 0;
+    background: transparent;
+  }
+
+  .nav--scrolled .nav__icon-btn {
+    border: 0;
+    background: transparent;
   }
 
   .nav__profile-btn {

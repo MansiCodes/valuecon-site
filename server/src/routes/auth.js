@@ -3,6 +3,9 @@ import { EmailOtp } from "../models/EmailOtp.js";
 import { Otp } from "../models/Otp.js";
 import { User } from "../models/User.js";
 import { requireAuth, signToken } from "../middleware/auth.js";
+import { isStaffRole, permissionsOf, roleOf } from "../rbac.js";
+import { loginThrottle } from "../services/loginThrottle.js";
+import { hashPassword, passwordProblem, verifyPassword } from "../services/password.js";
 import { normalizePhone, displayPhone } from "../services/phone.js";
 import { sendWhatsAppOtp } from "../services/whatsapp.js";
 import { sendEmailOtp } from "../services/mailer.js";
@@ -21,7 +24,7 @@ router.post("/otp/request", async (req, res) => {
     }
 
     const code = makeCode();
-    const ttl = Number(process.env.OTP_TTL_MINUTES || 10);
+    const ttl = Number(process.env.OTP_TTL_MINUTES || 5);
     const expiresAt = new Date(Date.now() + ttl * 60 * 1000);
 
     await Otp.deleteMany({ phone });
@@ -95,7 +98,7 @@ router.post("/email/otp/request", async (req, res) => {
     }
 
     const code = makeCode();
-    const ttl = Number(process.env.OTP_TTL_MINUTES || 10);
+    const ttl = Number(process.env.OTP_TTL_MINUTES || 5);
     await EmailOtp.deleteMany({ email });
     await EmailOtp.create({ email, code, expiresAt: new Date(Date.now() + ttl * 60 * 1000) });
 
@@ -181,12 +184,79 @@ router.get("/me", requireAuth, (req, res) => {
   res.json({ user: serializeUser(req.user) });
 });
 
+router.put("/profile", requireAuth, async (req, res) => {
+  try {
+    const name = typeof req.body.name === "string" ? req.body.name.trim() : undefined;
+    const rawPhone = typeof req.body.phone === "string" ? req.body.phone.trim() : undefined;
+    const rawEmail = typeof req.body.email === "string" ? req.body.email.trim().toLowerCase() : undefined;
+
+    if (name !== undefined) req.user.name = name;
+    if (rawEmail !== undefined && rawEmail) req.user.email = rawEmail;
+    if (rawPhone !== undefined && rawPhone) {
+      const digits = rawPhone.replace(/\D/g, "");
+      if (digits.length < 10) {
+        return res.status(400).json({ error: "Enter a valid 10-digit mobile number" });
+      }
+      req.user.phone = digits.length === 10 ? `91${digits}` : digits;
+    }
+
+    await req.user.save();
+    res.json({ user: serializeUser(req.user) });
+  } catch (err) {
+    console.error(err);
+    res.status(500).json({ error: err.message || "Could not update profile" });
+  }
+});
+
+/* ---------- Staff (admin console) password sign-in ---------- */
+
+router.post("/staff/login", async (req, res) => {
+  const email = String(req.body.email || "").trim().toLowerCase();
+  const password = String(req.body.password || "");
+  if (!email || !password) return res.status(400).json({ error: "Email and password required" });
+
+  const key = `${email}|${req.ip}`;
+  const wait = loginThrottle.retryAfter(key);
+  if (wait) {
+    return res
+      .status(429)
+      .json({ error: `Too many failed attempts. Try again in ${Math.ceil(wait / 60000)} minute(s).` });
+  }
+
+  const user = await User.findOne({ email }).select("+passwordHash");
+  const ok = user?.passwordHash && (await verifyPassword(password, user.passwordHash));
+  if (!ok || !isStaffRole(roleOf(user))) {
+    loginThrottle.fail(key);
+    return res.status(401).json({ error: "Incorrect email or password" });
+  }
+  if (user.blocked) return res.status(403).json({ error: "This account has been blocked" });
+
+  loginThrottle.reset(key);
+  res.json({ ok: true, token: signToken(user), user: serializeUser(user) });
+});
+
+router.put("/staff/password", requireAuth, async (req, res) => {
+  const { currentPassword, newPassword } = req.body || {};
+  const user = await User.findById(req.user._id).select("+passwordHash");
+  if (!isStaffRole(roleOf(user))) return res.status(403).json({ error: "Only staff accounts have a password" });
+  if (user.passwordHash && !(await verifyPassword(currentPassword, user.passwordHash))) {
+    return res.status(400).json({ error: "Current password is incorrect" });
+  }
+  const problem = passwordProblem(newPassword);
+  if (problem) return res.status(400).json({ error: problem });
+  user.passwordHash = await hashPassword(newPassword);
+  await user.save();
+  res.json({ ok: true });
+});
+
 export function serializeUser(user) {
   return {
     id: user._id.toString(),
     phone: user.phone ? displayPhone(user.phone) : user.email || "",
     email: user.email || "",
     name: user.name || "",
+    role: roleOf(user),
+    permissions: permissionsOf(user),
     cart: user.cart,
     wishlist: user.wishlist,
     recentViews: user.recentViews,

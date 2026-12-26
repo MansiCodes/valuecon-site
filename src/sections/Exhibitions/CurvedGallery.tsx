@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import * as THREE from "three";
 
 type Props = {
@@ -10,6 +10,8 @@ type Props = {
   /** mdw curve bend (15 = original). */
   curve?: number;
   className?: string;
+  /** Called once the photos are on screen. */
+  onReady?: () => void;
 };
 
 function getWidth(gap: number) {
@@ -32,7 +34,7 @@ function loadTexture(loader: THREE.TextureLoader, src: string) {
 
 /**
  * Exact mdw-curved-slider math (gap/curve/shader/camera).
- * Only change: slow auto-drift + hover pause (no stacking).
+ * Only change: continuous auto-drift (drag to scrub, no stacking).
  */
 export function CurvedGallery({
   images,
@@ -40,8 +42,13 @@ export function CurvedGallery({
   gap = 10,
   curve = 8,
   className = "",
+  onReady,
 }: Props) {
   const hostRef = useRef<HTMLDivElement | null>(null);
+  const onReadyRef = useRef(onReady);
+  useLayoutEffect(() => {
+    onReadyRef.current = onReady;
+  }, [onReady]);
 
   useEffect(() => {
     const host = hostRef.current;
@@ -51,7 +58,6 @@ export function CurvedGallery({
     let raf = 0;
     let previousTime = 0;
     let dragging = false;
-    let paused = false;
     let pointerId: number | null = null;
     let lastX = 0;
 
@@ -117,19 +123,13 @@ export function CurvedGallery({
       wrapPlanes();
     };
 
-    // Pause only while the pointer is over the gallery
-    const onPointerEnter = () => {
-      paused = true;
-    };
     const onPointerLeave = () => {
-      paused = false;
       dragging = false;
       pointerId = null;
     };
     const onPointerDown = (e: PointerEvent) => {
       if (e.button !== 0) return;
       dragging = true;
-      paused = true;
       pointerId = e.pointerId;
       lastX = e.clientX;
       host.setPointerCapture(e.pointerId);
@@ -149,8 +149,6 @@ export function CurvedGallery({
       } catch {
         /* ok */
       }
-      // Keep paused only if still hovering; otherwise resume motion
-      paused = host.matches(":hover");
     };
 
     const animate = (now: number) => {
@@ -158,8 +156,8 @@ export function CurvedGallery({
       const dt = Math.min(0.05, (now - previousTime) / 1000 || 0.016);
       previousTime = now;
 
-      // Always drifting unless hovered / dragged
-      if (!dragging && !paused && planes.length) {
+      // Always drifting, except while the visitor drags it
+      if (!dragging && planes.length) {
         shiftPlanes(direction * speed * 0.00035 * (dt * 60));
       }
 
@@ -170,7 +168,6 @@ export function CurvedGallery({
     resize();
     raf = requestAnimationFrame(animate);
     window.addEventListener("resize", resize);
-    host.addEventListener("pointerenter", onPointerEnter);
     host.addEventListener("pointerleave", onPointerLeave);
     host.addEventListener("pointerdown", onPointerDown);
     host.addEventListener("pointermove", onPointerMove);
@@ -179,25 +176,20 @@ export function CurvedGallery({
 
     const boot = async () => {
       const loader = new THREE.TextureLoader();
-      const loaded: THREE.Texture[] = [];
-      for (const src of images) {
-        try {
-          const tex = await loadTexture(loader, src);
-          if (disposed) {
-            tex.dispose();
-            return;
-          }
-          tex.colorSpace = THREE.SRGBColorSpace;
-          tex.minFilter = THREE.LinearFilter;
-          tex.magFilter = THREE.LinearFilter;
-          tex.generateMipmaps = false;
-          loaded.push(tex);
-          textures.push(tex);
-        } catch {
-          /* skip */
-        }
+      const results = await Promise.allSettled(images.map((src) => loadTexture(loader, src)));
+      const loaded = results.flatMap((r) => (r.status === "fulfilled" ? [r.value] : []));
+      if (disposed) {
+        for (const tex of loaded) tex.dispose();
+        return;
       }
-      if (disposed || !loaded.length) return;
+      for (const tex of loaded) {
+        tex.colorSpace = THREE.SRGBColorSpace;
+        tex.minFilter = THREE.LinearFilter;
+        tex.magFilter = THREE.LinearFilter;
+        tex.generateMipmaps = false;
+        textures.push(tex);
+      }
+      if (!loaded.length) return;
 
       resize();
 
@@ -231,6 +223,8 @@ export function CurvedGallery({
         planes.push(mesh);
         scene.add(mesh);
       });
+      renderer.render(scene, camera);
+      onReadyRef.current?.();
     };
 
     void boot();
@@ -239,7 +233,6 @@ export function CurvedGallery({
       disposed = true;
       cancelAnimationFrame(raf);
       window.removeEventListener("resize", resize);
-      host.removeEventListener("pointerenter", onPointerEnter);
       host.removeEventListener("pointerleave", onPointerLeave);
       host.removeEventListener("pointerdown", onPointerDown);
       host.removeEventListener("pointermove", onPointerMove);

@@ -1,63 +1,63 @@
-import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type MouseEvent as ReactMouseEvent } from "react";
 
 const HERO = "/assets/products/hero";
 
 const ITEMS = [
   {
-    category: "CABLING",
-    title: "Fire Survival Cable",
-    desc: "Fire-rated cable for detection loops",
-    slug: "fire-survival-cable",
-    img: `${HERO}/cable-hero.webp`,
+    category: "CABLES",
+    title: "Fire Survival Armoured Cable",
+    desc: "Fire-rated 2C × 1.5 sq.mm cable for detection loops",
+    slug: "fire-survival-armoured-cable",
+    img: "/assets/products/valuecon/fire-survival-armoured-cable.png",
   },
   {
-    category: "CONTROL PANEL",
-    title: "Smart Fire Alarm Control Panel",
-    desc: "Intelligent addressable fire alarm panel",
-    slug: "intelligent-fire-panel",
+    category: "PANELS",
+    title: "Intelligent Fire Alarm Control Panel — NF5109",
+    desc: "1–4 loops, 48 zones with built-in printer",
+    slug: "nf5109-fire-alarm-panel",
     img: `${HERO}/panel-hero.webp`,
   },
   {
-    category: "DETECTION",
-    title: "Addressable Detector",
-    desc: "Early warning smoke / heat detection",
-    slug: "addressable-detector",
+    category: "DETECTORS",
+    title: "Addressable Smoke Detector — NF5161",
+    desc: "Early warning infrared scattering smoke detection",
+    slug: "nf5161-addressable-smoke-detector",
     img: `${HERO}/detector-hero.webp`,
   },
   {
-    category: "DETECTION",
-    title: "Combustible Gas Alarm",
-    desc: "Intelligent bus gas detection",
-    slug: "combustible-gas-alarm",
-    img: `${HERO}/gas-hero.webp`,
+    category: "PANELS",
+    title: "Combustible Gas Alarm Panel — NF5306",
+    desc: "Intelligent bus gas control up to 255 points",
+    slug: "nf5306-combustible-gas-alarm-control-panel",
+    img: "/assets/products/valuecon/nf5306-combustible-gas-alarm-control-panel.png",
   },
   {
-    category: "MODULE",
-    title: "Addressable Loop Isolator",
+    category: "MODULES",
+    title: "Addressable Loop Isolator — NF5260",
     desc: "Isolates a loop segment on fault",
     slug: "nf5260-addressable-loop-isolator",
     img: `${HERO}/module-hero.webp`,
   },
   {
-    category: "NOTIFICATION",
-    title: "Addressable Sounder",
+    category: "DEVICES",
+    title: "Addressable Sounder Strobe — NF5266",
     desc: "Multi-level filtering sounder / strobe",
-    slug: "addressable-sounder",
+    slug: "nf5266-addressable-sounder-strobe-hooter",
     img: `${HERO}/sounder-hero.webp`,
   },
   {
-    category: "ASPIRATING",
-    title: "Aspirating Panel",
-    desc: "Absolute smoke detection, 2 & 4 pipe",
-    slug: "aspirating-panel",
-    img: `${HERO}/aspirating-hero.webp`,
+    category: "ASPIRATING SYSTEMS",
+    title: "Aspirating Smoke Detector — NF5801",
+    desc: "Absolute smoke detection, 2 & 4 pipe models",
+    slug: "nf5801-aspirating-smoke-detection-panel",
+    img: "/assets/products/catalog/nf5801-aspirating-smoke-detection-panel.cut.webp",
   },
   {
-    category: "REPEATER",
-    title: "Repeater Panel",
-    desc: "LCD repeater for remote alarm display",
+    category: "PANELS",
+    title: "Repeater Panel — NF5089",
+    desc: "LCD repeater for up to 512 alarm addresses",
     slug: "repeater-panel-nf5089",
-    img: `${HERO}/repeater-hero.webp`,
+    img: "/assets/products/valuecon/nf5089-repeater-panel.png",
   },
 ] as const;
 
@@ -119,7 +119,9 @@ export function ProductsHeroStage({ onProductSelect, frozen = false }: Props) {
   const capStateRef = useRef<CapState | "">("");
   const dustRef = useRef<HTMLCanvasElement | null>(null);
   const frozenRef = useRef(frozen);
-  frozenRef.current = frozen;
+  useLayoutEffect(() => {
+    frozenRef.current = frozen;
+  }, [frozen]);
 
   useEffect(() => {
     let raf = 0;

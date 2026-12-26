@@ -1,6 +1,14 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { catalogueProducts, formatInr, productById, productCategories } from "../data/pages";
+import {
+  catalogueProducts,
+  formatInr,
+  isLpcbCatalogueProduct,
+  LPCB_CATEGORY,
+  productById,
+  productCategories,
+} from "../data/pages";
+import { ENQUIRY_ONLY, openProductEnquiry } from "../shop/commerceMode";
 import { useShop } from "../shop/shopStore";
 import { useReveal } from "../hooks/useReveal";
 import { ProductsHeroStage } from "./ProductsHeroStage";
@@ -18,6 +26,18 @@ const SORT_OPTIONS: { key: SortKey; label: string }[] = [
   { key: "az", label: "Name: A to Z" },
   { key: "za", label: "Name: Z to A" },
 ];
+
+function categoryCount(c: string) {
+  if (c === "All") return catalogueProducts.length;
+  if (c === LPCB_CATEGORY) return catalogueProducts.filter(isLpcbCatalogueProduct).length;
+  return catalogueProducts.filter((p) => p.category === c).length;
+}
+
+function productsInCategory(c: string) {
+  if (c === "All") return catalogueProducts;
+  if (c === LPCB_CATEGORY) return catalogueProducts.filter(isLpcbCatalogueProduct);
+  return catalogueProducts.filter((p) => p.category === c);
+}
 
 /** 1 … 4 5 6 … 11 style page list. */
 function pageItems(current: number, total: number): (number | "…")[] {
@@ -37,8 +57,11 @@ export function ProductsPage() {
   const shop = useShop();
   const [searchParams] = useSearchParams();
   const query = (searchParams.get("q") || "").trim().toLowerCase();
+  const catParam = (searchParams.get("category") || "").trim();
   const shopTopRef = useRef<HTMLDivElement | null>(null);
-  const [category, setCategory] = useState("All");
+  const [category, setCategory] = useState(() =>
+    catParam && (catParam === LPCB_CATEGORY || productCategories.includes(catParam)) ? catParam : "All"
+  );
   const [sort, setSort] = useState<SortKey>("featured");
   const [page, setPage] = useState(1);
   const [filterOpen, setFilterOpen] = useState(false);
@@ -62,15 +85,30 @@ export function ProductsPage() {
     };
   }, [sortOpen]);
 
+  /* Hide chat FAB while the filter drawer is open (same corner on mobile). */
   useEffect(() => {
-    setPage(1);
-    if (query) {
-      shopTopRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  }, [query]);
+    document.body.classList.toggle("filters-drawer-open", filterOpen);
+    return () => document.body.classList.remove("filters-drawer-open");
+  }, [filterOpen]);
 
-  const inCategory =
-    category === "All" ? catalogueProducts : catalogueProducts.filter((p) => p.category === category);
+  const [seenCatParam, setSeenCatParam] = useState(catParam);
+  if (catParam !== seenCatParam) {
+    setSeenCatParam(catParam);
+    if (catParam && (catParam === LPCB_CATEGORY || productCategories.includes(catParam))) setCategory(catParam);
+  }
+
+  const listKey = `${query}|${category}`;
+  const [seenListKey, setSeenListKey] = useState(listKey);
+  if (listKey !== seenListKey) {
+    setSeenListKey(listKey);
+    setPage(1);
+  }
+
+  useEffect(() => {
+    if (query) shopTopRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [query, category]);
+
+  const inCategory = productsInCategory(category);
   const matched = query
     ? inCategory.filter((p) =>
         `${p.title} ${p.category} ${p.description} ${(p.features || []).join(" ")}`.toLowerCase().includes(query)
@@ -95,14 +133,15 @@ export function ProductsPage() {
     setCategory(c);
     setPage(1);
   };
-  const recent = (shop.user?.recentViews || [])
-    .map((r) => productById(r.productId))
+  const recent = shop.recentViewIds
+    .map((id) => productById(id))
     .filter(Boolean)
     .slice(0, 4);
 
   return (
     <main className="page products-page">
       <h1 className="visually-hidden">Products</h1>
+
       <section className={`products-hero${quickSlug ? " has-detail" : ""}`} aria-label="Product showcase">
         <ProductsHeroStage
           frozen={Boolean(quickSlug)}
@@ -121,20 +160,6 @@ export function ProductsPage() {
           }}
         />
       </section>
-
-      {recent.length ? (
-        <section className="products-recent" aria-label="Recently viewed">
-          <h2>Recently viewed</h2>
-          <div className="products-recent__grid">
-            {recent.map((p) => (
-              <Link key={p!.id} to={`/products/${p!.slug}`} className="products-recent__card">
-                <img src={p!.image} alt="" />
-                <span>{p!.title}</span>
-              </Link>
-            ))}
-          </div>
-        </section>
-      ) : null}
 
       <section className="products-grid-wrap" aria-label="Product catalogue">
         <div className="products-shop" ref={shopTopRef}>
@@ -167,11 +192,7 @@ export function ProductsPage() {
                       onClick={() => chooseCategory(c)}
                     >
                       {c === "All" ? "All products" : c}
-                      <span>
-                        {c === "All"
-                          ? catalogueProducts.length
-                          : catalogueProducts.filter((p) => p.category === c).length}
-                      </span>
+                      <span>{categoryCount(c)}</span>
                     </button>
                   </li>
                 ))}
@@ -279,10 +300,20 @@ export function ProductsPage() {
                       </h2>
                       <p>{product.description}</p>
                       <div className="shop-card__row">
-                        <strong>{formatInr(product.price)}</strong>
-                        <Link className="btn btn-primary" to={`/products/${product.slug}`}>
-                          View Details
-                        </Link>
+                        <strong>{ENQUIRY_ONLY ? "Price on enquiry" : formatInr(product.price)}</strong>
+                        <button
+                          type="button"
+                          className="btn btn-primary"
+                          onClick={() =>
+                            openProductEnquiry({
+                              title: product.title,
+                              slug: product.slug,
+                              category: product.category,
+                            })
+                          }
+                        >
+                          Enquire
+                        </button>
                       </div>
                     </div>
                   </article>
@@ -350,6 +381,20 @@ export function ProductsPage() {
           </div>
         </div>
       </section>
+
+      {recent.length ? (
+        <section className="products-recent" aria-label="Recently viewed">
+          <h2>Recently viewed</h2>
+          <div className="products-recent__grid">
+            {recent.map((p) => (
+              <Link key={p!.id} to={`/products/${p!.slug}`} className="products-recent__card">
+                <img src={p!.image} alt="" />
+                <span>{p!.title}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ) : null}
     </main>
   );
 }

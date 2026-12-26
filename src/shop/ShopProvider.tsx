@@ -1,68 +1,57 @@
-import {
-  createContext,
-  useCallback,
-  useContext,
-  useEffect,
-  useMemo,
-  useRef,
-  useState,
-  type ReactNode,
-} from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { authApi, getToken, setToken, shopApi, type ApiUser } from "../api/client";
 import { productById } from "../data/pages";
 import { flyToCart } from "./flyToCart";
 import { heartBurst } from "./heartBurst";
+import { mergeRecentIds, pushLocalRecent, readLocalRecent } from "./recentViews";
+import { ShopContext, type ShopCtx } from "./shopStore";
 import { showToast } from "./toast";
 import { AuthModal } from "./AuthModal";
+import { ProfileModal } from "./ProfileModal";
 
-type ShopCtx = {
-  user: ApiUser | null;
-  loading: boolean;
-  cartCount: number;
-  wishlistCount: number;
-  requireAuth: (after?: () => void | Promise<void>) => void;
-  refresh: () => Promise<void>;
-  logout: () => void;
-  addToCart: (productId: string) => Promise<void>;
-  setCartQty: (productId: string, qty: number) => Promise<void>;
-  removeFromCart: (productId: string) => Promise<void>;
-  toggleWishlist: (productId: string) => Promise<void>;
-  checkout: () => Promise<void>;
-  buyNow: (productId: string) => Promise<void>;
-  trackView: (productId: string) => Promise<void>;
-  inWishlist: (productId: string) => boolean;
-};
-
-const Ctx = createContext<ShopCtx | null>(null);
+/** The signed-in account, or null when signed out / the token is no longer valid. */
+async function fetchAccount(): Promise<ApiUser | null> {
+  if (!getToken()) return null;
+  try {
+    return (await authApi.me()).user;
+  } catch {
+    setToken(null);
+    return null;
+  }
+}
 
 export function ShopProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<ApiUser | null>(null);
   const [loading, setLoading] = useState(true);
   const [authOpen, setAuthOpen] = useState(false);
+  const [profileOpen, setProfileOpen] = useState(false);
+  const [profileRequirePhone, setProfileRequirePhone] = useState(false);
+  const [localRecent, setLocalRecent] = useState<string[]>(() => readLocalRecent());
   const pending = useRef<null | (() => void | Promise<void>)>(null);
+  const recentViewIds = useMemo(
+    () => mergeRecentIds(user?.recentViews, localRecent),
+    [user?.recentViews, localRecent]
+  );
 
   const refresh = useCallback(async () => {
-    if (!getToken()) {
-      setUser(null);
-      setLoading(false);
-      return;
-    }
-    try {
-      const { user: u } = await authApi.me();
-      setUser(u);
-    } catch {
-      setToken(null);
-      setUser(null);
-    } finally {
-      setLoading(false);
-    }
+    const u = await fetchAccount();
+    setUser(u);
+    setLoading(false);
   }, []);
 
   useEffect(() => {
-    refresh();
-    const onAuth = () => refresh();
+    let live = true;
+    fetchAccount().then((u) => {
+      if (!live) return;
+      setUser(u);
+      setLoading(false);
+    });
+    const onAuth = () => void refresh();
     window.addEventListener("valuecon:auth", onAuth);
-    return () => window.removeEventListener("valuecon:auth", onAuth);
+    return () => {
+      live = false;
+      window.removeEventListener("valuecon:auth", onAuth);
+    };
   }, [refresh]);
 
   const requireAuth = useCallback((after?: () => void | Promise<void>) => {
@@ -102,6 +91,10 @@ export function ShopProvider({ children }: { children: ReactNode }) {
       cartCount: user?.cart.reduce((n, l) => n + l.qty, 0) || 0,
       wishlistCount: user?.wishlist.length || 0,
       requireAuth,
+      openProfile: () => {
+        setProfileRequirePhone(false);
+        setProfileOpen(true);
+      },
       refresh,
       logout: () => {
         setToken(null);
@@ -141,22 +134,24 @@ export function ShopProvider({ children }: { children: ReactNode }) {
           const { user: u } = await shopApi.buyNow(productId);
           setUser(u);
         }),
+      recentViewIds,
       trackView: async (productId) => {
+        setLocalRecent(pushLocalRecent(productId));
         if (!getToken()) return;
         try {
           const { user: u } = await shopApi.trackView(productId);
           setUser(u);
         } catch {
-          /* ignore guest / offline */
+          /* keep local list if API fails */
         }
       },
       inWishlist: (productId) => !!user?.wishlist.includes(productId),
     }),
-    [user, loading, requireAuth, refresh, runAuthed]
+    [user, loading, recentViewIds, requireAuth, refresh, runAuthed]
   );
 
   return (
-    <Ctx.Provider value={value}>
+    <ShopContext.Provider value={value}>
       {children}
       <AuthModal
         open={authOpen}
@@ -171,12 +166,14 @@ export function ShopProvider({ children }: { children: ReactNode }) {
           if (fn) await fn();
         }}
       />
-    </Ctx.Provider>
+      {profileOpen && user ? (
+        <ProfileModal
+          user={user}
+          requirePhone={profileRequirePhone}
+          onClose={() => setProfileOpen(false)}
+          onSaved={(u) => setUser(u)}
+        />
+      ) : null}
+    </ShopContext.Provider>
   );
-}
-
-export function useShop() {
-  const ctx = useContext(Ctx);
-  if (!ctx) throw new Error("useShop must be used within ShopProvider");
-  return ctx;
 }

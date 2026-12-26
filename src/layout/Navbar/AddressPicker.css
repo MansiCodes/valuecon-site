@@ -83,10 +83,11 @@
 .addr-pick__panel {
   position: absolute;
   top: calc(100% + 0.5rem);
-  left: 0;
+  right: 0;
+  left: auto;
   z-index: 60;
-  width: min(360px, calc(100vw - 1.5rem));
-  max-height: min(520px, 70vh);
+  width: min(380px, calc(100vw - 1.5rem));
+  max-height: min(560px, 75vh);
   overflow-y: auto;
   padding: 0.85rem;
   border-radius: 16px;
@@ -324,25 +325,123 @@
   margin-top: 0.7rem;
 }
 
-/* Narrow screens: keep the pill compact so the logo and menu still fit */
-@media (max-width: 559px) {
+.addr-pick__modal {
+  width: min(480px, 100%);
+}
+
+.addr-pick__loc-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.58rem 0.75rem;
+  margin-bottom: 0.55rem;
+  border-radius: 10px;
+  border: 1px dashed rgba(143, 92, 56, 0.45);
+  background: rgba(196, 137, 90, 0.08);
+  color: #7a4524;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.addr-pick__loc-btn:hover:not(:disabled) {
+  background: rgba(196, 137, 90, 0.16);
+}
+
+.addr-pick__loc-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.addr-pick__or {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.6rem;
+  font-size: 0.74rem;
+  color: #8a7567;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.addr-pick__or::before,
+.addr-pick__or::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(143, 92, 56, 0.14);
+}
+
+.addr-pick__field-wrap {
+  position: relative;
+}
+
+.addr-pick__count {
+  display: block;
+  margin-top: 0.18rem;
+  text-align: right;
+  font-size: 0.7rem;
+  color: #8a7567;
+}
+
+/* Mobile top row: Myntra-style “Deliver to …” text (not a heavy pill) */
+@media (max-width: 979px) {
   .addr-pick {
     margin-right: 0;
+    max-width: none;
+    width: 100%;
   }
 
   .addr-pick__btn {
-    max-width: 118px;
-    padding: 0 0.55rem 0 0.5rem;
+    width: auto;
+    max-width: min(58vw, 220px);
+    height: auto;
+    min-height: 0;
+    padding: 0.1rem 0;
+    gap: 0.35rem;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    justify-content: flex-end;
+    text-align: right;
   }
 
-  .addr-pick__pin,
+  .addr-pick__btn:hover,
+  .addr-pick__btn[aria-expanded="true"] {
+    background: transparent;
+  }
+
+  .nav--scrolled .addr-pick__btn,
+  .nav--scrolled .addr-pick__btn:hover,
+  .nav--scrolled .addr-pick__btn[aria-expanded="true"] {
+    border: 0;
+    background: transparent;
+    color: #1a100a;
+  }
+
   .addr-pick__text small {
+    display: block;
+    font-size: 0.68rem;
+    text-transform: none;
+    letter-spacing: 0;
+    opacity: 0.9;
+  }
+
+  .addr-pick__text strong {
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+
+  .addr-pick__pin {
     display: none;
   }
 
   .addr-pick__panel {
     position: fixed;
-    top: calc(var(--nav-h, 96px) + 0.4rem);
+    top: calc(var(--nav-h, 114px) + 0.35rem);
     left: 0.75rem;
     right: 0.75rem;
     width: auto;

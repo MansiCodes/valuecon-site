@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "node --watch-path=src src/index.js",
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "create-staff": "node scripts/create-staff.js",
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\""
   },
   "dependencies": {
     "cors": "^2.8.5",

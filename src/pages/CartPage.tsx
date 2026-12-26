@@ -1,8 +1,9 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { FiTrash2 } from "react-icons/fi";
 import { shopApi, type ApiAddress, type ApiOrder } from "../api/client";
 import { formatInr, productById } from "../data/pages";
+import { ENQUIRY_ONLY } from "../shop/commerceMode";
 import { useShop } from "../shop/shopStore";
 import { useReveal } from "../hooks/useReveal";
 import "./shared-page.css";
@@ -61,15 +62,17 @@ export function CartPage() {
   const selectedKey = selectedAddr ? addrKey(selectedAddr) : "";
   const activeAddress: ApiAddress = (usingSaved && selectedAddr) || address;
 
-  useEffect(() => {
-    if (!shop.user) return;
+  const [prefilledFrom, setPrefilledFrom] = useState<typeof shop.user>(null);
+  if (shop.user && shop.user !== prefilledFrom) {
+    const u = shop.user;
+    setPrefilledFrom(u);
     setAddress((a) => ({
       ...a,
-      name: a.name || shop.user?.name || "",
-      email: a.email || shop.user?.email || "",
-      phone: a.phone || (shop.user?.phone?.includes("@") ? "" : shop.user?.phone || ""),
+      name: a.name || u.name || "",
+      email: a.email || u.email || "",
+      phone: a.phone || (u.phone?.includes("@") ? "" : u.phone || ""),
     }));
-  }, [shop.user]);
+  }
 
   const lines = (shop.user?.cart || [])
     .map((l) => ({ ...l, product: productById(l.productId) }))
@@ -84,7 +87,11 @@ export function CartPage() {
   const validateAddress = () => {
     const a = activeAddress;
     if (!a.name.trim() || !a.phone.trim() || !a.line1.trim() || !a.city.trim() || !a.pincode.trim()) {
-      setErr("Please fill in your name, phone, street address, city, and pincode.");
+      setErr("Please fill in your name, mobile number, street address, city, and pincode.");
+      return false;
+    }
+    if (a.phone.replace(/\D/g, "").length < 10) {
+      setErr("Please enter a valid 10-digit mobile number.");
       return false;
     }
     setErr("");
@@ -175,7 +182,12 @@ export function CartPage() {
     <main className="page shop-page">
       <section className="shop-page__head reveal">
         <span className="eyebrow">Checkout</span>
-        <h1>{done ? "Order Confirmed" : "Bag & Payment"}</h1>
+        <h1>{done ? "Enquiry Confirmed" : ENQUIRY_ONLY ? "Bag & Enquiry" : "Bag & Payment"}</h1>
+        {ENQUIRY_ONLY && !done ? (
+          <p className="pd-coming-soon" style={{ maxWidth: 520, marginTop: "0.75rem" }}>
+            Buy it now — coming soon. For now, submit an enquiry for the items in your bag.
+          </p>
+        ) : null}
         {!shop.user ? (
           <p>
             <button type="button" className="btn btn-primary" onClick={() => shop.requireAuth()}>
@@ -236,7 +248,7 @@ export function CartPage() {
                       <Link to={`/products/${l.product!.slug}`}>
                         <strong>{l.product!.title}</strong>
                       </Link>
-                      <p>{formatInr(l.product!.price)}</p>
+                      <p>{ENQUIRY_ONLY ? "Price on enquiry" : formatInr(l.product!.price)}</p>
                     </div>
                     <div className="shop-line__qty">
                       <button type="button" onClick={() => void shop.setCartQty(l.productId, l.qty - 1)}>−</button>
@@ -286,7 +298,8 @@ export function CartPage() {
                         <span className="addr-tag">{a.label || "Home"}</span>
                         {a.isDefault ? <span className="addr-tag addr-tag--def">Default</span> : null}
                         <p>
-                          {a.line1}, {a.city}
+                          {[a.line1, a.area, a.landmark ? `Near ${a.landmark}` : ""].filter(Boolean).join(", ")}
+                          {a.city ? `, ${a.city}` : ""}
                           {a.state ? `, ${a.state}` : ""} — {a.pincode}
                         </p>
                       </div>
@@ -297,7 +310,7 @@ export function CartPage() {
                 <div className="checkout-addr">
                   <div className="addr-type-row">
                     <span>Save address as:</span>
-                    {(["Home", "Office", "Work"] as const).map((t) => (
+                    {(["Home", "Work", "Other"] as const).map((t) => (
                       <button
                         key={t}
                         type="button"
@@ -308,13 +321,45 @@ export function CartPage() {
                       </button>
                     ))}
                   </div>
-                  <input placeholder="Full name *" value={address.name} onChange={(e) => setField("name", e.target.value)} />
-                  <input placeholder="Mobile number *" value={address.phone} onChange={(e) => setField("phone", e.target.value)} />
-                  <input placeholder="Email for receipt" type="email" value={address.email} onChange={(e) => setField("email", e.target.value)} />
-                  <input className="is-full" placeholder="House / Building / Street *" value={address.line1} onChange={(e) => setField("line1", e.target.value)} />
-                  <input placeholder="City *" value={address.city} onChange={(e) => setField("city", e.target.value)} />
-                  <input placeholder="State" value={address.state} onChange={(e) => setField("state", e.target.value)} />
-                  <input placeholder="Pincode *" value={address.pincode} onChange={(e) => setField("pincode", e.target.value)} />
+                  <input placeholder="Full name *" maxLength={60} value={address.name} onChange={(e) => setField("name", e.target.value)} />
+                  <input
+                    placeholder="10-digit mobile number *"
+                    inputMode="numeric"
+                    maxLength={10}
+                    value={address.phone}
+                    onChange={(e) => setField("phone", e.target.value.replace(/\D/g, "").slice(0, 10))}
+                  />
+                  <input placeholder="Email for receipt" type="email" maxLength={100} value={address.email} onChange={(e) => setField("email", e.target.value)} />
+                  <input
+                    className="is-full"
+                    placeholder="Flat, House no., Building, Company, Apartment *"
+                    maxLength={80}
+                    value={address.line1}
+                    onChange={(e) => setField("line1", e.target.value)}
+                  />
+                  <input
+                    className="is-full"
+                    placeholder="Area, Street, Sector, Village *"
+                    maxLength={100}
+                    value={address.area || ""}
+                    onChange={(e) => setField("area", e.target.value)}
+                  />
+                  <input
+                    className="is-full"
+                    placeholder="Nearby Landmark (Optional, max 60 chars)"
+                    maxLength={60}
+                    value={address.landmark || ""}
+                    onChange={(e) => setField("landmark", e.target.value)}
+                  />
+                  <input
+                    placeholder="Pincode *"
+                    inputMode="numeric"
+                    maxLength={6}
+                    value={address.pincode}
+                    onChange={(e) => setField("pincode", e.target.value.replace(/\D/g, "").slice(0, 6))}
+                  />
+                  <input placeholder="Town / City *" maxLength={50} value={address.city} onChange={(e) => setField("city", e.target.value)} />
+                  <input placeholder="State *" maxLength={50} value={address.state} onChange={(e) => setField("state", e.target.value)} />
                   <label className="addr-default-check">
                     <input
                       type="checkbox"
@@ -331,47 +376,64 @@ export function CartPage() {
             </div>
 
             <aside className="checkout-summary">
-              <h2>Price Details</h2>
-              <dl className="checkout-breakdown">
-                <div>
-                  <dt>Subtotal</dt>
-                  <dd>{subtotal ? formatInr(subtotal) : "Price on request"}</dd>
-                </div>
-                {subtotal > 0 ? (
-                  <>
-                    <div>
-                      <dt>GST (18%)</dt>
-                      <dd>{formatInr(gst)}</dd>
-                    </div>
-                    <div>
-                      <dt>Delivery</dt>
-                      <dd>{shipping ? formatInr(shipping) : "FREE"}</dd>
-                    </div>
-                    <div className="is-total">
-                      <dt>Total Payable</dt>
-                      <dd>{formatInr(total)}</dd>
-                    </div>
-                  </>
-                ) : null}
-              </dl>
+              <h2>{ENQUIRY_ONLY ? "Enquiry Summary" : "Price Details"}</h2>
+              {ENQUIRY_ONLY ? (
+                <dl className="checkout-breakdown">
+                  <div>
+                    <dt>Items</dt>
+                    <dd>{lines.reduce((n, l) => n + l.qty, 0)}</dd>
+                  </div>
+                  <div className="is-total">
+                    <dt>Pricing</dt>
+                    <dd>On enquiry</dd>
+                  </div>
+                </dl>
+              ) : (
+                <dl className="checkout-breakdown">
+                  <div>
+                    <dt>Subtotal</dt>
+                    <dd>{subtotal ? formatInr(subtotal) : "Price on request"}</dd>
+                  </div>
+                  {subtotal > 0 ? (
+                    <>
+                      <div>
+                        <dt>GST (18%)</dt>
+                        <dd>{formatInr(gst)}</dd>
+                      </div>
+                      <div>
+                        <dt>Delivery</dt>
+                        <dd>{shipping ? formatInr(shipping) : "FREE"}</dd>
+                      </div>
+                      <div className="is-total">
+                        <dt>Total Payable</dt>
+                        <dd>{formatInr(total)}</dd>
+                      </div>
+                    </>
+                  ) : null}
+                </dl>
+              )}
 
-              {hasOnRequest && subtotal > 0 ? (
+              {!ENQUIRY_ONLY && hasOnRequest && subtotal > 0 ? (
                 <p className="checkout-note">Note: "Price on request" items in your bag will be quoted separately by sales.</p>
               ) : null}
 
               {err ? <p className="checkout-err">{err}</p> : null}
 
-              {subtotal > 0 ? (
+              {ENQUIRY_ONLY || subtotal <= 0 ? (
+                <button type="button" className="btn btn-primary checkout-pay" disabled={paying} onClick={() => void handleEnquiryOrder()}>
+                  {paying ? "Submitting…" : "Submit Enquiry"}
+                </button>
+              ) : (
                 <button type="button" className="btn btn-primary checkout-pay" disabled={paying} onClick={() => void handlePayNow()}>
                   {paying ? "Opening payment…" : "Pay Now"}
                 </button>
-              ) : (
-                <button type="button" className="btn btn-primary checkout-pay" disabled={paying} onClick={() => void handleEnquiryOrder()}>
-                  {paying ? "Submitting…" : "Submit Enquiry Order"}
-                </button>
               )}
 
-              <p className="checkout-secure">Secured by Razorpay · UPI, GPay, PhonePe, Cards & Netbanking</p>
+              <p className="checkout-secure">
+                {ENQUIRY_ONLY
+                  ? "Our sales team will confirm pricing & availability on WhatsApp / email"
+                  : "Secured by Razorpay · UPI, GPay, PhonePe, Cards & Netbanking"}
+              </p>
             </aside>
           </div>
         )}

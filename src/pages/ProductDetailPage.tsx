@@ -1,17 +1,17 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link, useNavigate, useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import {
+  FiAlertCircle,
   FiCheckCircle,
+  FiCreditCard,
   FiGrid,
+  FiMessageSquare,
   FiRefreshCw,
-  FiShield,
-  FiShoppingBag,
-  FiShoppingCart,
-  FiTag,
   FiTruck,
-  FiZap,
+  FiXCircle,
 } from "react-icons/fi";
 import { catalogueProducts, formatInr, productBySlug, productById } from "../data/pages";
+import { ENQUIRY_ONLY, openProductEnquiry } from "../shop/commerceMode";
 import { useShop } from "../shop/shopStore";
 import { useReveal } from "../hooks/useReveal";
 import "./shared-page.css";
@@ -21,9 +21,14 @@ type MediaItem =
   | { kind: "video"; src: string; key: string }
   | { kind: "image"; src: string; key: string };
 
+function deliveryEta(days: number) {
+  const d = new Date();
+  d.setDate(d.getDate() + days);
+  return d.toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short" });
+}
+
 export function ProductDetailPage() {
   useReveal();
-  const navigate = useNavigate();
   const { slug = "" } = useParams();
   const product = productBySlug(slug);
   const shop = useShop();
@@ -43,22 +48,18 @@ export function ProductDetailPage() {
   const [checkedPin, setCheckedPin] = useState(defaultPin);
   const [pinErr, setPinErr] = useState("");
 
-  useEffect(() => {
-    if (defaultPin && !checkedPin) {
-      setPin(defaultPin);
-      setCheckedPin(defaultPin);
-    }
-  }, [defaultPin, checkedPin]);
+  if (defaultPin && !checkedPin) {
+    setPin(defaultPin);
+    setCheckedPin(defaultPin);
+  }
 
-  const etaLabel = useMemo(() => {
-    const d = new Date();
-    d.setDate(d.getDate() + 4);
-    return d.toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short" });
-  }, []);
+  const [etaLabel] = useState(() => deliveryEta(4));
 
-  useEffect(() => {
+  const [seenProductId, setSeenProductId] = useState(product?.id);
+  if (product?.id !== seenProductId) {
+    setSeenProductId(product?.id);
     setActive(0);
-  }, [product?.id]);
+  }
 
   useEffect(() => {
     if (product?.id) void shop.trackView(product.id);
@@ -82,8 +83,8 @@ export function ProductDetailPage() {
   const similar = catalogueProducts
     .filter((p) => p.id !== product.id && p.category === product.category)
     .slice(0, 3);
-  const recent = (shop.user?.recentViews || [])
-    .map((r) => productById(r.productId))
+  const recent = shop.recentViewIds
+    .map((id) => productById(id))
     .filter((p) => p && p.id !== product.id)
     .slice(0, 4);
 
@@ -155,26 +156,28 @@ export function ProductDetailPage() {
               </svg>
             </button>
           </div>
-          <p className="product-detail__price">{formatInr(product.price)}</p>
+          {ENQUIRY_ONLY ? (
+            <p className="product-detail__price product-detail__price--enquiry">Price on enquiry</p>
+          ) : (
+            <p className="product-detail__price">{formatInr(product.price)}</p>
+          )}
+          {product.stock === 0 ? <p className="pd-coming-soon">Currently out of stock</p> : null}
           <div className="product-detail__actions">
-            <button type="button" className="btn btn-primary" onClick={() => void shop.addToCart(product.id)}>
-              <FiShoppingBag aria-hidden="true" /> Add to cart
-            </button>
             <button
               type="button"
-              className="btn btn-ghost"
-              onClick={async () => {
-                await shop.buyNow(product.id);
-                navigate("/orders");
-              }}
+              className="btn btn-primary"
+              onClick={() =>
+                openProductEnquiry({
+                  title: product.title,
+                  slug: product.slug,
+                  category: product.category,
+                })
+              }
             >
-              <FiZap aria-hidden="true" /> Buy now
+              <FiMessageSquare aria-hidden="true" /> Enquire now
             </button>
           </div>
           <p className="product-detail__links">
-            <Link to="/cart">
-              <FiShoppingCart aria-hidden="true" /> View cart
-            </Link>
             <Link to="/products">
               <FiGrid aria-hidden="true" /> All products
             </Link>
@@ -236,33 +239,69 @@ export function ProductDetailPage() {
                   <strong>Get it by {etaLabel}</strong>
                 </span>
               </li>
-              <li>
-                <FiShield aria-hidden="true" />
-                <span>
-                  <strong>100% Genuine VALUECON Certified Products</strong>
-                </span>
-              </li>
-              <li>
-                <FiRefreshCw aria-hidden="true" />
-                <span>
-                  <strong>Easy 7-day replacement</strong> on transit damage
-                </span>
-              </li>
             </ul>
 
             <div className="pd-offers">
-              <h4>
-                BEST OFFERS &amp; B2B <FiTag aria-hidden="true" />
-              </h4>
-              <ul>
-                <li>Free delivery on orders above ₹5,000</li>
-                <li>GST tax invoice included on every order</li>
-                <li>Bulk &amp; project pricing available on request</li>
+              <h4>POLICIES</h4>
+              <p className="pd-coming-soon" role="status">
+                Buy it now — coming soon
+              </p>
+              <p className="pd-offers__intro">
+                Please note the following policies applicable to purchases made through the VALUECON website:
+              </p>
+              <ul className="pd-policy-list">
+                <li>
+                  <FiCreditCard aria-hidden="true" />
+                  <span>
+                    <strong>Payment Policy:</strong> For now, products are available via enquiry only. Cash on
+                    Delivery (COD) is not available. When Buy it now launches, customers can place orders only
+                    through prepaid payment methods.
+                  </span>
+                </li>
+                <li>
+                  <FiXCircle aria-hidden="true" />
+                  <span>
+                    <strong>Return Policy:</strong> We do not offer returns on purchased products. All sales are
+                    considered final.
+                  </span>
+                </li>
+                <li>
+                  <FiRefreshCw aria-hidden="true" />
+                  <span>
+                    <strong>Exchange Policy:</strong> Exchanges are generally not available. However, in rare and
+                    exceptional cases, we may consider an exchange, strictly for switchboards, subject to approval.
+                  </span>
+                </li>
+                <li>
+                  <FiMessageSquare aria-hidden="true" />
+                  <span>
+                    <strong>Product Issues &amp; Complaints:</strong> If a customer experiences any issue with a
+                    product after delivery, they can contact our support team and register a complaint. Our team will
+                    review the concern and take appropriate action based on the nature of the issue.
+                  </span>
+                </li>
               </ul>
+              <p className="pd-offers__note">
+                <FiAlertCircle aria-hidden="true" /> By placing an order, you agree to these policies.
+              </p>
             </div>
           </div>
         </div>
       </section>
+
+      {recent.length ? (
+        <section className="product-detail__recent">
+          <h2>Recently viewed</h2>
+          <div className="product-detail__recent-grid">
+            {recent.map((p) => (
+              <Link key={p!.id} to={`/products/${p!.slug}`} className="product-detail__recent-card">
+                <img src={p!.image} alt="" />
+                <span>{p!.title}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ) : null}
 
       <section className="product-detail__specs reveal">
         <h2>Product details</h2>
@@ -284,21 +323,7 @@ export function ProductDetailPage() {
               <Link key={p.id} to={`/products/${p.slug}`} className="product-detail__similar-card">
                 <img src={p.image} alt="" />
                 <strong>{p.title}</strong>
-                <span>{formatInr(p.price)}</span>
-              </Link>
-            ))}
-          </div>
-        </section>
-      ) : null}
-
-      {recent.length ? (
-        <section className="product-detail__recent">
-          <h2>Recently viewed</h2>
-          <div className="product-detail__recent-grid">
-            {recent.map((p) => (
-              <Link key={p!.id} to={`/products/${p!.slug}`} className="product-detail__recent-card">
-                <img src={p!.image} alt="" />
-                <span>{p!.title}</span>
+                <span>{ENQUIRY_ONLY ? "Price on enquiry" : formatInr(p.price)}</span>
               </Link>
             ))}
           </div>

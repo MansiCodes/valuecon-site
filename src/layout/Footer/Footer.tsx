@@ -9,6 +9,8 @@ import "./Footer.css";
 const FOOTER_BG = "/assets/footer/footer-bg.mp4";
 const FOOTER_POSTER = "/assets/footer/footer-bg.jpg";
 
+const YEAR = new Date().getFullYear();
+
 export function Footer() {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const footerRef = useRef<HTMLElement | null>(null);
@@ -197,7 +199,7 @@ export function Footer() {
       </div>
 
       <div className="footer__copy">
-        Copyrights © {new Date().getFullYear()} All Rights Reserved VALUECON
+        Copyrights © {YEAR} All Rights Reserved VALUECON
       </div>
     </footer>
   );

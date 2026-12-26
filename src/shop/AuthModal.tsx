@@ -39,8 +39,16 @@ function loadGoogleScript() {
   });
 }
 
+const OTP_SECONDS = 5 * 60;
+
+function formatMmSs(total: number) {
+  const m = Math.floor(total / 60);
+  const s = total % 60;
+  return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+}
+
 export function AuthModal({ open, onClose, onSignedIn, title = "Sign in" }: Props) {
-  const [method, setMethod] = useState<Method>("email");
+  const [method, setMethod] = useState<Method>("phone");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
   const [code, setCode] = useState("");
@@ -48,6 +56,7 @@ export function AuthModal({ open, onClose, onSignedIn, title = "Sign in" }: Prop
   const [devCode, setDevCode] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [secondsLeft, setSecondsLeft] = useState(0);
   const [googleClientId, setGoogleClientId] = useState<string | null>(null);
   const googleBtnRef = useRef<HTMLDivElement | null>(null);
 
@@ -57,15 +66,27 @@ export function AuthModal({ open, onClose, onSignedIn, title = "Sign in" }: Prop
     onClose();
   };
 
-  useEffect(() => {
+  const [wasOpen, setWasOpen] = useState(open);
+  if (open !== wasOpen) {
+    setWasOpen(open);
     if (!open) {
       setStep("id");
       setCode("");
       setError("");
       setDevCode(null);
       setBusy(false);
+      setSecondsLeft(0);
+      setMethod("phone");
     }
-  }, [open]);
+  }
+
+  useEffect(() => {
+    if (step !== "code") return;
+    const id = window.setInterval(() => {
+      setSecondsLeft((s) => (s <= 0 ? 0 : s - 1));
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [step]);
 
   // Ask the API whether Google sign-in is configured
   useEffect(() => {
@@ -128,14 +149,15 @@ export function AuthModal({ open, onClose, onSignedIn, title = "Sign in" }: Prop
     }
   };
 
-  const requestCode = (e: FormEvent) => {
-    e.preventDefault();
+  const requestCode = (e?: FormEvent) => {
+    e?.preventDefault();
     void run(async () => {
       const res =
         method === "email" ? await authApi.emailRequestOtp(email) : await authApi.requestOtp(phone);
       setDevCode(res.devCode || null);
       setCode("");
       setStep("code");
+      setSecondsLeft(OTP_SECONDS);
     }, "Could not send the code");
   };
 
@@ -155,6 +177,7 @@ export function AuthModal({ open, onClose, onSignedIn, title = "Sign in" }: Prop
     setStep("id");
     setError("");
     setDevCode(null);
+    setSecondsLeft(0);
   };
 
   return (
@@ -198,20 +221,20 @@ export function AuthModal({ open, onClose, onSignedIn, title = "Sign in" }: Prop
           <button
             type="button"
             role="tab"
-            aria-selected={method === "email"}
-            className={method === "email" ? "is-on" : ""}
-            onClick={() => switchMethod("email")}
-          >
-            Email
-          </button>
-          <button
-            type="button"
-            role="tab"
             aria-selected={method === "phone"}
             className={method === "phone" ? "is-on" : ""}
             onClick={() => switchMethod("phone")}
           >
             Mobile (WhatsApp)
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={method === "email"}
+            className={method === "email" ? "is-on" : ""}
+            onClick={() => switchMethod("email")}
+          >
+            Email
           </button>
         </div>
 
@@ -251,9 +274,13 @@ export function AuthModal({ open, onClose, onSignedIn, title = "Sign in" }: Prop
           </form>
         ) : (
           <form onSubmit={verifyCode}>
-            <label htmlFor="auth-code">
-              Enter the 6-digit code sent to {method === "email" ? email : phone}
-            </label>
+            <p className="auth-modal__sent">
+              {method === "phone" ? "OTP sent to your WhatsApp" : `OTP sent to ${email}`}
+            </p>
+            <p className={`auth-modal__timer${secondsLeft <= 60 ? " is-warn" : ""}${secondsLeft === 0 ? " is-expired" : ""}`}>
+              {secondsLeft > 0 ? `OTP expires in ${formatMmSs(secondsLeft)}` : "OTP expired — request a new code"}
+            </p>
+            <label htmlFor="auth-code">Enter OTP</label>
             <input
               id="auth-code"
               value={code}
@@ -263,18 +290,26 @@ export function AuthModal({ open, onClose, onSignedIn, title = "Sign in" }: Prop
               autoComplete="one-time-code"
               maxLength={6}
               required
+              disabled={secondsLeft === 0}
             />
             {devCode ? <p className="auth-modal__dev">Dev code: {devCode}</p> : null}
             {error ? <p className="auth-modal__err">{error}</p> : null}
-            <button type="submit" className="btn btn-primary" disabled={busy}>
-              {busy ? "Verifying…" : "Verify & continue"}
-            </button>
+            {secondsLeft > 0 ? (
+              <button type="submit" className="btn btn-primary" disabled={busy}>
+                {busy ? "Verifying…" : "Verify & continue"}
+              </button>
+            ) : (
+              <button type="button" className="btn btn-primary" disabled={busy} onClick={() => requestCode()}>
+                {busy ? "Sending…" : "Resend code"}
+              </button>
+            )}
             <button
               type="button"
               className="auth-modal__back"
               onClick={() => {
                 setStep("id");
                 setError("");
+                setSecondsLeft(0);
               }}
             >
               {method === "email" ? "Change email" : "Change number"}

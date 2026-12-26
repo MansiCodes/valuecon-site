@@ -178,9 +178,21 @@
   color: var(--copper-deep);
 }
 
-.order-badge--paid {
+.order-badge--paid,
+.order-badge--delivered {
   background: #e1f5e8;
   color: #166534;
+}
+
+.order-badge--shipped {
+  background: #e3ecfb;
+  color: #1e4fa3;
+}
+
+.order-badge--cancelled,
+.order-badge--refunded {
+  background: #fde8e8;
+  color: #b42318;
 }
 
 .order-addr {
@@ -531,6 +543,20 @@
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 1.1rem;
+}
+
+.pd-coming-soon {
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  border-radius: 12px;
+  border: 1.5px solid rgba(196, 137, 90, 0.55);
+  background: linear-gradient(135deg, rgba(255, 236, 210, 0.95), rgba(240, 220, 200, 0.85));
+  color: #7a4524;
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(143, 92, 56, 0.12);
 }
 
 .wish-card {

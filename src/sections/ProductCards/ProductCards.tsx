@@ -12,7 +12,7 @@ export function ProductCards() {
 
       <div className="products__grid">
         {productCards.map((card) => (
-          <article className="product-card" key={card.category}>
+          <article className="product-card" key={`${card.category}-${card.title}`}>
             <Link className="product-card__media" to={card.href} aria-label={card.title}>
               <img src={card.image} alt={card.title} loading="eager" decoding="async" />
             </Link>

@@ -18,9 +18,9 @@
     "semantic_hash": ""
   },
   "src/App.tsx": {
-    "mtime": 1796734257.3362522,
-    "seen": 1796734728.3246639,
-    "ast_hash": "d523840c13fc6491d69b515383ab2c0c",
+    "mtime": 1797237889.843291,
+    "seen": 1797237918.0130024,
+    "ast_hash": "297c6c72a1039046080964389ce1cf9c",
     "semantic_hash": ""
   },
   "src/data/content.ts": {
@@ -360,15 +360,15 @@
     "semantic_hash": ""
   },
   "src/data/lpcb.ts": {
-    "mtime": 1795847830.9226003,
-    "seen": 1795847861.472116,
-    "ast_hash": "ac7f7bc70d7e1c57683fea5fd04a0338",
+    "mtime": 1797249199.5453315,
+    "seen": 1797249245.8811204,
+    "ast_hash": "0b18d629afedf7a3e9e9df6ecc903b12",
     "semantic_hash": ""
   },
   "src/data/pages.ts": {
-    "mtime": 1796816556.3845184,
-    "seen": 1796816585.9741945,
-    "ast_hash": "1ced837850f7a307e29fa1a6f9766790",
+    "mtime": 1797249205.3796742,
+    "seen": 1797249245.8811784,
+    "ast_hash": "786de02e8c1dbf538a0ccb1787ab60bd",
     "semantic_hash": ""
   },
   "src/pages/BlogPage.tsx": {
@@ -402,9 +402,9 @@
     "semantic_hash": ""
   },
   "src/pages/ProductsPage.tsx": {
-    "mtime": 1796907241.2183332,
-    "seen": 1796907257.2255678,
-    "ast_hash": "4ea39e77f01b011bd9464c47ed30cb28",
+    "mtime": 1797252502.4115465,
+    "seen": 1797252541.8858733,
+    "ast_hash": "4e055beba73386bb98fba13a3cedd15f",
     "semantic_hash": ""
   },
   "public/assets/videos/hero1.mp4": {
@@ -588,9 +588,9 @@
     "semantic_hash": ""
   },
   "src/data/contact.ts": {
-    "mtime": 1795847737.0870433,
-    "seen": 1795847861.472108,
-    "ast_hash": "01e439ea735346c2c13192020958a959",
+    "mtime": 1797244889.8317192,
+    "seen": 1797249245.8810375,
+    "ast_hash": "80d674f850875628182c45780f3c65a4",
     "semantic_hash": ""
   },
   "src/data/exhibitions.ts": {
@@ -600,21 +600,21 @@
     "semantic_hash": ""
   },
   "src/data/footer.ts": {
-    "mtime": 1796720265.375423,
-    "seen": 1796734728.3247406,
-    "ast_hash": "840ad1fc3835561365746fe9c3448409",
+    "mtime": 1797249212.4964764,
+    "seen": 1797249245.881098,
+    "ast_hash": "25009e72ad03dd56508983303a9e0c8a",
     "semantic_hash": ""
   },
   "src/data/nav.ts": {
-    "mtime": 1796720265.09366,
-    "seen": 1796734728.324754,
-    "ast_hash": "0e857e9b23f6d207207cd7f53fda8c2a",
+    "mtime": 1797249185.4367783,
+    "seen": 1797249245.881137,
+    "ast_hash": "61479326cd354e149e5830d7fb96d61c",
     "semantic_hash": ""
   },
   "src/data/products.ts": {
-    "mtime": 1796195942.9013474,
-    "seen": 1796195975.647014,
-    "ast_hash": "878061595e2f6320dd37ac0a0ac93013",
+    "mtime": 1797243967.3762674,
+    "seen": 1797249245.8811924,
+    "ast_hash": "ece220f15cf9a3d67fa7b129b186ac6c",
     "semantic_hash": ""
   },
   "src/data/social.ts": {
@@ -630,9 +630,9 @@
     "semantic_hash": ""
   },
   "src/layout/FloatingActions/FloatingActions.tsx": {
-    "mtime": 1796196372.3619661,
-    "seen": 1796196385.0803015,
-    "ast_hash": "e090cd3c87e8c72cb47d451128589eb8",
+    "mtime": 1797244895.8895173,
+    "seen": 1797249245.8812869,
+    "ast_hash": "7f5d34666df0c01e6002b746ca80f763",
     "semantic_hash": ""
   },
   "src/layout/Footer/Footer.tsx": {
@@ -642,9 +642,9 @@
     "semantic_hash": ""
   },
   "src/layout/Navbar/Navbar.tsx": {
-    "mtime": 1796907228.0026488,
-    "seen": 1796907257.2255318,
-    "ast_hash": "8f8c74baaf1fe191fce3808f3a430239",
+    "mtime": 1797253499.4933314,
+    "seen": 1797253570.0095081,
+    "ast_hash": "8360ab747b7040b74e18875ea6ed1b29",
     "semantic_hash": ""
   },
   "src/layout/Navbar/TopMarquee.tsx": {
@@ -828,15 +828,15 @@
     "semantic_hash": ""
   },
   "src/layout/ChatWidget/ChatWidget.tsx": {
-    "mtime": 1796734559.4523904,
-    "seen": 1796734728.324811,
-    "ast_hash": "b604491c1d6c4dc19dca9e432477303d",
+    "mtime": 1797244892.801141,
+    "seen": 1797249245.8812587,
+    "ast_hash": "de4b1876a0391c411afb572b3306ff10",
     "semantic_hash": ""
   },
   "src/layout/ChatWidget/chatReplies.ts": {
-    "mtime": 1796734828.2785158,
-    "seen": 1796734853.3114383,
-    "ast_hash": "23ea6588f6834111153fdcd28c371c2d",
+    "mtime": 1797239209.347621,
+    "seen": 1797239229.1200628,
+    "ast_hash": "4483fcab630ff7d4e0c62dea33beac5a",
     "semantic_hash": ""
   },
   "public/assets/brand/no2fire.png": {
@@ -1008,9 +1008,9 @@
     "semantic_hash": ""
   },
   "src/pages/CartPage.tsx": {
-    "mtime": 1796906550.5506914,
-    "seen": 1796906572.3546443,
-    "ast_hash": "8d9c558c5e1bb1e7a1e765ffd04267b6",
+    "mtime": 1797239208.9758954,
+    "seen": 1797239229.1201246,
+    "ast_hash": "24a1645e372b0fbe6fe16ae358eb601c",
     "semantic_hash": ""
   },
   "src/pages/OrdersPage.tsx": {
@@ -1020,15 +1020,15 @@
     "semantic_hash": ""
   },
   "src/pages/ProductDetailPage.tsx": {
-    "mtime": 1796907924.4600446,
-    "seen": 1796907948.237702,
-    "ast_hash": "c970e1b9682fde242958254ebb8462eb",
+    "mtime": 1797252506.808344,
+    "seen": 1797252541.8858514,
+    "ast_hash": "1faf35ba11bdf2e1f44edbfd2d3b87e5",
     "semantic_hash": ""
   },
   "src/pages/WishlistPage.tsx": {
-    "mtime": 1796906194.7013834,
-    "seen": 1796906572.3546672,
-    "ast_hash": "6f3cf1b2dc8757672e11750e0ca75f2e",
+    "mtime": 1797239659.5677903,
+    "seen": 1797243952.725093,
+    "ast_hash": "5ee8740bf746eb0e5264ce428704c58e",
     "semantic_hash": ""
   },
   "src/shop/shopStore.ts": {
@@ -1116,15 +1116,15 @@
     "semantic_hash": ""
   },
   "server/src/models/User.js": {
-    "mtime": 1796906125.3668408,
-    "seen": 1796906572.354545,
-    "ast_hash": "8abe76eab02185e4fb41ae7dd605a4d8",
+    "mtime": 1796977320.919175,
+    "seen": 1797237589.192416,
+    "ast_hash": "c72093fba185fe3e408ade5cdfef3f4e",
     "semantic_hash": ""
   },
   "server/src/routes/auth.js": {
-    "mtime": 1796905723.8114052,
-    "seen": 1796905791.6040266,
-    "ast_hash": "03514b9da760472b89bb8d0fd5ffdc3b",
+    "mtime": 1797226087.9970539,
+    "seen": 1797237589.192425,
+    "ast_hash": "ddeb22d4c49682485a800d7efad7a505",
     "semantic_hash": ""
   },
   "server/src/routes/chat.js": {
@@ -1134,9 +1134,9 @@
     "semantic_hash": ""
   },
   "server/src/routes/shop.js": {
-    "mtime": 1796906486.8089254,
-    "seen": 1796906572.3545525,
-    "ast_hash": "6043c88a4c0613990af133f5e257caf4",
+    "mtime": 1796977320.919175,
+    "seen": 1797237589.1924388,
+    "ast_hash": "67c81680905b681789557725a8f14951",
     "semantic_hash": ""
   },
   "server/src/services/phone.js": {
@@ -1158,21 +1158,21 @@
     "semantic_hash": ""
   },
   "src/api/client.ts": {
-    "mtime": 1796906488.8218277,
-    "seen": 1796906572.3545694,
-    "ast_hash": "44b2eea0ff94e9546aaf0af822bafa25",
+    "mtime": 1796977320.919175,
+    "seen": 1797237589.192493,
+    "ast_hash": "e39591729b168f1e1203076646a82b03",
     "semantic_hash": ""
   },
   "src/shop/AuthModal.tsx": {
-    "mtime": 1796645577.85316,
-    "seen": 1796708149.9003196,
-    "ast_hash": "9684770fadd97f166d25c18414901033",
+    "mtime": 1797226094.951229,
+    "seen": 1797237589.1932974,
+    "ast_hash": "2a19c3f09776d54b9edd421cfc4bd3f4",
     "semantic_hash": ""
   },
   "src/shop/ShopProvider.tsx": {
-    "mtime": 1796906628.058565,
-    "seen": 1796906657.740346,
-    "ast_hash": "525a73180b0764f02a6ed7ba83a897e2",
+    "mtime": 1797252495.2355037,
+    "seen": 1797252541.8860407,
+    "ast_hash": "9558351821b970744e4c5504d9eeaff2",
     "semantic_hash": ""
   },
   "server/README.md": {
@@ -1206,9 +1206,9 @@
     "semantic_hash": ""
   },
   "src/pages/ProductsHeroStage.tsx": {
-    "mtime": 1796894510.5405312,
-    "seen": 1796904932.394802,
-    "ast_hash": "ecfeb5cdc4a7ffcb72f2db4ec247e109",
+    "mtime": 1797243966.6595705,
+    "seen": 1797249245.881564,
+    "ast_hash": "f1b295cbef59ce48500d4eed6e8de907",
     "semantic_hash": ""
   },
   "scripts/build-catalog.mjs": {
@@ -2388,9 +2388,9 @@
     "semantic_hash": ""
   },
   "src/shop/ProductQuickView.tsx": {
-    "mtime": 1796894318.626753,
-    "seen": 1796904932.3948367,
-    "ast_hash": "0441c5cf909068586c813ffd39c97df3",
+    "mtime": 1797252507.5029848,
+    "seen": 1797252541.886017,
+    "ast_hash": "636b0b2a9c46fa990c2aa462503fd503",
     "semantic_hash": ""
   },
   "public/assets/products/hero/aspirating-cut.webp": {
@@ -3888,21 +3888,45 @@
     "semantic_hash": ""
   },
   "src/layout/Navbar/AddressPicker.tsx": {
-    "mtime": 1796906630.5731149,
-    "seen": 1796906657.7402668,
-    "ast_hash": "b107288d15e7ac2b59625969d06f129f",
+    "mtime": 1797253342.7532668,
+    "seen": 1797253570.009436,
+    "ast_hash": "687ec9a77c581c3d1123ba9cd4c0d5d0",
     "semantic_hash": ""
   },
   "src/shop/currentLocation.ts": {
-    "mtime": 1796906500.297115,
-    "seen": 1796906572.3547046,
-    "ast_hash": "d9108878441a44c496c951e01d7f7585",
+    "mtime": 1796977332.0969815,
+    "seen": 1797237589.1933446,
+    "ast_hash": "96ee1d0e7c54a4429bb931d6fd586d1a",
     "semantic_hash": ""
   },
   "src/shop/toast.ts": {
     "mtime": 1796906624.250247,
     "seen": 1796906657.7403586,
     "ast_hash": "f6044371107a4c020122f7b117d7bfbb",
+    "semantic_hash": ""
+  },
+  "src/shop/ProfileModal.tsx": {
+    "mtime": 1796976012.3519597,
+    "seen": 1796976061.3885047,
+    "ast_hash": "75b0f062776cd7e2146a1ce5e33c6622",
+    "semantic_hash": ""
+  },
+  "src/pages/AddressesPage.tsx": {
+    "mtime": 1797237855.010806,
+    "seen": 1797237918.013163,
+    "ast_hash": "38bf338a44b7b50aa22a345c665781cc",
+    "semantic_hash": ""
+  },
+  "src/shop/commerceMode.ts": {
+    "mtime": 1797244890.5258188,
+    "seen": 1797249245.8818495,
+    "ast_hash": "4f239f9d1ff460a4a3989f8722876a66",
+    "semantic_hash": ""
+  },
+  "src/shop/recentViews.ts": {
+    "mtime": 1797252486.2338793,
+    "seen": 1797252541.886088,
+    "ast_hash": "0944bab22c9ef4abbd329a5d40c91d09",
     "semantic_hash": ""
   }
 }

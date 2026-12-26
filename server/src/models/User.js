@@ -1,4 +1,5 @@
 import mongoose from "mongoose";
+import { ROLE_LIST } from "../rbac.js";
 
 const cartLineSchema = new mongoose.Schema(
   { productId: { type: String, required: true }, qty: { type: Number, required: true, min: 1 } },
@@ -16,11 +17,29 @@ const addressSchema = new mongoose.Schema(
     phone: { type: String, default: "" },
     email: { type: String, default: "" },
     line1: { type: String, default: "" },
+    area: { type: String, default: "" },
+    landmark: { type: String, default: "" },
     city: { type: String, default: "" },
     state: { type: String, default: "" },
     pincode: { type: String, default: "" },
     label: { type: String, default: "Home" },
     isDefault: { type: Boolean, default: false },
+  },
+  { _id: false }
+);
+
+const trackingEventSchema = new mongoose.Schema(
+  { status: { type: String, required: true }, note: { type: String, default: "" }, at: { type: Date, default: Date.now } },
+  { _id: false }
+);
+
+const trackingSchema = new mongoose.Schema(
+  {
+    courier: { type: String, default: "" },
+    number: { type: String, default: "" },
+    url: { type: String, default: "" },
+    /** Expected delivery date, YYYY-MM-DD */
+    eta: { type: String, default: "" },
   },
   { _id: false }
 );
@@ -38,6 +57,9 @@ const orderSchema = new mongoose.Schema(
     paymentId: { type: String, default: "" },
     razorpayOrderId: { type: String, default: "" },
     address: { type: addressSchema, default: undefined },
+    /** Every status change / note, oldest first, shown to the customer as their tracking timeline. */
+    history: { type: [trackingEventSchema], default: [] },
+    tracking: { type: trackingSchema, default: undefined },
     at: { type: Date, default: Date.now },
   },
   { _id: false }
@@ -49,6 +71,11 @@ const userSchema = new mongoose.Schema(
     email: { type: String, unique: true, sparse: true, lowercase: true, trim: true },
     googleId: { type: String, unique: true, sparse: true },
     name: { type: String, default: "" },
+    role: { type: String, enum: ROLE_LIST, default: "user" },
+    /** Staff password for the admin console; never returned by default queries. */
+    passwordHash: { type: String, select: false },
+    blocked: { type: Boolean, default: false },
+    lastSeenAt: { type: Date },
     cart: { type: [cartLineSchema], default: [] },
     wishlist: { type: [String], default: [] },
     recentViews: { type: [recentSchema], default: [] },

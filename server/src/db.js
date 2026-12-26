@@ -4,15 +4,16 @@ import fs from "node:fs";
 import mongoose from "mongoose";
 
 const dataDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../.data/mongo");
+let embedded = null;
 
 async function startLocalMongo() {
   // Fallback when no MongoDB is installed: run an embedded one, data kept in server/.data
   const { MongoMemoryServer } = await import("mongodb-memory-server");
   fs.mkdirSync(dataDir, { recursive: true });
-  const mongod = await MongoMemoryServer.create({
+  embedded = await MongoMemoryServer.create({
     instance: { dbPath: dataDir, storageEngine: "wiredTiger", port: 27018 },
   });
-  return mongod.getUri("valuecon");
+  return embedded.getUri("valuecon");
 }
 
 export async function connectDb(uri) {
@@ -26,4 +27,10 @@ export async function connectDb(uri) {
     await mongoose.connect(await startLocalMongo());
     console.log("[db] connected to embedded MongoDB");
   }
+}
+
+export async function disconnectDb() {
+  await mongoose.disconnect();
+  if (embedded) await embedded.stop({ doCleanup: false });
+  embedded = null;
 }

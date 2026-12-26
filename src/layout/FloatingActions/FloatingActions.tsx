@@ -1,4 +1,4 @@
-import { contact } from "../../data/contact";
+import { contact, whatsappSendUrl } from "../../data/contact";
 import "./FloatingActions.css";
 
 export function FloatingActions() {
@@ -19,7 +19,7 @@ export function FloatingActions() {
 
       <a
         className="float-actions__btn float-actions__btn--wa"
-        href={contact.whatsapp}
+        href={whatsappSendUrl()}
         target="_blank"
         rel="noreferrer"
         aria-label="WhatsApp"

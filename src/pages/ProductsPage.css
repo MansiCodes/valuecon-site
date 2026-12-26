@@ -286,7 +286,7 @@
 .products-recent {
   width: 100%;
   margin: 0 auto;
-  padding: 1.25rem clamp(0.75rem, 2vw, 1.5rem) 0;
+  padding: 0.5rem clamp(0.75rem, 2vw, 1.5rem) 3rem;
 }
 
 .products-recent h2 {
@@ -687,14 +687,16 @@
   .products-filters__apply {
     display: block;
     margin: 0 1.1rem 1.1rem;
-    padding: 0.75rem;
+    padding: 0.75rem 1rem;
     border: 0;
     border-radius: 999px;
-    background: var(--copper-deep);
+    background: var(--copper-grad);
     color: #fff;
     font: inherit;
     font-weight: 700;
     cursor: pointer;
+    box-shadow: 0 8px 20px rgba(143, 92, 56, 0.28);
+    text-shadow: 0 1px 1px rgba(42, 33, 28, 0.25);
   }
 
   .products-filters__backdrop.is-open {

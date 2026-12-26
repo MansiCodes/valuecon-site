@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { formatInr, productBySlug, type CatalogueProduct } from "../data/pages";
+import { ENQUIRY_ONLY, openProductEnquiry } from "./commerceMode";
 import { useShop } from "./shopStore";
 import "./ProductQuickView.css";
 
@@ -18,9 +19,15 @@ export function ProductQuickView({ slug, image, onClose, beside = false }: Props
   const [expanded, setExpanded] = useState(false);
   const product: CatalogueProduct | undefined = slug ? productBySlug(slug) : undefined;
 
-  useEffect(() => {
+  const [seenSlug, setSeenSlug] = useState(slug);
+  if (slug !== seenSlug) {
+    setSeenSlug(slug);
     setExpanded(false);
-  }, [slug]);
+  }
+
+  useEffect(() => {
+    if (product?.id) void shop.trackView(product.id);
+  }, [product?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (!slug) return;
@@ -64,7 +71,7 @@ export function ProductQuickView({ slug, image, onClose, beside = false }: Props
         <div className="pqv__body">
           <span className="pqv__cat">{product.category}</span>
           <h2>{product.title}</h2>
-          <p className="pqv__price">{formatInr(product.price)}</p>
+          <p className="pqv__price">{ENQUIRY_ONLY ? "Price on enquiry" : formatInr(product.price)}</p>
           <p className={`pqv__desc${hasMore && !expanded ? " is-clamped" : ""}`}>{product.description}</p>
           {visibleFeatures.length ? (
             <ul className="pqv__features">
@@ -86,22 +93,16 @@ export function ProductQuickView({ slug, image, onClose, beside = false }: Props
           <div className="pqv__actions">
             <button
               type="button"
-              className="pqv__icon-btn pqv__cart"
-              aria-label={`Add ${product.title} to cart`}
-              onClick={() => void shop.addToCart(product.id)}
+              className="btn btn-primary pqv__enquire"
+              onClick={() =>
+                openProductEnquiry({
+                  title: product.title,
+                  slug: product.slug,
+                  category: product.category,
+                })
+              }
             >
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M7 7h14l-1.5 9h-12z"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.7"
-                  strokeLinejoin="round"
-                />
-                <path d="M7 7L6 3H2" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
-                <circle cx="10" cy="20" r="1.4" fill="currentColor" />
-                <circle cx="17" cy="20" r="1.4" fill="currentColor" />
-              </svg>
+              Enquire now
             </button>
             <button
               type="button"

@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { FiTrash2 } from "react-icons/fi";
 import { formatInr, productById, type CatalogueProduct } from "../data/pages";
+import { ENQUIRY_ONLY, openProductEnquiry } from "../shop/commerceMode";
 import { useShop } from "../shop/shopStore";
 import { useReveal } from "../hooks/useReveal";
 import "./shared-page.css";
@@ -83,13 +84,19 @@ export function WishlistPage() {
                     <Link to={`/products/${p.slug}`} className="wish-card__title">
                       {p.title}
                     </Link>
-                    <p className="wish-card__price">{formatInr(p.price)}</p>
+                    <p className="wish-card__price">{ENQUIRY_ONLY ? "Price on enquiry" : formatInr(p.price)}</p>
                     <button
                       type="button"
                       className="btn btn-primary wish-card__cta"
-                      onClick={() => void shop.addToCart(p.id)}
+                      onClick={() =>
+                        openProductEnquiry({
+                          title: p.title,
+                          slug: p.slug,
+                          category: p.category,
+                        })
+                      }
                     >
-                      Move to bag
+                      Enquire now
                     </button>
                   </div>
                 </article>

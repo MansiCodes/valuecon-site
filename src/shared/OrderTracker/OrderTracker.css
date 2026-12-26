@@ -1,0 +1,176 @@
+.otrack {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: linear-gradient(135deg, #fffbf7 0%, #fbf1e6 100%);
+}
+
+.otrack__message {
+  margin: 0;
+  color: #5b4636;
+  font-size: 0.88rem;
+}
+
+.otrack__steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.otrack__steps li {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 0.35rem;
+  text-align: center;
+}
+
+.otrack__steps li + li::before {
+  content: "";
+  position: absolute;
+  top: 11px;
+  right: 50%;
+  width: 100%;
+  height: 3px;
+  background: var(--copper-soft);
+}
+
+.otrack__steps li.is-done + li::before {
+  background: var(--copper-grad);
+}
+
+.otrack__dot {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--copper-soft);
+  border-radius: 50%;
+  background: #fff;
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+.is-done .otrack__dot,
+.is-current .otrack__dot {
+  border-color: transparent;
+  background: var(--copper-grad);
+}
+
+.is-current .otrack__dot {
+  box-shadow: 0 0 0 4px rgba(196, 137, 90, 0.22);
+}
+
+.otrack__label {
+  color: var(--mist);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.is-done .otrack__label,
+.is-current .otrack__label {
+  color: var(--copper-deep);
+}
+
+.otrack__closed {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 10px;
+  background: #fde8e8;
+  color: #b42318;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.otrack__ship {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 0.85rem;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+
+.otrack__ship > svg {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  color: var(--copper-deep);
+}
+
+.otrack__ship div {
+  display: grid;
+  flex: 1;
+  min-width: 160px;
+  font-size: 0.82rem;
+  color: var(--mist);
+}
+
+.otrack__ship strong {
+  color: var(--snow);
+  font-size: 0.9rem;
+}
+
+.otrack__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  background: var(--copper-grad);
+  color: #fffaf5;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.otrack__toggle {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--copper-deep);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.otrack__history {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0 0 0 1rem;
+  border-left: 2px solid var(--copper-soft);
+  list-style: none;
+}
+
+.otrack__history li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.6rem;
+  font-size: 0.84rem;
+}
+
+.otrack__history time {
+  color: var(--mist);
+  font-size: 0.76rem;
+}
+
+.otrack__history p {
+  flex-basis: 100%;
+  margin: 0;
+  color: #5b4636;
+}

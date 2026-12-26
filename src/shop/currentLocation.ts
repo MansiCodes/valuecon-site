@@ -1,6 +1,6 @@
 import type { ApiAddress } from "../api/client";
 
-export type DetectedLocation = Pick<ApiAddress, "line1" | "city" | "state" | "pincode">;
+export type DetectedLocation = Pick<ApiAddress, "line1" | "area" | "landmark" | "city" | "state" | "pincode">;
 
 /** Ask the browser for the device position (needs permission + HTTPS or localhost). */
 function getPosition(): Promise<GeolocationPosition> {
@@ -21,6 +21,7 @@ function getPosition(): Promise<GeolocationPosition> {
 
 type NominatimAddress = {
   house_number?: string;
+  building?: string;
   road?: string;
   neighbourhood?: string;
   suburb?: string;
@@ -52,11 +53,12 @@ export async function detectCurrentLocation(): Promise<DetectedLocation> {
     throw new Error("Sorry, we currently deliver only within India.");
   }
 
-  const line1 = [a.house_number, a.road, a.neighbourhood || a.suburb].filter(Boolean).join(", ");
+  const line1 = [a.house_number, a.building].filter(Boolean).join(", ");
+  const area = [a.road, a.neighbourhood || a.suburb].filter(Boolean).join(", ");
   const city = a.city || a.town || a.village || a.city_district || a.county || "";
   const pincode = String(a.postcode || "").replace(/\s/g, "").match(/\d{6}/)?.[0] || "";
 
-  if (!line1 && !city) throw new Error("We could not find an address for this location. Please add it manually.");
+  if (!line1 && !area && !city) throw new Error("We could not find an address for this location. Please add it manually.");
 
-  return { line1, city, state: a.state || "", pincode };
+  return { line1, area, landmark: "", city, state: a.state || "", pincode };
 }

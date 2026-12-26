@@ -54,6 +54,13 @@
   color-scheme: light;
 }
 
+/* Two-row mobile nav (address + logo / search + icons) */
+@media (max-width: 979px) {
+  :root {
+    --nav-bar-h: 96px;
+  }
+}
+
 *,
 *::before,
 *::after {

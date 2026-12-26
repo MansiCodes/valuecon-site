@@ -1,0 +1,106 @@
+.addresses-page .shop-page__body {
+  max-width: 720px;
+}
+
+.addr-page-form,
+.addr-page-list {
+  background: rgba(255, 251, 247, 0.92);
+  border: 1.5px solid rgba(196, 137, 90, 0.35);
+  border-radius: 22px;
+  box-shadow: var(--card-shadow);
+  padding: 1.25rem 1.35rem 1.5rem;
+}
+
+.addr-page-form__top {
+  margin-bottom: 0.85rem;
+}
+
+.addr-page-back {
+  border: 0;
+  background: transparent;
+  color: var(--copper-deep);
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  padding: 0.2rem 0;
+}
+
+.addr-page-back:hover {
+  text-decoration: underline;
+}
+
+.addr-page-grid {
+  margin-top: 0.35rem;
+}
+
+.addr-page-cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.addr-page-card {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  text-align: left;
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  border: 1px solid rgba(143, 92, 56, 0.18);
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.addr-page-card:hover:not(:disabled) {
+  border-color: rgba(196, 137, 90, 0.55);
+  background: rgba(196, 137, 90, 0.06);
+}
+
+.addr-page-card.is-active {
+  border-color: rgba(143, 92, 56, 0.55);
+  background: rgba(196, 137, 90, 0.1);
+}
+
+.addr-page-card__body {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.addr-page-card__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.addr-page-card__line,
+.addr-page-card__phone {
+  font-size: 0.86rem;
+  color: #6b5a4e;
+  line-height: 1.4;
+}
+
+.addr-page-add {
+  margin-top: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.addr-page-links {
+  margin: 1rem 0 0;
+}
+
+.addr-page-links a {
+  color: var(--copper-deep);
+  font-weight: 700;
+}

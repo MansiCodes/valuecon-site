@@ -11,6 +11,12 @@
   pointer-events: none;
 }
 
+/* Products filter drawer uses the same bottom-left corner on mobile */
+body.filters-drawer-open .chat-widget {
+  visibility: hidden;
+  pointer-events: none;
+}
+
 .chat-widget > * {
   pointer-events: auto;
 }

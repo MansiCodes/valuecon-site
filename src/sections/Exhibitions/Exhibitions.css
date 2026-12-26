@@ -12,8 +12,42 @@
 }
 
 .exhibitions__curve {
+  position: relative;
   width: 100%;
+  min-height: clamp(380px, 52vh, 520px);
   margin-top: 0.25rem;
+}
+
+.exhibit-strip {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.exhibit-strip__track {
+  display: flex;
+  gap: 14px;
+  width: max-content;
+  animation: exhibitDrift 70s linear infinite;
+}
+
+.exhibit-strip img {
+  width: auto;
+  height: clamp(300px, 44vh, 430px);
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #f3e4d6;
+}
+
+@keyframes exhibitDrift {
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 /* Curved strip host — compact, no huge empty band */
@@ -32,18 +66,6 @@
 
 .curved-gallery:active {
   cursor: grabbing;
-}
-
-.curved-gallery--loading {
-  background: linear-gradient(90deg, #fff8f2, #f3e4d6, #fff8f2);
-  background-size: 200% 100%;
-  animation: exhibitShimmer 1.2s linear infinite;
-}
-
-@keyframes exhibitShimmer {
-  to {
-    background-position: -200% 0;
-  }
 }
 
 .curved-gallery canvas {

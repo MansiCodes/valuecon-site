@@ -1,0 +1,31 @@
+.policy-text {
+  color: #4a382b;
+  line-height: 1.7;
+}
+
+.policy-text h2 {
+  margin: 1.4rem 0 0.4rem;
+  color: var(--copper-deep);
+  font-size: 1.1rem;
+}
+
+.policy-text h2:first-child {
+  margin-top: 0;
+}
+
+.policy-text p {
+  margin: 0 0 0.75rem;
+}
+
+.policy-text ul {
+  margin: 0 0 0.75rem;
+  padding-left: 1.2rem;
+}
+
+.policy-text li + li {
+  margin-top: 0.25rem;
+}
+
+.policy-text li::marker {
+  color: var(--copper);
+}

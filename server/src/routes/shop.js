@@ -2,6 +2,7 @@ import crypto from "node:crypto";
 import { Router } from "express";
 import { requireAuth } from "../middleware/auth.js";
 import { sendOrderConfirmation } from "../services/mailer.js";
+import { trackingEvent } from "../services/tracking.js";
 import { serializeUser } from "./auth.js";
 
 const router = Router();
@@ -60,21 +61,47 @@ router.post("/wishlist/toggle", async (req, res) => {
   res.json({ user: serializeUser(req.user) });
 });
 
-function rememberAddress(user, addr) {
+function sanitizeAddress(addr) {
+  if (!addr) return null;
+  const trim = (v, max) => String(v || "").trim().slice(0, max);
+  return {
+    name: trim(addr.name, 60),
+    phone: String(addr.phone || "").replace(/\D/g, "").slice(0, 12),
+    email: trim(addr.email, 100),
+    line1: trim(addr.line1, 80),
+    area: trim(addr.area, 100),
+    landmark: trim(addr.landmark, 60),
+    city: trim(addr.city, 50),
+    state: trim(addr.state, 50),
+    pincode: String(addr.pincode || "").replace(/\D/g, "").slice(0, 6),
+    label: trim(addr.label || "Home", 20) || "Home",
+    isDefault: Boolean(addr.isDefault),
+  };
+}
+
+function rememberAddress(user, rawAddr) {
+  const addr = sanitizeAddress(rawAddr);
   if (!addr || !addr.line1 || !addr.pincode) return;
-  const key = `${String(addr.line1).trim().toLowerCase()}|${String(addr.pincode).trim()}`;
-  const isDef = Boolean(addr.isDefault);
+  const key = `${addr.line1.toLowerCase()}|${addr.pincode}`;
+  const isDef = addr.isDefault;
   const rest = (user.addresses || [])
     .filter((a) => `${String(a.line1).trim().toLowerCase()}|${String(a.pincode).trim()}` !== key)
     .map((a) => (isDef ? { ...a.toObject?.() ?? a, isDefault: false } : a));
   const entry = { ...addr, label: addr.label || "Home", isDefault: isDef };
   user.addresses = isDef ? [entry, ...rest].slice(0, 5) : [entry, ...rest].slice(0, 5);
+  // If user signed in via Google/Email without a mobile number, save it from their delivery address.
+  if (!user.phone && addr.phone) {
+    const digits = String(addr.phone).replace(/\D/g, "");
+    if (digits.length >= 10) user.phone = digits.length === 10 ? `91${digits}` : digits;
+  }
+  if (!user.name && addr.name) user.name = String(addr.name).trim();
 }
 
 router.post("/addresses", async (req, res) => {
   const addr = req.body.address;
-  if (!addr?.name || !addr?.line1 || !addr?.pincode) {
-    return res.status(400).json({ error: "Name, street address, and pincode required" });
+  const phoneDigits = String(addr?.phone || "").replace(/\D/g, "");
+  if (!addr?.name || phoneDigits.length < 10 || !addr?.line1 || !addr?.pincode) {
+    return res.status(400).json({ error: "Name, 10-digit mobile number, street address, and pincode required" });
   }
   rememberAddress(req.user, addr);
   await req.user.save();
@@ -107,6 +134,7 @@ router.post("/checkout", async (req, res) => {
     totalQty: req.user.cart.reduce((n, l) => n + l.qty, 0),
     status: "enquiry",
     address: req.body.address || undefined,
+    history: [trackingEvent("enquiry")],
     at: new Date(),
   };
   req.user.orders = [order, ...req.user.orders].slice(0, 50);
@@ -184,6 +212,7 @@ router.post("/razorpay/verify", async (req, res) => {
       paymentId: String(razorpay_payment_id),
       razorpayOrderId: String(razorpay_order_id),
       address: address || undefined,
+      history: [trackingEvent("paid")],
       at: new Date(),
     };
     rememberAddress(req.user, address);
@@ -207,6 +236,7 @@ router.post("/buy-now", async (req, res) => {
     orderId: `VC-${Date.now().toString(36).toUpperCase()}`,
     items: [{ productId, qty: 1 }],
     totalQty: 1,
+    history: [trackingEvent("placed")],
     at: new Date(),
   };
   req.user.orders = [order, ...req.user.orders].slice(0, 50);

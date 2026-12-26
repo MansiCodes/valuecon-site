@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { chatApi } from "../../api/client";
-import { contact } from "../../data/contact";
+import { contact, whatsappSendUrl } from "../../data/contact";
 import { replyFromCatalogue, replyTo, type ChatLink, type ChatReply } from "./chatReplies";
 import "./ChatWidget.css";
 
@@ -100,7 +100,7 @@ export function ChatWidget() {
     ]
       .filter(Boolean)
       .join("\n");
-    window.open(`${contact.whatsapp}?text=${encodeURIComponent(text)}`, "_blank", "noreferrer");
+    window.open(whatsappSendUrl(text), "_blank");
   };
 
   return (

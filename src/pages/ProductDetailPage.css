@@ -285,13 +285,71 @@
   color: var(--snow);
 }
 
-.pd-offers ul {
-  margin: 0;
-  padding-left: 1.15rem;
-  display: grid;
-  gap: 0.35rem;
+.pd-coming-soon {
+  margin: 0 0 0.85rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: 12px;
+  border: 1.5px solid rgba(196, 137, 90, 0.55);
+  background: linear-gradient(135deg, rgba(255, 236, 210, 0.95), rgba(240, 220, 200, 0.85));
+  color: #7a4524;
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(143, 92, 56, 0.12);
+}
+
+.product-detail__price--enquiry {
+  color: var(--copper-deep);
+  font-size: 1.1rem;
+}
+
+.pd-offers__intro {
+  margin: 0 0 0.75rem;
   font-size: 0.86rem;
+  line-height: 1.45;
   color: var(--mist);
+}
+
+.pd-policy-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.pd-policy-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--snow);
+}
+
+.pd-policy-list svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  color: var(--copper-deep);
+}
+
+.pd-offers__note {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0.9rem 0 0;
+  font-size: 0.8rem;
+  color: var(--mist);
+}
+
+.pd-offers__note svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  color: var(--copper-deep);
 }
 
 .product-detail__specs,
